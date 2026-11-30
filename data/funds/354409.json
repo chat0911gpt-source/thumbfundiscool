@@ -1,0 +1,50 @@
+{
+  "latestDate": "2026-11-27",
+  "pageName": "貝萊德iShares安碩世界礦業ETF",
+  "pointCount": 6,
+  "points": [
+    [
+      "2026-11-20",
+      15.0
+    ],
+    [
+      "2026-11-23",
+      14.99
+    ],
+    [
+      "2026-11-24",
+      14.99
+    ],
+    [
+      "2026-11-25",
+      14.99
+    ],
+    [
+      "2026-11-26",
+      14.99
+    ],
+    [
+      "2026-11-27",
+      14.99
+    ]
+  ],
+  "product": {
+    "classLabel": "ID 354409",
+    "currency": "",
+    "display": "貝萊德iShares安碩世界礦業ETF｜ID 354409｜淨值 14.99｜2026年11月27日",
+    "hedged": false,
+    "id": "354409",
+    "inceptionDate": "2026年11月20日",
+    "name": "貝萊德iShares安碩世界礦業ETF",
+    "nav": "14.99",
+    "navDate": "2026年11月27日",
+    "oneYear": "-",
+    "shareClass": "",
+    "slug": "blackrock-ishares-world-mining-etf",
+    "threeYear": "-",
+    "url": "https://www.blackrock.com/tw/products/354409/blackrock-ishares-world-mining-etf",
+    "ytd": "-"
+  },
+  "seriesKind": "nav",
+  "source": "https://www.blackrock.com/tw/products/354409/blackrock-ishares-world-mining-etf"
+}
