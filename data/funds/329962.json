@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-27",
+  "latestDate": "2026-11-30",
   "pageName": "貝萊德美國價值型基金 | A10",
-  "pointCount": 1025,
+  "pointCount": 1026,
   "points": [
     [
       "2022-10-26",
@@ -4102,18 +4102,22 @@
     [
       "2026-11-27",
       12.46
+    ],
+    [
+      "2026-11-30",
+      12.43
     ]
   ],
   "product": {
     "classLabel": "ID 329962",
     "currency": "",
-    "display": "貝萊德美國價值型基金｜ID 329962｜淨值 12.46｜2026年11月27日",
+    "display": "貝萊德美國價值型基金｜ID 329962｜淨值 12.43｜2026年11月30日",
     "hedged": false,
     "id": "329962",
     "inceptionDate": "2022年10月26日",
     "name": "貝萊德美國價值型基金",
-    "nav": "12.46",
-    "navDate": "2026年11月27日",
+    "nav": "12.43",
+    "navDate": "2026年11月30日",
     "oneYear": "21.62",
     "shareClass": "",
     "slug": "blackrock-us-basic-value-fund",

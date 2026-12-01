@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-27",
+  "latestDate": "2026-11-30",
   "pageName": "貝萊德智慧數據環球小型企業基金 | A2",
-  "pointCount": 5375,
+  "pointCount": 5376,
   "points": [
     [
       "2005-07-01",
@@ -21502,18 +21502,22 @@
     [
       "2026-11-27",
       210.66
+    ],
+    [
+      "2026-11-30",
+      212.78
     ]
   ],
   "product": {
     "classLabel": "A2 USD",
     "currency": "USD",
-    "display": "貝萊德智慧數據環球小型企業基金｜A2 USD｜淨值 210.66｜2026年11月27日",
+    "display": "貝萊德智慧數據環球小型企業基金｜A2 USD｜淨值 212.78｜2026年11月30日",
     "hedged": false,
     "id": "229773",
     "inceptionDate": "1994年11月4日",
     "name": "貝萊德智慧數據環球小型企業基金",
-    "nav": "210.66",
-    "navDate": "2026年11月27日",
+    "nav": "212.78",
+    "navDate": "2026年11月30日",
     "oneYear": "18.61",
     "shareClass": "A2",
     "slug": "blackrock-global-smallcap-fund-a2-usd",

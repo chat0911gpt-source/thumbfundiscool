@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-27",
+  "latestDate": "2026-11-30",
   "pageName": "貝萊德世界債券基金 | A3",
-  "pointCount": 5375,
+  "pointCount": 5376,
   "points": [
     [
       "2005-07-01",
@@ -21502,18 +21502,22 @@
     [
       "2026-11-27",
       52.14
+    ],
+    [
+      "2026-11-30",
+      51.95
     ]
   ],
   "product": {
     "classLabel": "A3 USD",
     "currency": "USD",
-    "display": "貝萊德世界債券基金｜A3 USD｜淨值 52.14｜2026年11月27日",
+    "display": "貝萊德世界債券基金｜A3 USD｜淨值 51.95｜2026年11月30日",
     "hedged": false,
     "id": "228499",
     "inceptionDate": "2004年4月2日",
     "name": "貝萊德世界債券基金",
-    "nav": "52.14",
-    "navDate": "2026年11月27日",
+    "nav": "51.95",
+    "navDate": "2026年11月30日",
     "oneYear": "-1.33",
     "shareClass": "A3",
     "slug": "blackrock-world-bond-fund-a3-usd",

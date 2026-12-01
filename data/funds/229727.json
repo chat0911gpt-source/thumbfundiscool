@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-27",
+  "latestDate": "2026-11-30",
   "pageName": "貝萊德全球股票收益基金 | A6",
-  "pointCount": 3717,
+  "pointCount": 3718,
   "points": [
     [
       "2012-02-01",
@@ -14870,18 +14870,22 @@
     [
       "2026-11-27",
       18.75
+    ],
+    [
+      "2026-11-30",
+      18.94
     ]
   ],
   "product": {
     "classLabel": "A6 USD",
     "currency": "USD",
-    "display": "貝萊德全球股票收益基金｜A6 USD｜淨值 18.75｜2026年11月27日",
+    "display": "貝萊德全球股票收益基金｜A6 USD｜淨值 18.94｜2026年11月30日",
     "hedged": false,
     "id": "229727",
     "inceptionDate": "2012年2月1日",
     "name": "貝萊德全球股票收益基金",
-    "nav": "18.75",
-    "navDate": "2026年11月27日",
+    "nav": "18.94",
+    "navDate": "2026年11月30日",
     "oneYear": "9.99",
     "shareClass": "A6",
     "slug": "blackrock-global-equity-income-fund-a6-usd",
