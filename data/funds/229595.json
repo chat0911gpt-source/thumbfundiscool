@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德新興市場基金 | C2",
-  "pointCount": 5371,
+  "pointCount": 5372,
   "points": [
     [
       "2005-07-01",
@@ -21486,6 +21486,10 @@
     [
       "2026-12-01",
       35.48
+    ],
+    [
+      "2026-12-02",
+      35.19
     ]
   ],
   "product": {
@@ -21498,12 +21502,12 @@
     "name": "貝萊德新興市場基金",
     "nav": "35.48",
     "navDate": "2026年12月1日",
-    "oneYear": "8.30",
+    "oneYear": "6.48",
     "shareClass": "C2",
     "slug": "blackrock-emerging-markets-fund-c2-usd",
-    "threeYear": "44.04",
+    "threeYear": "30.23",
     "url": "https://www.blackrock.com/tw/products/229595/blackrock-emerging-markets-fund-c2-usd",
-    "ytd": "6.41"
+    "ytd": "2.98"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229595/blackrock-emerging-markets-fund-c2-usd"

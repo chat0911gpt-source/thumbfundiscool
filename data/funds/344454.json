@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德亞洲老虎債券基金 | B2",
-  "pointCount": 344,
+  "pointCount": 345,
   "points": [
     [
       "2025-07-23",
@@ -1378,6 +1378,10 @@
     [
       "2026-12-01",
       10.25
+    ],
+    [
+      "2026-12-02",
+      10.23
     ]
   ],
   "product": {
@@ -1395,7 +1399,7 @@
     "slug": "blackrock-asian-tiger-bond-fund",
     "threeYear": "-",
     "url": "https://www.blackrock.com/tw/products/344454/blackrock-asian-tiger-bond-fund",
-    "ytd": "-1.44"
+    "ytd": "-1.54"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/344454/blackrock-asian-tiger-bond-fund"

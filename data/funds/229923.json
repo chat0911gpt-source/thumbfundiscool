@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德世界能源基金 | C2",
-  "pointCount": 5377,
+  "pointCount": 5378,
   "points": [
     [
       "2005-07-01",
@@ -21510,6 +21510,10 @@
     [
       "2026-12-01",
       26.98
+    ],
+    [
+      "2026-12-02",
+      27.41
     ]
   ],
   "product": {
@@ -21522,12 +21526,12 @@
     "name": "貝萊德世界能源基金",
     "nav": "26.98",
     "navDate": "2026年12月1日",
-    "oneYear": "54.24",
+    "oneYear": "34.67",
     "shareClass": "C2",
     "slug": "blackrock-world-energy-fund-c2-usd",
-    "threeYear": "62.57",
+    "threeYear": "44.30",
     "url": "https://www.blackrock.com/tw/products/229923/blackrock-world-energy-fund-c2-usd",
-    "ytd": "50.92"
+    "ytd": "35.36"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229923/blackrock-world-energy-fund-c2-usd"

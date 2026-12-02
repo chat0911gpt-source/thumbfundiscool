@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德歐元優質債券基金 | A2 避險股份",
-  "pointCount": 3475,
+  "pointCount": 3476,
   "points": [
     [
       "2013-01-18",
@@ -13902,6 +13902,10 @@
     [
       "2026-12-01",
       14.01
+    ],
+    [
+      "2026-12-02",
+      14.04
     ]
   ],
   "product": {
@@ -13914,12 +13918,12 @@
     "name": "貝萊德歐元優質債券基金",
     "nav": "14.01",
     "navDate": "2026年12月1日",
-    "oneYear": "-1.70",
+    "oneYear": "-0.43",
     "shareClass": "A2",
     "slug": "blackrock-euro-bond-fund-a2-usd-hedged",
-    "threeYear": "12.77",
+    "threeYear": "11.08",
     "url": "https://www.blackrock.com/tw/products/246713/blackrock-euro-bond-fund-a2-usd-hedged",
-    "ytd": "-1.35"
+    "ytd": "-0.07"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/246713/blackrock-euro-bond-fund-a2-usd-hedged"

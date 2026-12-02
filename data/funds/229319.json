@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德世界能源基金 | A2",
-  "pointCount": 5377,
+  "pointCount": 5378,
   "points": [
     [
       "2005-07-01",
@@ -21510,6 +21510,10 @@
     [
       "2026-12-01",
       34.16
+    ],
+    [
+      "2026-12-02",
+      34.79
     ]
   ],
   "product": {
@@ -21522,12 +21526,12 @@
     "name": "貝萊德世界能源基金",
     "nav": "34.16",
     "navDate": "2026年12月1日",
-    "oneYear": "61.52",
+    "oneYear": "45.23",
     "shareClass": "A2",
     "slug": "blackrock-world-energy-fund-a2-eur",
-    "threeYear": "60.45",
+    "threeYear": "50.25",
     "url": "https://www.blackrock.com/tw/products/229319/blackrock-world-energy-fund-a2-eur",
-    "ytd": "60.38"
+    "ytd": "47.60"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229319/blackrock-world-energy-fund-a2-eur"

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德新興市場債券基金 | A8 避險股份",
-  "pointCount": 3451,
+  "pointCount": 3452,
   "points": [
     [
       "2013-02-20",
@@ -13806,6 +13806,10 @@
     [
       "2026-12-01",
       6.83
+    ],
+    [
+      "2026-12-02",
+      6.82
     ]
   ],
   "product": {
@@ -13818,12 +13822,12 @@
     "name": "貝萊德新興市場債券基金",
     "nav": "6.83",
     "navDate": "2026年12月1日",
-    "oneYear": "2.32",
+    "oneYear": "1.01",
     "shareClass": "A8",
     "slug": "blackrock-emerging-markets-bond-fund-a8-aud-hedged",
-    "threeYear": "33.64",
+    "threeYear": "25.64",
     "url": "https://www.blackrock.com/tw/products/246708/blackrock-emerging-markets-bond-fund-a8-aud-hedged",
-    "ytd": "0.71"
+    "ytd": "-0.14"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/246708/blackrock-emerging-markets-bond-fund-a8-aud-hedged"

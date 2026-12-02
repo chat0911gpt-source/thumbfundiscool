@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德環球企業債券基金 | A2 避險股份",
-  "pointCount": 4798,
+  "pointCount": 4799,
   "points": [
     [
       "2007-10-19",
@@ -19194,6 +19194,10 @@
     [
       "2026-12-01",
       12.44
+    ],
+    [
+      "2026-12-02",
+      12.41
     ]
   ],
   "product": {
@@ -19206,12 +19210,12 @@
     "name": "貝萊德環球企業債券基金",
     "nav": "12.44",
     "navDate": "2026年12月1日",
-    "oneYear": "-3.27",
+    "oneYear": "-3.34",
     "shareClass": "A2",
     "slug": "blackrock-global-corporate-bond-fund-a2-eur-hedged",
-    "threeYear": "10.97",
+    "threeYear": "6.68",
     "url": "https://www.blackrock.com/tw/products/228651/blackrock-global-corporate-bond-fund-a2-eur-hedged",
-    "ytd": "-3.04"
+    "ytd": "-2.96"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/228651/blackrock-global-corporate-bond-fund-a2-eur-hedged"

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德世界地產證券基金 | A10",
-  "pointCount": 1027,
+  "pointCount": 1028,
   "points": [
     [
       "2022-10-26",
@@ -4110,6 +4110,10 @@
     [
       "2026-12-01",
       9.54
+    ],
+    [
+      "2026-12-02",
+      9.6
     ]
   ],
   "product": {
@@ -4122,12 +4126,12 @@
     "name": "貝萊德世界地產證券基金",
     "nav": "9.54",
     "navDate": "2026年12月1日",
-    "oneYear": "3.44",
+    "oneYear": "2.31",
     "shareClass": "",
     "slug": "blackrock-world-real-estate-securities-fund",
-    "threeYear": "33.77",
+    "threeYear": "21.99",
     "url": "https://www.blackrock.com/tw/products/329977/blackrock-world-real-estate-securities-fund",
-    "ytd": "2.55"
+    "ytd": "3.52"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/329977/blackrock-world-real-estate-securities-fund"

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德歐元優質債券基金 | A2",
-  "pointCount": 5379,
+  "pointCount": 5380,
   "points": [
     [
       "2005-07-01",
@@ -21518,6 +21518,10 @@
     [
       "2026-12-01",
       27.31
+    ],
+    [
+      "2026-12-02",
+      27.37
     ]
   ],
   "product": {
@@ -21530,12 +21534,12 @@
     "name": "貝萊德歐元優質債券基金",
     "nav": "27.31",
     "navDate": "2026年12月1日",
-    "oneYear": "-3.32",
+    "oneYear": "-2.04",
     "shareClass": "A2",
     "slug": "blackrock-euro-bond-fund-a2-eur",
-    "threeYear": "7.04",
+    "threeYear": "5.43",
     "url": "https://www.blackrock.com/tw/products/228379/blackrock-euro-bond-fund-a2-eur",
-    "ytd": "-2.66"
+    "ytd": "-1.51"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/228379/blackrock-euro-bond-fund-a2-eur"

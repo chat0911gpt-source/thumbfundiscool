@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德ESG社會責任多元資產基金 | A8 避險股份",
-  "pointCount": 1746,
+  "pointCount": 1747,
   "points": [
     [
       "2019-12-17",
@@ -6986,6 +6986,10 @@
     [
       "2026-12-01",
       12.66
+    ],
+    [
+      "2026-12-02",
+      12.7
     ]
   ],
   "product": {
@@ -6998,12 +7002,12 @@
     "name": "貝萊德ESG社會責任多元資產基金",
     "nav": "12.66",
     "navDate": "2026年12月1日",
-    "oneYear": "9.55",
+    "oneYear": "8.79",
     "shareClass": "A8",
     "slug": "blackrock-esg-multiasset-fund-a8-usd-hedged",
-    "threeYear": "44.32",
+    "threeYear": "35.22",
     "url": "https://www.blackrock.com/tw/products/312087/blackrock-esg-multiasset-fund-a8-usd-hedged",
-    "ytd": "9.05"
+    "ytd": "7.87"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/312087/blackrock-esg-multiasset-fund-a8-usd-hedged"

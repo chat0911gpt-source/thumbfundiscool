@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-30",
+  "latestDate": "2026-12-01",
   "pageName": "貝萊德全方位資產收益組合基金 | 月配類型",
-  "pointCount": 2111,
+  "pointCount": 2112,
   "points": [
     [
       "2017-07-10",
@@ -8446,24 +8446,28 @@
     [
       "2026-11-30",
       9.5
+    ],
+    [
+      "2026-12-01",
+      9.52
     ]
   ],
   "product": {
     "classLabel": "ID 287608",
     "currency": "",
-    "display": "貝萊德全方位資產收益組合基金｜ID 287608｜淨值 9.50｜2026年11月30日",
+    "display": "貝萊德全方位資產收益組合基金｜ID 287608｜淨值 9.52｜2026年12月1日",
     "hedged": false,
     "id": "287608",
     "inceptionDate": "2017年7月10日",
     "name": "貝萊德全方位資產收益組合基金",
-    "nav": "9.50",
-    "navDate": "2026年11月30日",
-    "oneYear": "0.64",
+    "nav": "9.52",
+    "navDate": "2026年12月1日",
+    "oneYear": "-0.71",
     "shareClass": "",
     "slug": "blackrock-global-multi-asset-income-fund-of-funds-aggregate-class-dis",
-    "threeYear": "27.20",
+    "threeYear": "21.63",
     "url": "https://www.blackrock.com/tw/products/287608/blackrock-global-multi-asset-income-fund-of-funds-aggregate-class-dis",
-    "ytd": "1.21"
+    "ytd": "-0.29"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/287608/blackrock-global-multi-asset-income-fund-of-funds-aggregate-class-dis"

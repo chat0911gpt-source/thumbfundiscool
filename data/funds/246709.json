@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德美元非投資等級債券基金 | A8 避險股份",
-  "pointCount": 3454,
+  "pointCount": 3455,
   "points": [
     [
       "2013-02-21",
@@ -13818,6 +13818,10 @@
     [
       "2026-12-01",
       7.43
+    ],
+    [
+      "2026-12-02",
+      7.43
     ]
   ],
   "product": {
@@ -13830,12 +13834,12 @@
     "name": "貝萊德美元非投資等級債券基金",
     "nav": "7.43",
     "navDate": "2026年12月1日",
-    "oneYear": "1.20",
+    "oneYear": "0.66",
     "shareClass": "A8",
     "slug": "blackrock-us-dollar-high-yield-bond-fund-a8-aud-hedged",
-    "threeYear": "23.42",
+    "threeYear": "18.04",
     "url": "https://www.blackrock.com/tw/products/246709/blackrock-us-dollar-high-yield-bond-fund-a8-aud-hedged",
-    "ytd": "0.00"
+    "ytd": "-0.13"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/246709/blackrock-us-dollar-high-yield-bond-fund-a8-aud-hedged"

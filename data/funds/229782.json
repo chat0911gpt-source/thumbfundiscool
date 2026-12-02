@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德印度基金 | A2",
-  "pointCount": 5083,
+  "pointCount": 5084,
   "points": [
     [
       "2006-04-28",
@@ -20334,6 +20334,10 @@
     [
       "2026-12-01",
       56.86
+    ],
+    [
+      "2026-12-02",
+      56.39
     ]
   ],
   "product": {
@@ -20346,12 +20350,12 @@
     "name": "貝萊德印度基金",
     "nav": "56.86",
     "navDate": "2026年12月1日",
-    "oneYear": "-7.47",
+    "oneYear": "5.71",
     "shareClass": "A2",
     "slug": "blackrock-india-fund-a2-usd",
-    "threeYear": "6.61",
+    "threeYear": "16.70",
     "url": "https://www.blackrock.com/tw/products/229782/blackrock-india-fund-a2-usd",
-    "ytd": "-8.14"
+    "ytd": "5.38"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229782/blackrock-india-fund-a2-usd"

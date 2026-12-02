@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德ESG社會責任多元資產基金 | B2 避險股份",
-  "pointCount": 488,
+  "pointCount": 489,
   "points": [
     [
       "2024-12-18",
@@ -1954,6 +1954,10 @@
     [
       "2026-12-01",
       11.68
+    ],
+    [
+      "2026-12-02",
+      11.71
     ]
   ],
   "product": {
@@ -1966,12 +1970,12 @@
     "name": "貝萊德ESG社會責任多元資產基金",
     "nav": "11.68",
     "navDate": "2026年12月1日",
-    "oneYear": "8.47",
+    "oneYear": "7.68",
     "shareClass": "",
     "slug": "blackrock-esg-multi-asset-fund",
     "threeYear": "-",
     "url": "https://www.blackrock.com/tw/products/340592/blackrock-esg-multi-asset-fund",
-    "ytd": "8.17"
+    "ytd": "6.89"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/340592/blackrock-esg-multi-asset-fund"

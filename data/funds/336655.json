@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德美元非投資等級債券基金 | B10",
-  "pointCount": 668,
+  "pointCount": 669,
   "points": [
     [
       "2024-04-03",
@@ -2674,6 +2674,10 @@
     [
       "2026-12-01",
       9.13
+    ],
+    [
+      "2026-12-02",
+      9.12
     ]
   ],
   "product": {
@@ -2686,12 +2690,12 @@
     "name": "貝萊德美元非投資等級債券基金",
     "nav": "9.13",
     "navDate": "2026年12月1日",
-    "oneYear": "-0.63",
+    "oneYear": "-1.24",
     "shareClass": "",
     "slug": "blackrock-us-dollar-high-yield-bond-fund",
     "threeYear": "-",
     "url": "https://www.blackrock.com/tw/products/336655/blackrock-us-dollar-high-yield-bond-fund",
-    "ytd": "-1.65"
+    "ytd": "-1.85"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/336655/blackrock-us-dollar-high-yield-bond-fund"

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德世界健康科學基金 | A2",
-  "pointCount": 5377,
+  "pointCount": 5378,
   "points": [
     [
       "2005-07-01",
@@ -21510,6 +21510,10 @@
     [
       "2026-12-01",
       77.23
+    ],
+    [
+      "2026-12-02",
+      78.02
     ]
   ],
   "product": {
@@ -21522,12 +21526,12 @@
     "name": "貝萊德世界健康科學基金",
     "nav": "77.23",
     "navDate": "2026年12月1日",
-    "oneYear": "26.29",
+    "oneYear": "18.31",
     "shareClass": "A2",
     "slug": "blackrock-world-healthscience-fund-a2-eur",
-    "threeYear": "35.93",
+    "threeYear": "35.43",
     "url": "https://www.blackrock.com/tw/products/229337/blackrock-world-healthscience-fund-a2-eur",
-    "ytd": "19.48"
+    "ytd": "20.42"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229337/blackrock-world-healthscience-fund-a2-eur"

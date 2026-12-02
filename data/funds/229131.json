@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德新興市場基金 | A2",
-  "pointCount": 5371,
+  "pointCount": 5372,
   "points": [
     [
       "2005-07-01",
@@ -21486,6 +21486,10 @@
     [
       "2026-12-01",
       49.81
+    ],
+    [
+      "2026-12-02",
+      49.41
     ]
   ],
   "product": {
@@ -21498,12 +21502,12 @@
     "name": "貝萊德新興市場基金",
     "nav": "49.81",
     "navDate": "2026年12月1日",
-    "oneYear": "9.64",
+    "oneYear": "7.82",
     "shareClass": "A2",
     "slug": "blackrock-emerging-markets-fund-a2-usd",
-    "threeYear": "49.54",
+    "threeYear": "35.21",
     "url": "https://www.blackrock.com/tw/products/229131/blackrock-emerging-markets-fund-a2-usd",
-    "ytd": "7.52"
+    "ytd": "4.15"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229131/blackrock-emerging-markets-fund-a2-usd"

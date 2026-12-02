@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德環球政府債券基金 | A2 避險股份",
-  "pointCount": 4892,
+  "pointCount": 4893,
   "points": [
     [
       "2007-06-11",
@@ -19570,6 +19570,10 @@
     [
       "2026-12-01",
       22.98
+    ],
+    [
+      "2026-12-02",
+      22.94
     ]
   ],
   "product": {
@@ -19582,12 +19586,12 @@
     "name": "貝萊德環球政府債券基金",
     "nav": "22.98",
     "navDate": "2026年12月1日",
-    "oneYear": "-3.29",
+    "oneYear": "-2.87",
     "shareClass": "A2",
     "slug": "blackrock-global-government-bond-fund-a2-eur-hedged",
-    "threeYear": "5.57",
+    "threeYear": "2.63",
     "url": "https://www.blackrock.com/tw/products/229744/blackrock-global-government-bond-fund-a2-eur-hedged",
-    "ytd": "-2.84"
+    "ytd": "-2.42"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229744/blackrock-global-government-bond-fund-a2-eur-hedged"

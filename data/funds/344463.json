@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德美元優質債券基金 | B2",
-  "pointCount": 344,
+  "pointCount": 345,
   "points": [
     [
       "2025-07-23",
@@ -1378,6 +1378,10 @@
     [
       "2026-12-01",
       10.04
+    ],
+    [
+      "2026-12-02",
+      10.0
     ]
   ],
   "product": {
@@ -1390,12 +1394,12 @@
     "name": "貝萊德美元優質債券基金",
     "nav": "10.04",
     "navDate": "2026年12月1日",
-    "oneYear": "-2.14",
+    "oneYear": "-2.71",
     "shareClass": "",
     "slug": "blackrock-us-dollar-bond-fund",
     "threeYear": "-",
     "url": "https://www.blackrock.com/tw/products/344463/blackrock-us-dollar-bond-fund",
-    "ytd": "-2.42"
+    "ytd": "-2.52"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/344463/blackrock-us-dollar-bond-fund"

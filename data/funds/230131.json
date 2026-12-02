@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德世界礦業基金 | A2 避險股份",
-  "pointCount": 3626,
+  "pointCount": 3627,
   "points": [
     [
       "2012-06-13",
@@ -14506,6 +14506,10 @@
     [
       "2026-12-01",
       15.33
+    ],
+    [
+      "2026-12-02",
+      15.53
     ]
   ],
   "product": {
@@ -14518,12 +14522,12 @@
     "name": "貝萊德世界礦業基金",
     "nav": "15.33",
     "navDate": "2026年12月1日",
-    "oneYear": "17.85",
+    "oneYear": "2.02",
     "shareClass": "A2",
     "slug": "blackrock-world-mining-fund-a2-hkd-hedged",
-    "threeYear": "71.87",
+    "threeYear": "49.55",
     "url": "https://www.blackrock.com/tw/products/230131/blackrock-world-mining-fund-a2-hkd-hedged",
-    "ytd": "1.87"
+    "ytd": "-5.56"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/230131/blackrock-world-mining-fund-a2-hkd-hedged"

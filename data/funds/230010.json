@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德世界科技基金 | A2",
-  "pointCount": 5373,
+  "pointCount": 5374,
   "points": [
     [
       "2005-07-01",
@@ -21494,6 +21494,10 @@
     [
       "2026-12-01",
       125.79
+    ],
+    [
+      "2026-12-02",
+      125.56
     ]
   ],
   "product": {
@@ -21506,12 +21510,12 @@
     "name": "貝萊德世界科技基金",
     "nav": "125.79",
     "navDate": "2026年12月1日",
-    "oneYear": "12.07",
+    "oneYear": "8.44",
     "shareClass": "A2",
     "slug": "blackrock-world-technology-fund-a2-usd",
-    "threeYear": "128.32",
+    "threeYear": "78.88",
     "url": "https://www.blackrock.com/tw/products/230010/blackrock-world-technology-fund-a2-usd",
-    "ytd": "20.69"
+    "ytd": "8.50"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/230010/blackrock-world-technology-fund-a2-usd"

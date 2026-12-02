@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德世界債券基金 | A3",
-  "pointCount": 5377,
+  "pointCount": 5378,
   "points": [
     [
       "2005-07-01",
@@ -21510,6 +21510,10 @@
     [
       "2026-12-01",
       51.87
+    ],
+    [
+      "2026-12-02",
+      51.76
     ]
   ],
   "product": {
@@ -21522,12 +21526,12 @@
     "name": "貝萊德世界債券基金",
     "nav": "51.87",
     "navDate": "2026年12月1日",
-    "oneYear": "-1.33",
+    "oneYear": "-1.25",
     "shareClass": "A3",
     "slug": "blackrock-world-bond-fund-a3-usd",
-    "threeYear": "14.10",
+    "threeYear": "10.17",
     "url": "https://www.blackrock.com/tw/products/228499/blackrock-world-bond-fund-a3-usd",
-    "ytd": "-1.24"
+    "ytd": "-1.03"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/228499/blackrock-world-bond-fund-a3-usd"

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德歐洲基金 | A2 避險股份",
-  "pointCount": 3202,
+  "pointCount": 3203,
   "points": [
     [
       "2014-02-26",
@@ -12810,6 +12810,10 @@
     [
       "2026-12-01",
       22.85
+    ],
+    [
+      "2026-12-02",
+      23.13
     ]
   ],
   "product": {
@@ -12822,12 +12826,12 @@
     "name": "貝萊德歐洲基金",
     "nav": "22.85",
     "navDate": "2026年12月1日",
-    "oneYear": "7.37",
+    "oneYear": "8.68",
     "shareClass": "A2",
     "slug": "bgf-european-fund-a2-aud-hedged",
-    "threeYear": "34.85",
+    "threeYear": "23.15",
     "url": "https://www.blackrock.com/tw/products/260719/bgf-european-fund-a2-aud-hedged",
-    "ytd": "6.52"
+    "ytd": "5.54"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/260719/bgf-european-fund-a2-aud-hedged"

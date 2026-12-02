@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德歐洲價值型基金 | A2 避險股份",
-  "pointCount": 3202,
+  "pointCount": 3203,
   "points": [
     [
       "2014-02-26",
@@ -12810,6 +12810,10 @@
     [
       "2026-12-01",
       29.53
+    ],
+    [
+      "2026-12-02",
+      29.93
     ]
   ],
   "product": {
@@ -12822,12 +12826,12 @@
     "name": "貝萊德歐洲價值型基金",
     "nav": "29.53",
     "navDate": "2026年12月1日",
-    "oneYear": "14.94",
+    "oneYear": "12.98",
     "shareClass": "A2",
     "slug": "bgf-european-value-fund-a2-usd-hedged",
-    "threeYear": "73.67",
+    "threeYear": "62.44",
     "url": "https://www.blackrock.com/tw/products/260710/bgf-european-value-fund-a2-usd-hedged",
-    "ytd": "8.72"
+    "ytd": "9.02"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/260710/bgf-european-value-fund-a2-usd-hedged"

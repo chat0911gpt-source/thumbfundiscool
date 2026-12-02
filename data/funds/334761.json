@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德環球非投資等級債券基金 | A6 避險股份",
-  "pointCount": 738,
+  "pointCount": 739,
   "points": [
     [
       "2023-12-20",
@@ -2954,6 +2954,10 @@
     [
       "2026-12-01",
       836.0
+    ],
+    [
+      "2026-12-02",
+      836.0
     ]
   ],
   "product": {
@@ -2966,12 +2970,12 @@
     "name": "貝萊德環球非投資等級債券基金",
     "nav": "836.00",
     "navDate": "2026年12月1日",
-    "oneYear": "-2.24",
+    "oneYear": "-2.61",
     "shareClass": "",
     "slug": "blackrock-global-high-yield-bond-fund",
     "threeYear": "-",
     "url": "https://www.blackrock.com/tw/products/334761/blackrock-global-high-yield-bond-fund",
-    "ytd": "-2.75"
+    "ytd": "-3.02"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/334761/blackrock-global-high-yield-bond-fund"

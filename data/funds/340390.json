@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-30",
+  "latestDate": "2026-12-01",
   "pageName": "貝萊德iShares安碩0-3月美國國庫證券指數基金 | A月配類型 前收",
-  "pointCount": 417,
+  "pointCount": 418,
   "points": [
     [
       "2025-02-24",
@@ -1670,24 +1670,28 @@
     [
       "2026-11-30",
       10.063
+    ],
+    [
+      "2026-12-01",
+      10.0638
     ]
   ],
   "product": {
     "classLabel": "ID 340390",
     "currency": "",
-    "display": "貝萊德iShares安碩0-3月美國國庫證券指數基金｜ID 340390｜淨值 10.06｜2026年11月30日",
+    "display": "貝萊德iShares安碩0-3月美國國庫證券指數基金｜ID 340390｜淨值 10.06｜2026年12月1日",
     "hedged": false,
     "id": "340390",
     "inceptionDate": "2025年2月24日",
     "name": "貝萊德iShares安碩0-3月美國國庫證券指數基金",
     "nav": "10.06",
-    "navDate": "2026年11月30日",
-    "oneYear": "3.32",
+    "navDate": "2026年12月1日",
+    "oneYear": "3.30",
     "shareClass": "",
     "slug": "blackrock-ishares-0-3-month-us-treasury-securities-index-fund",
     "threeYear": "-",
     "url": "https://www.blackrock.com/tw/products/340390/blackrock-ishares-0-3-month-us-treasury-securities-index-fund",
-    "ytd": "2.74"
+    "ytd": "2.99"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/340390/blackrock-ishares-0-3-month-us-treasury-securities-index-fund"

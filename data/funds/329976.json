@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德中國基金 | A10",
-  "pointCount": 1012,
+  "pointCount": 1013,
   "points": [
     [
       "2022-10-26",
@@ -4050,6 +4050,10 @@
     [
       "2026-12-01",
       9.37
+    ],
+    [
+      "2026-12-02",
+      9.32
     ]
   ],
   "product": {
@@ -4062,12 +4066,12 @@
     "name": "貝萊德中國基金",
     "nav": "9.37",
     "navDate": "2026年12月1日",
-    "oneYear": "-16.09",
+    "oneYear": "-14.44",
     "shareClass": "",
     "slug": "blackrock-china-fund",
-    "threeYear": "27.82",
+    "threeYear": "19.90",
     "url": "https://www.blackrock.com/tw/products/329976/blackrock-china-fund",
-    "ytd": "-13.02"
+    "ytd": "-15.10"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/329976/blackrock-china-fund"

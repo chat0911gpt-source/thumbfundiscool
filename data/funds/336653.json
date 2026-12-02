@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德美元非投資等級債券基金 | B6 避險股份",
-  "pointCount": 668,
+  "pointCount": 669,
   "points": [
     [
       "2024-04-03",
@@ -2674,6 +2674,10 @@
     [
       "2026-12-01",
       821.0
+    ],
+    [
+      "2026-12-02",
+      821.0
     ]
   ],
   "product": {
@@ -2686,12 +2690,12 @@
     "name": "貝萊德美元非投資等級債券基金",
     "nav": "821.00",
     "navDate": "2026年12月1日",
-    "oneYear": "-3.93",
+    "oneYear": "-4.33",
     "shareClass": "",
     "slug": "blackrock-us-dollar-high-yield-bond-fund",
     "threeYear": "-",
     "url": "https://www.blackrock.com/tw/products/336653/blackrock-us-dollar-high-yield-bond-fund",
-    "ytd": "-4.34"
+    "ytd": "-4.64"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/336653/blackrock-us-dollar-high-yield-bond-fund"

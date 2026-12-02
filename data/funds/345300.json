@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德智慧數據收益成長基金 | A6 避險股份",
-  "pointCount": 320,
+  "pointCount": 321,
   "points": [
     [
       "2025-08-27",
@@ -1282,6 +1282,10 @@
     [
       "2026-12-01",
       972.0
+    ],
+    [
+      "2026-12-02",
+      975.0
     ]
   ],
   "product": {
@@ -1294,12 +1298,12 @@
     "name": "貝萊德智慧數據收益成長基金",
     "nav": "972.00",
     "navDate": "2026年12月1日",
-    "oneYear": "6.70",
+    "oneYear": "3.96",
     "shareClass": "",
     "slug": "blackrock-systematic-global-income-growth-fund",
     "threeYear": "-",
     "url": "https://www.blackrock.com/tw/products/345300/blackrock-systematic-global-income-growth-fund",
-    "ytd": "5.67"
+    "ytd": "3.45"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/345300/blackrock-systematic-global-income-growth-fund"

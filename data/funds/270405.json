@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德全球智慧數據股票入息基金 | A8 避險股份",
-  "pointCount": 3049,
+  "pointCount": 3050,
   "points": [
     [
       "2014-10-08",
@@ -12198,6 +12198,10 @@
     [
       "2026-12-01",
       8.93
+    ],
+    [
+      "2026-12-02",
+      8.97
     ]
   ],
   "product": {
@@ -12210,12 +12214,12 @@
     "name": "貝萊德全球智慧數據股票入息基金",
     "nav": "8.93",
     "navDate": "2026年12月1日",
-    "oneYear": "15.85",
+    "oneYear": "11.71",
     "shareClass": "",
     "slug": "blackrock-global-enhanced-equity-yield-fund-a8-hedged-aud",
-    "threeYear": "60.38",
+    "threeYear": "46.03",
     "url": "https://www.blackrock.com/tw/products/270405/blackrock-global-enhanced-equity-yield-fund-a8-hedged-aud",
-    "ytd": "14.30"
+    "ytd": "10.38"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/270405/blackrock-global-enhanced-equity-yield-fund-a8-hedged-aud"

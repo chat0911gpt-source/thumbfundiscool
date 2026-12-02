@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德環球資產配置基金 | A10 避險股份",
-  "pointCount": 488,
+  "pointCount": 489,
   "points": [
     [
       "2024-12-18",
@@ -1954,6 +1954,10 @@
     [
       "2026-12-01",
       1001.0
+    ],
+    [
+      "2026-12-02",
+      1004.0
     ]
   ],
   "product": {
@@ -1966,12 +1970,12 @@
     "name": "貝萊德環球資產配置基金",
     "nav": "1,001.00",
     "navDate": "2026年12月1日",
-    "oneYear": "1.66",
+    "oneYear": "-1.57",
     "shareClass": "",
     "slug": "blackrock-global-allocation-fund",
     "threeYear": "-",
     "url": "https://www.blackrock.com/tw/products/340673/blackrock-global-allocation-fund",
-    "ytd": "0.98"
+    "ytd": "-2.64"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/340673/blackrock-global-allocation-fund"

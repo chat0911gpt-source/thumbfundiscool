@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德日本特別時機基金 | A2 避險股份",
-  "pointCount": 3303,
+  "pointCount": 3304,
   "points": [
     [
       "2013-05-15",
@@ -13214,6 +13214,10 @@
     [
       "2026-12-01",
       38.43
+    ],
+    [
+      "2026-12-02",
+      38.39
     ]
   ],
   "product": {
@@ -13226,12 +13230,12 @@
     "name": "貝萊德日本特別時機基金",
     "nav": "38.43",
     "navDate": "2026年12月1日",
-    "oneYear": "21.89",
+    "oneYear": "11.26",
     "shareClass": "A2",
     "slug": "blackrock-japan-small-and-midcap-opportunities-fund-a2-usd-hedged",
-    "threeYear": "104.32",
+    "threeYear": "87.46",
     "url": "https://www.blackrock.com/tw/products/253389/blackrock-japan-small-and-midcap-opportunities-fund-a2-usd-hedged",
-    "ytd": "14.33"
+    "ytd": "10.20"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/253389/blackrock-japan-small-and-midcap-opportunities-fund-a2-usd-hedged"

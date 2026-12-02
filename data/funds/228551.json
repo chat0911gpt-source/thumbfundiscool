@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德美國價值型基金 | A2",
-  "pointCount": 5376,
+  "pointCount": 5377,
   "points": [
     [
       "2005-07-01",
@@ -21506,6 +21506,10 @@
     [
       "2026-12-01",
       178.64
+    ],
+    [
+      "2026-12-02",
+      179.9
     ]
   ],
   "product": {
@@ -21518,12 +21522,12 @@
     "name": "貝萊德美國價值型基金",
     "nav": "178.64",
     "navDate": "2026年12月1日",
-    "oneYear": "21.51",
+    "oneYear": "18.19",
     "shareClass": "A2",
     "slug": "blackrock-us-basic-value-fund-a2-usd",
-    "threeYear": "68.63",
+    "threeYear": "56.64",
     "url": "https://www.blackrock.com/tw/products/228551/blackrock-us-basic-value-fund-a2-usd",
-    "ytd": "15.67"
+    "ytd": "15.11"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/228551/blackrock-us-basic-value-fund-a2-usd"

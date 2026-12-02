@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-30",
+  "latestDate": "2026-12-01",
   "pageName": "貝萊德享退休系列2040目標日期組合基金 | 累積類型",
-  "pointCount": 1904,
+  "pointCount": 1905,
   "points": [
     [
       "2018-07-25",
@@ -7618,24 +7618,28 @@
     [
       "2026-11-30",
       15.78
+    ],
+    [
+      "2026-12-01",
+      15.85
     ]
   ],
   "product": {
     "classLabel": "ID 297795",
     "currency": "",
-    "display": "貝萊德享退休系列2040目標日期組合基金｜ID 297795｜淨值 15.78｜2026年11月30日",
+    "display": "貝萊德享退休系列2040目標日期組合基金｜ID 297795｜淨值 15.85｜2026年12月1日",
     "hedged": false,
     "id": "297795",
     "inceptionDate": "2018年7月25日",
     "name": "貝萊德享退休系列2040目標日期組合基金",
-    "nav": "15.78",
-    "navDate": "2026年11月30日",
-    "oneYear": "13.14",
+    "nav": "15.85",
+    "navDate": "2026年12月1日",
+    "oneYear": "10.74",
     "shareClass": "",
     "slug": "blackrock-lifepath-series-2040-target-date-fund-of-funds-aggregate",
-    "threeYear": "46.40",
+    "threeYear": "41.91",
     "url": "https://www.blackrock.com/tw/products/297795/blackrock-lifepath-series-2040-target-date-fund-of-funds-aggregate",
-    "ytd": "10.31"
+    "ytd": "9.89"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/297795/blackrock-lifepath-series-2040-target-date-fund-of-funds-aggregate"

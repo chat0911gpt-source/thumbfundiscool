@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德新興市場中國除外基金 | A2",
-  "pointCount": 642,
+  "pointCount": 643,
   "points": [
     [
       "2024-05-13",
@@ -2570,6 +2570,10 @@
     [
       "2026-12-01",
       114.13
+    ],
+    [
+      "2026-12-02",
+      113.12
     ]
   ],
   "product": {
@@ -2582,12 +2586,12 @@
     "name": "貝萊德新興市場中國除外基金",
     "nav": "114.13",
     "navDate": "2026年12月1日",
-    "oneYear": "26.98",
+    "oneYear": "23.93",
     "shareClass": "",
     "slug": "emerging-markets-ex-china-fund",
     "threeYear": "-",
     "url": "https://www.blackrock.com/tw/products/334813/emerging-markets-ex-china-fund",
-    "ytd": "22.27"
+    "ytd": "19.31"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/334813/emerging-markets-ex-china-fund"

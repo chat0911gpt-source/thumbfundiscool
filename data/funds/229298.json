@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德永續能源基金 | A2",
-  "pointCount": 5377,
+  "pointCount": 5378,
   "points": [
     [
       "2005-07-01",
@@ -21510,6 +21510,10 @@
     [
       "2026-12-01",
       19.54
+    ],
+    [
+      "2026-12-02",
+      20.02
     ]
   ],
   "product": {
@@ -21522,12 +21526,12 @@
     "name": "貝萊德永續能源基金",
     "nav": "19.54",
     "navDate": "2026年12月1日",
-    "oneYear": "8.97",
+    "oneYear": "10.42",
     "shareClass": "A2",
     "slug": "blackrock-new-energy-fund-a2-eur",
-    "threeYear": "45.73",
+    "threeYear": "33.13",
     "url": "https://www.blackrock.com/tw/products/229298/blackrock-new-energy-fund-a2-eur",
-    "ytd": "9.71"
+    "ytd": "8.86"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229298/blackrock-new-energy-fund-a2-eur"

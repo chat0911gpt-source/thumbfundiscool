@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德多元收益成長基金 | A6 避險股份",
-  "pointCount": 812,
+  "pointCount": 813,
   "points": [
     [
       "2023-09-06",
@@ -3250,6 +3250,10 @@
     [
       "2026-12-01",
       894.0
+    ],
+    [
+      "2026-12-02",
+      895.0
     ]
   ],
   "product": {
@@ -3262,12 +3266,12 @@
     "name": "貝萊德多元收益成長基金",
     "nav": "894.00",
     "navDate": "2026年12月1日",
-    "oneYear": "2.47",
+    "oneYear": "-0.71",
     "shareClass": "",
     "slug": "blackrock-dynamic-high-income-fund",
-    "threeYear": "23.65",
+    "threeYear": "13.76",
     "url": "https://www.blackrock.com/tw/products/332985/blackrock-dynamic-high-income-fund",
-    "ytd": "1.37"
+    "ytd": "-1.34"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/332985/blackrock-dynamic-high-income-fund"

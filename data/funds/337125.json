@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德全球智慧數據股票入息基金 | A2 避險股份",
-  "pointCount": 644,
+  "pointCount": 645,
   "points": [
     [
       "2024-05-08",
@@ -2578,6 +2578,10 @@
     [
       "2026-12-01",
       1229.0
+    ],
+    [
+      "2026-12-02",
+      1234.0
     ]
   ],
   "product": {
@@ -2590,12 +2594,12 @@
     "name": "貝萊德全球智慧數據股票入息基金",
     "nav": "1,229.00",
     "navDate": "2026年12月1日",
-    "oneYear": "12.20",
+    "oneYear": "8.13",
     "shareClass": "",
     "slug": "blackrock-systematic-global-equity-high-income-fund",
     "threeYear": "-",
     "url": "https://www.blackrock.com/tw/products/337125/blackrock-systematic-global-equity-high-income-fund",
-    "ytd": "11.22"
+    "ytd": "7.19"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/337125/blackrock-systematic-global-equity-high-income-fund"

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德世界黃金基金 | A2 避險股份",
-  "pointCount": 3202,
+  "pointCount": 3203,
   "points": [
     [
       "2014-02-26",
@@ -12810,6 +12810,10 @@
     [
       "2026-12-01",
       23.99
+    ],
+    [
+      "2026-12-02",
+      24.23
     ]
   ],
   "product": {
@@ -12822,12 +12826,12 @@
     "name": "貝萊德世界黃金基金",
     "nav": "23.99",
     "navDate": "2026年12月1日",
-    "oneYear": "12.67",
+    "oneYear": "-2.34",
     "shareClass": "A2",
     "slug": "bgf-world-gold-fund-a2-aud-hedged",
-    "threeYear": "174.13",
+    "threeYear": "155.76",
     "url": "https://www.blackrock.com/tw/products/260722/bgf-world-gold-fund-a2-aud-hedged",
-    "ytd": "-9.87"
+    "ytd": "-9.79"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/260722/bgf-world-gold-fund-a2-aud-hedged"

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德環球企業債券基金 | A10",
-  "pointCount": 763,
+  "pointCount": 764,
   "points": [
     [
       "2023-11-15",
@@ -3054,6 +3054,10 @@
     [
       "2026-12-01",
       9.63
+    ],
+    [
+      "2026-12-02",
+      9.6
     ]
   ],
   "product": {
@@ -3066,12 +3070,12 @@
     "name": "貝萊德環球企業債券基金",
     "nav": "9.63",
     "navDate": "2026年12月1日",
-    "oneYear": "-1.50",
+    "oneYear": "-1.57",
     "shareClass": "",
     "slug": "blackrock-global-corporate-bond-fund",
-    "threeYear": "-",
+    "threeYear": "12.54",
     "url": "https://www.blackrock.com/tw/products/334035/blackrock-global-corporate-bond-fund",
-    "ytd": "-1.54"
+    "ytd": "-1.35"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/334035/blackrock-global-corporate-bond-fund"

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德環球資產配置基金 | A2 避險股份",
-  "pointCount": 488,
+  "pointCount": 489,
   "points": [
     [
       "2024-12-18",
@@ -1954,6 +1954,10 @@
     [
       "2026-12-01",
       1083.0
+    ],
+    [
+      "2026-12-02",
+      1086.0
     ]
   ],
   "product": {
@@ -1966,12 +1970,12 @@
     "name": "貝萊德環球資產配置基金",
     "nav": "1,083.00",
     "navDate": "2026年12月1日",
-    "oneYear": "1.74",
+    "oneYear": "-1.10",
     "shareClass": "",
     "slug": "blackrock-global-allocation-fund",
     "threeYear": "-",
     "url": "https://www.blackrock.com/tw/products/340675/blackrock-global-allocation-fund",
-    "ytd": "1.00"
+    "ytd": "-2.27"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/340675/blackrock-global-allocation-fund"

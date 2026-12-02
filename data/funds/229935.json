@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德世界金融基金 | A2",
-  "pointCount": 5377,
+  "pointCount": 5378,
   "points": [
     [
       "2005-07-01",
@@ -21510,6 +21510,10 @@
     [
       "2026-12-01",
       65.57
+    ],
+    [
+      "2026-12-02",
+      66.17
     ]
   ],
   "product": {
@@ -21522,12 +21526,12 @@
     "name": "貝萊德世界金融基金",
     "nav": "65.57",
     "navDate": "2026年12月1日",
-    "oneYear": "5.77",
+    "oneYear": "4.39",
     "shareClass": "A2",
     "slug": "blackrock-world-financials-fund-a2-eur",
-    "threeYear": "98.43",
+    "threeYear": "82.15",
     "url": "https://www.blackrock.com/tw/products/229935/blackrock-world-financials-fund-a2-eur",
-    "ytd": "-2.26"
+    "ytd": "-1.36"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229935/blackrock-world-financials-fund-a2-eur"

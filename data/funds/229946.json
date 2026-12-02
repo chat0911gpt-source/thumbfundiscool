@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德世界黃金基金 | C2",
-  "pointCount": 5379,
+  "pointCount": 5380,
   "points": [
     [
       "2005-07-01",
@@ -21518,6 +21518,10 @@
     [
       "2026-12-01",
       66.19
+    ],
+    [
+      "2026-12-02",
+      66.88
     ]
   ],
   "product": {
@@ -21530,12 +21534,12 @@
     "name": "貝萊德世界黃金基金",
     "nav": "66.19",
     "navDate": "2026年12月1日",
-    "oneYear": "12.60",
+    "oneYear": "-1.47",
     "shareClass": "C2",
     "slug": "blackrock-world-gold-fund-c2-usd",
-    "threeYear": "179.24",
+    "threeYear": "161.76",
     "url": "https://www.blackrock.com/tw/products/229946/blackrock-world-gold-fund-c2-usd",
-    "ytd": "-9.70"
+    "ytd": "-8.88"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229946/blackrock-world-gold-fund-c2-usd"

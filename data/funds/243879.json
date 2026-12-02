@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德環球債券機會基金 | D2",
-  "pointCount": 4045,
+  "pointCount": 4046,
   "points": [
     [
       "2007-01-31",
@@ -16182,6 +16182,10 @@
     [
       "2026-12-01",
       18.8
+    ],
+    [
+      "2026-12-02",
+      18.75
     ]
   ],
   "product": {
@@ -16194,10 +16198,10 @@
     "name": "貝萊德環球債券機會基金",
     "nav": "18.80",
     "navDate": "2026年12月1日",
-    "oneYear": "0.75",
+    "oneYear": "0.37",
     "shareClass": "D2",
     "slug": "blackrock-fixed-income-global-opp-d2-usd-fund",
-    "threeYear": "20.69",
+    "threeYear": "17.37",
     "url": "https://www.blackrock.com/tw/products/243879/blackrock-fixed-income-global-opp-d2-usd-fund",
     "ytd": "0.11"
   },

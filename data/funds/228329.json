@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德亞洲老虎債券基金 | A6",
-  "pointCount": 3677,
+  "pointCount": 3678,
   "points": [
     [
       "2012-04-02",
@@ -14710,6 +14710,10 @@
     [
       "2026-12-01",
       7.95
+    ],
+    [
+      "2026-12-02",
+      7.94
     ]
   ],
   "product": {
@@ -14722,12 +14726,12 @@
     "name": "貝萊德亞洲老虎債券基金",
     "nav": "7.95",
     "navDate": "2026年12月1日",
-    "oneYear": "-0.41",
+    "oneYear": "-0.42",
     "shareClass": "A6",
     "slug": "blackrock-asian-tiger-bond-fund-a6-usd",
-    "threeYear": "23.72",
+    "threeYear": "19.03",
     "url": "https://www.blackrock.com/tw/products/228329/blackrock-asian-tiger-bond-fund-a6-usd",
-    "ytd": "-0.59"
+    "ytd": "-0.68"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/228329/blackrock-asian-tiger-bond-fund-a6-usd"

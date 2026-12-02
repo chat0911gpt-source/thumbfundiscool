@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德拉丁美洲基金 | A2",
-  "pointCount": 5376,
+  "pointCount": 5377,
   "points": [
     [
       "2005-07-01",
@@ -21506,6 +21506,10 @@
     [
       "2026-12-01",
       69.67
+    ],
+    [
+      "2026-12-02",
+      68.28
     ]
   ],
   "product": {
@@ -21518,12 +21522,12 @@
     "name": "貝萊德拉丁美洲基金",
     "nav": "69.67",
     "navDate": "2026年12月1日",
-    "oneYear": "1.19",
+    "oneYear": "3.54",
     "shareClass": "A2",
     "slug": "blackrock-latin-american-fund-a2-eur",
-    "threeYear": "10.11",
+    "threeYear": "5.46",
     "url": "https://www.blackrock.com/tw/products/229826/blackrock-latin-american-fund-a2-eur",
-    "ytd": "1.61"
+    "ytd": "7.35"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229826/blackrock-latin-american-fund-a2-eur"

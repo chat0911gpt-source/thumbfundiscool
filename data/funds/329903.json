@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-02",
   "pageName": "貝萊德世界黃金基金 | A10",
-  "pointCount": 1032,
+  "pointCount": 1033,
   "points": [
     [
       "2022-10-19",
@@ -4130,6 +4130,10 @@
     [
       "2026-12-01",
       25.27
+    ],
+    [
+      "2026-12-02",
+      25.53
     ]
   ],
   "product": {
@@ -4142,12 +4146,12 @@
     "name": "貝萊德世界黃金基金",
     "nav": "25.27",
     "navDate": "2026年12月1日",
-    "oneYear": "14.02",
+    "oneYear": "-1.15",
     "shareClass": "",
     "slug": "blackrock-world-gold-fund",
-    "threeYear": "189.98",
+    "threeYear": "169.29",
     "url": "https://www.blackrock.com/tw/products/329903/blackrock-world-gold-fund",
-    "ytd": "-8.76"
+    "ytd": "-8.69"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/329903/blackrock-world-gold-fund"
