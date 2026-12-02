@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-30",
+  "latestDate": "2026-12-01",
   "pageName": "貝萊德環球債券機會基金 | B2 避險股份",
-  "pointCount": 223,
+  "pointCount": 224,
   "points": [
     [
       "2026-01-14",
@@ -894,18 +894,22 @@
     [
       "2026-11-30",
       956.0
+    ],
+    [
+      "2026-12-01",
+      957.0
     ]
   ],
   "product": {
     "classLabel": "ID 347731",
     "currency": "",
-    "display": "貝萊德環球債券機會基金｜ID 347731｜淨值 956.00｜2026年11月30日",
+    "display": "貝萊德環球債券機會基金｜ID 347731｜淨值 957.00｜2026年12月1日",
     "hedged": false,
     "id": "347731",
     "inceptionDate": "2026年1月14日",
     "name": "貝萊德環球債券機會基金",
-    "nav": "956.00",
-    "navDate": "2026年11月30日",
+    "nav": "957.00",
+    "navDate": "2026年12月1日",
     "oneYear": "-",
     "shareClass": "",
     "slug": "blackrock-fixed-income-global-opportunities-fund",

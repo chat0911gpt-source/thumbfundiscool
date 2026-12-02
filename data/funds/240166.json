@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-30",
+  "latestDate": "2026-12-01",
   "pageName": "貝萊德寶利基金 | 累積類型",
-  "pointCount": 6726,
+  "pointCount": 6727,
   "points": [
     [
       "1999-05-11",
@@ -26906,18 +26906,22 @@
     [
       "2026-11-30",
       140.7
+    ],
+    [
+      "2026-12-01",
+      145.43
     ]
   ],
   "product": {
     "classLabel": "ID 240166",
     "currency": "",
-    "display": "貝萊德寶利基金｜ID 240166｜淨值 140.70｜2026年11月30日",
+    "display": "貝萊德寶利基金｜ID 240166｜淨值 145.43｜2026年12月1日",
     "hedged": false,
     "id": "240166",
     "inceptionDate": "1999年5月10日",
     "name": "貝萊德寶利基金",
-    "nav": "140.70",
-    "navDate": "2026年11月30日",
+    "nav": "145.43",
+    "navDate": "2026年12月1日",
     "oneYear": "87.67",
     "shareClass": "",
     "slug": "blackrock-baoli-fund",

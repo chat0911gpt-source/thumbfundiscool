@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-30",
+  "latestDate": "2026-12-01",
   "pageName": "貝萊德新興市場當地債券基金 | A2",
-  "pointCount": 4976,
+  "pointCount": 4977,
   "points": [
     [
       "2007-02-05",
@@ -19906,18 +19906,22 @@
     [
       "2026-11-30",
       25.1
+    ],
+    [
+      "2026-12-01",
+      25.12
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德新興市場當地債券基金｜A2 EUR｜淨值 25.10｜2026年11月30日",
+    "display": "貝萊德新興市場當地債券基金｜A2 EUR｜淨值 25.12｜2026年12月1日",
     "hedged": false,
     "id": "229844",
     "inceptionDate": "2007年2月2日",
     "name": "貝萊德新興市場當地債券基金",
-    "nav": "25.10",
-    "navDate": "2026年11月30日",
+    "nav": "25.12",
+    "navDate": "2026年12月1日",
     "oneYear": "6.92",
     "shareClass": "A2",
     "slug": "blackrock-emerging-markets-local-currency-bond-fund-a2-eur",

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-30",
+  "latestDate": "2026-12-01",
   "pageName": "貝萊德中國基金 | A2 避險股份",
-  "pointCount": 3157,
+  "pointCount": 3158,
   "points": [
     [
       "2014-02-26",
@@ -12630,18 +12630,22 @@
     [
       "2026-11-30",
       12.6
+    ],
+    [
+      "2026-12-01",
+      12.56
     ]
   ],
   "product": {
     "classLabel": "A2 AUD 避險",
     "currency": "AUD",
-    "display": "貝萊德中國基金｜A2 AUD 避險｜淨值 12.60｜2026年11月30日",
+    "display": "貝萊德中國基金｜A2 AUD 避險｜淨值 12.56｜2026年12月1日",
     "hedged": true,
     "id": "260707",
     "inceptionDate": "2014年2月26日",
     "name": "貝萊德中國基金",
-    "nav": "12.60",
-    "navDate": "2026年11月30日",
+    "nav": "12.56",
+    "navDate": "2026年12月1日",
     "oneYear": "-16.59",
     "shareClass": "A2",
     "slug": "bgf-china-fund-a2-aud-hedged",

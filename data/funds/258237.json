@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-30",
+  "latestDate": "2026-12-01",
   "pageName": "貝萊德環球債券機會基金 | Class I2",
-  "pointCount": 3281,
+  "pointCount": 3282,
   "points": [
     [
       "2013-10-30",
@@ -13126,18 +13126,22 @@
     [
       "2026-11-30",
       15.11
+    ],
+    [
+      "2026-12-01",
+      15.13
     ]
   ],
   "product": {
     "classLabel": "I2 USD",
     "currency": "USD",
-    "display": "貝萊德環球債券機會基金｜I2 USD｜淨值 15.11｜2026年11月30日",
+    "display": "貝萊德環球債券機會基金｜I2 USD｜淨值 15.13｜2026年12月1日",
     "hedged": false,
     "id": "258237",
     "inceptionDate": "2013年10月30日",
     "name": "貝萊德環球債券機會基金",
-    "nav": "15.11",
-    "navDate": "2026年11月30日",
+    "nav": "15.13",
+    "navDate": "2026年12月1日",
     "oneYear": "0.87",
     "shareClass": "I2",
     "slug": "blackrock-fixed-income-global-opp-i2-usd-fund",

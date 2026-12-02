@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-30",
+  "latestDate": "2026-12-01",
   "pageName": "貝萊德美元優質債券基金 | A2",
-  "pointCount": 5376,
+  "pointCount": 5377,
   "points": [
     [
       "2005-07-01",
@@ -21506,18 +21506,22 @@
     [
       "2026-11-30",
       34.7
+    ],
+    [
+      "2026-12-01",
+      34.63
     ]
   ],
   "product": {
     "classLabel": "A2 USD",
     "currency": "USD",
-    "display": "貝萊德美元優質債券基金｜A2 USD｜淨值 34.70｜2026年11月30日",
+    "display": "貝萊德美元優質債券基金｜A2 USD｜淨值 34.63｜2026年12月1日",
     "hedged": false,
     "id": "228548",
     "inceptionDate": "1989年4月7日",
     "name": "貝萊德美元優質債券基金",
-    "nav": "34.70",
-    "navDate": "2026年11月30日",
+    "nav": "34.63",
+    "navDate": "2026年12月1日",
     "oneYear": "-1.25",
     "shareClass": "A2",
     "slug": "blackrock-us-dollar-bond-fund-a2-usd",

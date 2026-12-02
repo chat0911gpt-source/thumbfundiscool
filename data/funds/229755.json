@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-30",
+  "latestDate": "2026-12-01",
   "pageName": "貝萊德環球非投資等級債券基金 | A2",
-  "pointCount": 4892,
+  "pointCount": 4893,
   "points": [
     [
       "2007-06-08",
@@ -19570,24 +19570,28 @@
     [
       "2026-11-30",
       33.47
+    ],
+    [
+      "2026-12-01",
+      33.47
     ]
   ],
   "product": {
     "classLabel": "A2 USD",
     "currency": "USD",
-    "display": "貝萊德環球非投資等級債券基金｜A2 USD｜淨值 33.47｜2026年11月30日",
+    "display": "貝萊德環球非投資等級債券基金｜A2 USD｜淨值 33.47｜2026年12月1日",
     "hedged": false,
     "id": "229755",
     "inceptionDate": "2007年6月8日",
     "name": "貝萊德環球非投資等級債券基金",
     "nav": "33.47",
-    "navDate": "2026年11月30日",
-    "oneYear": "1.02",
+    "navDate": "2026年12月1日",
+    "oneYear": "0.54",
     "shareClass": "A2",
     "slug": "blackrock-global-high-yield-bond-fund-a2-usd",
-    "threeYear": "25.63",
+    "threeYear": "20.40",
     "url": "https://www.blackrock.com/tw/products/229755/blackrock-global-high-yield-bond-fund-a2-usd",
-    "ytd": "-0.09"
+    "ytd": "-0.27"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229755/blackrock-global-high-yield-bond-fund-a2-usd"

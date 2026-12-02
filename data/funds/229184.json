@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-30",
+  "latestDate": "2026-12-01",
   "pageName": "貝萊德環球政府債券基金 | C2 避險股份",
-  "pointCount": 4891,
+  "pointCount": 4892,
   "points": [
     [
       "2007-06-11",
@@ -19566,24 +19566,28 @@
     [
       "2026-11-30",
       16.19
+    ],
+    [
+      "2026-12-01",
+      16.16
     ]
   ],
   "product": {
     "classLabel": "C2 EUR 避險",
     "currency": "EUR",
-    "display": "貝萊德環球政府債券基金｜C2 EUR 避險｜淨值 16.19｜2026年11月30日",
+    "display": "貝萊德環球政府債券基金｜C2 EUR 避險｜淨值 16.16｜2026年12月1日",
     "hedged": true,
     "id": "229184",
     "inceptionDate": "2002年7月1日",
     "name": "貝萊德環球政府債券基金",
-    "nav": "16.19",
-    "navDate": "2026年11月30日",
-    "oneYear": "-4.44",
+    "nav": "16.16",
+    "navDate": "2026年12月1日",
+    "oneYear": "-4.09",
     "shareClass": "C2",
     "slug": "blackrock-global-government-bond-fund-c2-eur-hedged",
-    "threeYear": "1.70",
+    "threeYear": "-1.10",
     "url": "https://www.blackrock.com/tw/products/229184/blackrock-global-government-bond-fund-c2-eur-hedged",
-    "ytd": "-3.81"
+    "ytd": "-3.52"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229184/blackrock-global-government-bond-fund-c2-eur-hedged"

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-27",
+  "latestDate": "2026-11-30",
   "pageName": "貝萊德享退休系列2030目標日期組合基金 | 累積類型",
-  "pointCount": 1906,
+  "pointCount": 1907,
   "points": [
     [
       "2018-07-25",
@@ -7626,18 +7626,22 @@
     [
       "2026-11-27",
       14.11
+    ],
+    [
+      "2026-11-30",
+      14.17
     ]
   ],
   "product": {
     "classLabel": "ID 297801",
     "currency": "",
-    "display": "貝萊德享退休系列2030目標日期組合基金｜ID 297801｜淨值 14.11｜2026年11月27日",
+    "display": "貝萊德享退休系列2030目標日期組合基金｜ID 297801｜淨值 14.17｜2026年11月30日",
     "hedged": false,
     "id": "297801",
     "inceptionDate": "2018年7月25日",
     "name": "貝萊德享退休系列2030目標日期組合基金",
-    "nav": "14.11",
-    "navDate": "2026年11月27日",
+    "nav": "14.17",
+    "navDate": "2026年11月30日",
     "oneYear": "10.37",
     "shareClass": "",
     "slug": "blackrock-lifepath-series-2030-target-date-fund-of-funds-aggregate",

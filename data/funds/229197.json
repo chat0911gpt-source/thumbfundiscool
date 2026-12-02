@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-11-30",
+  "latestDate": "2026-12-01",
   "pageName": "貝萊德環球前瞻股票基金 | A2",
-  "pointCount": 5373,
+  "pointCount": 5374,
   "points": [
     [
       "2005-07-01",
@@ -21494,18 +21494,22 @@
     [
       "2026-11-30",
       92.64
+    ],
+    [
+      "2026-12-01",
+      94.12
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德環球前瞻股票基金｜A2 EUR｜淨值 92.64｜2026年11月30日",
+    "display": "貝萊德環球前瞻股票基金｜A2 EUR｜淨值 94.12｜2026年12月1日",
     "hedged": false,
     "id": "229197",
     "inceptionDate": "2001年6月28日",
     "name": "貝萊德環球前瞻股票基金",
-    "nav": "92.64",
-    "navDate": "2026年11月30日",
+    "nav": "94.12",
+    "navDate": "2026年12月1日",
     "oneYear": "-1.02",
     "shareClass": "A2",
     "slug": "blackrock-global-opportunities-fund-a2-eur",
