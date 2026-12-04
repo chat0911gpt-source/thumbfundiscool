@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-02",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德ESG社會責任多元資產基金 | A2 避險股份",
-  "pointCount": 4174,
+  "pointCount": 4175,
   "points": [
     [
       "2010-04-16",
@@ -16698,24 +16698,28 @@
     [
       "2026-12-02",
       66.26
+    ],
+    [
+      "2026-12-03",
+      66.44
     ]
   ],
   "product": {
     "classLabel": "A2 USD 避險",
     "currency": "USD",
-    "display": "貝萊德ESG社會責任多元資產基金｜A2 USD 避險｜淨值 66.05｜2026年12月1日",
+    "display": "貝萊德ESG社會責任多元資產基金｜A2 USD 避險｜淨值 66.44｜2026年12月3日",
     "hedged": true,
     "id": "229685",
     "inceptionDate": "2010年4月16日",
     "name": "貝萊德ESG社會責任多元資產基金",
-    "nav": "66.05",
-    "navDate": "2026年12月1日",
-    "oneYear": "9.56",
+    "nav": "66.44",
+    "navDate": "2026年12月3日",
+    "oneYear": "8.80",
     "shareClass": "A2",
     "slug": "blackrock-esg-multiasset-fund-a2-usd-hedged",
-    "threeYear": "44.39",
+    "threeYear": "35.26",
     "url": "https://www.blackrock.com/tw/products/229685/blackrock-esg-multiasset-fund-a2-usd-hedged",
-    "ytd": "9.02"
+    "ytd": "7.86"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229685/blackrock-esg-multiasset-fund-a2-usd-hedged"

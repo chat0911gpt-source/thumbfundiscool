@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-02",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德美元非投資等級債券基金 | A3 避險股份",
-  "pointCount": 3949,
+  "pointCount": 3950,
   "points": [
     [
       "2011-03-04",
@@ -15798,24 +15798,28 @@
     [
       "2026-12-02",
       9.71
+    ],
+    [
+      "2026-12-03",
+      9.7
     ]
   ],
   "product": {
     "classLabel": "A3 AUD 避險",
     "currency": "AUD",
-    "display": "貝萊德美元非投資等級債券基金｜A3 AUD 避險｜淨值 9.71｜2026年12月1日",
+    "display": "貝萊德美元非投資等級債券基金｜A3 AUD 避險｜淨值 9.70｜2026年12月3日",
     "hedged": true,
     "id": "228398",
     "inceptionDate": "2011年3月4日",
     "name": "貝萊德美元非投資等級債券基金",
-    "nav": "9.71",
-    "navDate": "2026年12月1日",
-    "oneYear": "0.15",
+    "nav": "9.70",
+    "navDate": "2026年12月3日",
+    "oneYear": "0.64",
     "shareClass": "A3",
     "slug": "blackrock-us-dollar-high-yield-bond-fund-a3-aud-hedged",
-    "threeYear": "17.49",
+    "threeYear": "18.07",
     "url": "https://www.blackrock.com/tw/products/228398/blackrock-us-dollar-high-yield-bond-fund-a3-aud-hedged",
-    "ytd": "-0.62"
+    "ytd": "-0.13"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/228398/blackrock-us-dollar-high-yield-bond-fund-a3-aud-hedged"

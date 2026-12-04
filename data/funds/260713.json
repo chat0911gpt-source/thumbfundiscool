@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-02",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德拉丁美洲基金 | A2 避險股份",
-  "pointCount": 3202,
+  "pointCount": 3203,
   "points": [
     [
       "2014-02-26",
@@ -12810,24 +12810,28 @@
     [
       "2026-12-02",
       9.7
+    ],
+    [
+      "2026-12-03",
+      9.61
     ]
   ],
   "product": {
     "classLabel": "A2 AUD 避險",
     "currency": "AUD",
-    "display": "貝萊德拉丁美洲基金｜A2 AUD 避險｜淨值 9.91｜2026年12月1日",
+    "display": "貝萊德拉丁美洲基金｜A2 AUD 避險｜淨值 9.61｜2026年12月3日",
     "hedged": true,
     "id": "260713",
     "inceptionDate": "2014年2月26日",
     "name": "貝萊德拉丁美洲基金",
-    "nav": "9.91",
-    "navDate": "2026年12月1日",
-    "oneYear": "-2.02",
+    "nav": "9.61",
+    "navDate": "2026年12月3日",
+    "oneYear": "-3.02",
     "shareClass": "A2",
     "slug": "bgf-latin-american-fund-a2-aud-hedged",
-    "threeYear": "11.11",
+    "threeYear": "0.81",
     "url": "https://www.blackrock.com/tw/products/260713/bgf-latin-american-fund-a2-aud-hedged",
-    "ytd": "-3.19"
+    "ytd": "-0.60"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/260713/bgf-latin-american-fund-a2-aud-hedged"

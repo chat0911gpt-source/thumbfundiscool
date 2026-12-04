@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-02",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德全球智慧數據股票入息基金 | B11",
-  "pointCount": 291,
+  "pointCount": 292,
   "points": [
     [
       "2025-10-08",
@@ -1166,24 +1166,28 @@
     [
       "2026-12-02",
       10.08
+    ],
+    [
+      "2026-12-03",
+      10.07
     ]
   ],
   "product": {
     "classLabel": "ID 346199",
     "currency": "",
-    "display": "貝萊德全球智慧數據股票入息基金｜ID 346199｜淨值 10.05｜2026年12月1日",
+    "display": "貝萊德全球智慧數據股票入息基金｜ID 346199｜淨值 10.07｜2026年12月3日",
     "hedged": false,
     "id": "346199",
     "inceptionDate": "2025年10月8日",
     "name": "貝萊德全球智慧數據股票入息基金",
-    "nav": "10.05",
-    "navDate": "2026年12月1日",
-    "oneYear": "13.96",
+    "nav": "10.07",
+    "navDate": "2026年12月3日",
+    "oneYear": "9.81",
     "shareClass": "",
     "slug": "blackrock-systematic-global-equity-high-income-fund",
     "threeYear": "-",
     "url": "https://www.blackrock.com/tw/products/346199/blackrock-systematic-global-equity-high-income-fund",
-    "ytd": "12.56"
+    "ytd": "8.64"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/346199/blackrock-systematic-global-equity-high-income-fund"

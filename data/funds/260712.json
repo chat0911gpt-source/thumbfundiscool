@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德智慧數據環球小型企業基金 | A2 避險股份",
-  "pointCount": 3202,
+  "pointCount": 3204,
   "points": [
     [
       "2014-02-26",
@@ -12810,18 +12810,26 @@
     [
       "2026-12-01",
       20.92
+    ],
+    [
+      "2026-12-02",
+      21.01
+    ],
+    [
+      "2026-12-03",
+      21.03
     ]
   ],
   "product": {
     "classLabel": "A2 AUD 避險",
     "currency": "AUD",
-    "display": "貝萊德智慧數據環球小型企業基金｜A2 AUD 避險｜淨值 20.92｜2026年12月1日",
+    "display": "貝萊德智慧數據環球小型企業基金｜A2 AUD 避險｜淨值 21.03｜2026年12月3日",
     "hedged": true,
     "id": "260712",
     "inceptionDate": "2014年2月26日",
     "name": "貝萊德智慧數據環球小型企業基金",
-    "nav": "20.92",
-    "navDate": "2026年12月1日",
+    "nav": "21.03",
+    "navDate": "2026年12月3日",
     "oneYear": "13.24",
     "shareClass": "A2",
     "slug": "bgf-global-smallcap-fund-a2-aud-hedged",

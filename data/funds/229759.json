@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-02",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德環球非投資等級債券基金 | A3 避險股份",
-  "pointCount": 5379,
+  "pointCount": 5380,
   "points": [
     [
       "2005-07-01",
@@ -21518,24 +21518,28 @@
     [
       "2026-12-02",
       4.05
+    ],
+    [
+      "2026-12-03",
+      4.05
     ]
   ],
   "product": {
     "classLabel": "A3 EUR 避險",
     "currency": "EUR",
-    "display": "貝萊德環球非投資等級債券基金｜A3 EUR 避險｜淨值 4.05｜2026年12月1日",
+    "display": "貝萊德環球非投資等級債券基金｜A3 EUR 避險｜淨值 4.05｜2026年12月3日",
     "hedged": true,
     "id": "229759",
     "inceptionDate": "2003年9月1日",
     "name": "貝萊德環球非投資等級債券基金",
     "nav": "4.05",
-    "navDate": "2026年12月1日",
-    "oneYear": "-1.62",
+    "navDate": "2026年12月3日",
+    "oneYear": "-1.13",
     "shareClass": "A3",
     "slug": "blackrock-global-high-yield-bond-fund-a3-eur-hedged",
-    "threeYear": "13.40",
+    "threeYear": "13.97",
     "url": "https://www.blackrock.com/tw/products/229759/blackrock-global-high-yield-bond-fund-a3-eur-hedged",
-    "ytd": "-2.32"
+    "ytd": "-1.83"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229759/blackrock-global-high-yield-bond-fund-a3-eur-hedged"

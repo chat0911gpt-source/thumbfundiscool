@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-02",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德新興市場當地債券基金 | A3",
-  "pointCount": 4978,
+  "pointCount": 4979,
   "points": [
     [
       "2007-02-05",
@@ -19914,24 +19914,28 @@
     [
       "2026-12-02",
       2.71
+    ],
+    [
+      "2026-12-03",
+      2.71
     ]
   ],
   "product": {
     "classLabel": "A3 EUR",
     "currency": "EUR",
-    "display": "貝萊德新興市場當地債券基金｜A3 EUR｜淨值 2.70｜2026年12月1日",
+    "display": "貝萊德新興市場當地債券基金｜A3 EUR｜淨值 2.71｜2026年12月3日",
     "hedged": false,
     "id": "229846",
     "inceptionDate": "2007年2月2日",
     "name": "貝萊德新興市場當地債券基金",
-    "nav": "2.70",
-    "navDate": "2026年12月1日",
-    "oneYear": "4.40",
+    "nav": "2.71",
+    "navDate": "2026年12月3日",
+    "oneYear": "3.46",
     "shareClass": "A3",
     "slug": "blackrock-emerging-markets-local-currency-bond-fund-a3-eur",
-    "threeYear": "15.70",
+    "threeYear": "11.95",
     "url": "https://www.blackrock.com/tw/products/229846/blackrock-emerging-markets-local-currency-bond-fund-a3-eur",
-    "ytd": "2.84"
+    "ytd": "3.22"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229846/blackrock-emerging-markets-local-currency-bond-fund-a3-eur"

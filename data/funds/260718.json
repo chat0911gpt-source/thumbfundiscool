@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-02",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德世界健康科學基金 | A2 避險股份",
-  "pointCount": 3203,
+  "pointCount": 3204,
   "points": [
     [
       "2014-02-26",
@@ -12814,24 +12814,28 @@
     [
       "2026-12-02",
       26.83
+    ],
+    [
+      "2026-12-03",
+      26.66
     ]
   ],
   "product": {
     "classLabel": "A2 AUD 避險",
     "currency": "AUD",
-    "display": "貝萊德世界健康科學基金｜A2 AUD 避險｜淨值 26.61｜2026年12月1日",
+    "display": "貝萊德世界健康科學基金｜A2 AUD 避險｜淨值 26.66｜2026年12月3日",
     "hedged": true,
     "id": "260718",
     "inceptionDate": "2014年2月26日",
     "name": "貝萊德世界健康科學基金",
-    "nav": "26.61",
-    "navDate": "2026年12月1日",
-    "oneYear": "22.79",
+    "nav": "26.66",
+    "navDate": "2026年12月3日",
+    "oneYear": "11.70",
     "shareClass": "A2",
     "slug": "bgf-world-healthscience-fund-a2-aud-hedged",
-    "threeYear": "39.48",
+    "threeYear": "31.97",
     "url": "https://www.blackrock.com/tw/products/260718/bgf-world-healthscience-fund-a2-aud-hedged",
-    "ytd": "14.22"
+    "ytd": "12.31"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/260718/bgf-world-healthscience-fund-a2-aud-hedged"

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-02",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德環球非投資等級債券基金 | A3",
-  "pointCount": 5379,
+  "pointCount": 5380,
   "points": [
     [
       "2005-07-01",
@@ -21518,24 +21518,28 @@
     [
       "2026-12-02",
       7.28
+    ],
+    [
+      "2026-12-03",
+      7.27
     ]
   ],
   "product": {
     "classLabel": "A3 USD",
     "currency": "USD",
-    "display": "貝萊德環球非投資等級債券基金｜A3 USD｜淨值 7.28｜2026年12月1日",
+    "display": "貝萊德環球非投資等級債券基金｜A3 USD｜淨值 7.27｜2026年12月3日",
     "hedged": false,
     "id": "229756",
     "inceptionDate": "2007年6月8日",
     "name": "貝萊德環球非投資等級債券基金",
-    "nav": "7.28",
-    "navDate": "2026年12月1日",
-    "oneYear": "0.07",
+    "nav": "7.27",
+    "navDate": "2026年12月3日",
+    "oneYear": "0.57",
     "shareClass": "A3",
     "slug": "blackrock-global-high-yield-bond-fund-a3-usd",
-    "threeYear": "19.88",
+    "threeYear": "20.47",
     "url": "https://www.blackrock.com/tw/products/229756/blackrock-global-high-yield-bond-fund-a3-usd",
-    "ytd": "-0.67"
+    "ytd": "-0.18"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229756/blackrock-global-high-yield-bond-fund-a3-usd"

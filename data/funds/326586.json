@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-02",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德ESG社會責任多元資產基金 | A10 避險股份",
-  "pointCount": 1171,
+  "pointCount": 1172,
   "points": [
     [
       "2022-03-30",
@@ -4686,18 +4686,22 @@
     [
       "2026-12-02",
       10.19
+    ],
+    [
+      "2026-12-03",
+      10.22
     ]
   ],
   "product": {
     "classLabel": "ID 326586",
     "currency": "",
-    "display": "貝萊德ESG社會責任多元資產基金｜ID 326586｜淨值 10.16｜2026年12月1日",
+    "display": "貝萊德ESG社會責任多元資產基金｜ID 326586｜淨值 10.22｜2026年12月3日",
     "hedged": false,
     "id": "326586",
     "inceptionDate": "2022年3月30日",
     "name": "貝萊德ESG社會責任多元資產基金",
-    "nav": "10.16",
-    "navDate": "2026年12月1日",
+    "nav": "10.22",
+    "navDate": "2026年12月3日",
     "oneYear": "8.86",
     "shareClass": "",
     "slug": "blackrock-esg-multi-asset-fund",

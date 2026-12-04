@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-02",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德世界地產證券基金 | A10",
-  "pointCount": 1028,
+  "pointCount": 1029,
   "points": [
     [
       "2022-10-26",
@@ -4114,24 +4114,28 @@
     [
       "2026-12-02",
       9.6
+    ],
+    [
+      "2026-12-03",
+      9.6
     ]
   ],
   "product": {
     "classLabel": "ID 329977",
     "currency": "",
-    "display": "貝萊德世界地產證券基金｜ID 329977｜淨值 9.54｜2026年12月1日",
+    "display": "貝萊德世界地產證券基金｜ID 329977｜淨值 9.60｜2026年12月3日",
     "hedged": false,
     "id": "329977",
     "inceptionDate": "2022年10月26日",
     "name": "貝萊德世界地產證券基金",
-    "nav": "9.54",
-    "navDate": "2026年12月1日",
-    "oneYear": "2.31",
+    "nav": "9.60",
+    "navDate": "2026年12月3日",
+    "oneYear": "2.94",
     "shareClass": "",
     "slug": "blackrock-world-real-estate-securities-fund",
-    "threeYear": "21.99",
+    "threeYear": "22.74",
     "url": "https://www.blackrock.com/tw/products/329977/blackrock-world-real-estate-securities-fund",
-    "ytd": "3.52"
+    "ytd": "4.16"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/329977/blackrock-world-real-estate-securities-fund"

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-02",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德全球通膨連結債券基金 | A2",
-  "pointCount": 4384,
+  "pointCount": 4385,
   "points": [
     [
       "2009-06-19",
@@ -17538,24 +17538,28 @@
     [
       "2026-12-02",
       17.11
+    ],
+    [
+      "2026-12-03",
+      17.09
     ]
   ],
   "product": {
     "classLabel": "A2 USD",
     "currency": "USD",
-    "display": "貝萊德全球通膨連結債券基金｜A2 USD｜淨值 17.13｜2026年12月1日",
+    "display": "貝萊德全球通膨連結債券基金｜A2 USD｜淨值 17.09｜2026年12月3日",
     "hedged": false,
     "id": "228341",
     "inceptionDate": "2009年6月19日",
     "name": "貝萊德全球通膨連結債券基金",
-    "nav": "17.13",
-    "navDate": "2026年12月1日",
-    "oneYear": "0.23",
+    "nav": "17.09",
+    "navDate": "2026年12月3日",
+    "oneYear": "-0.46",
     "shareClass": "A2",
     "slug": "blackrock-global-inflation-linked-bond-fund-a2-usd",
-    "threeYear": "10.88",
+    "threeYear": "8.08",
     "url": "https://www.blackrock.com/tw/products/228341/blackrock-global-inflation-linked-bond-fund-a2-usd",
-    "ytd": "0.53"
+    "ytd": "0.00"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/228341/blackrock-global-inflation-linked-bond-fund-a2-usd"

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德環球資產配置基金 | A2",
-  "pointCount": 5377,
+  "pointCount": 5379,
   "points": [
     [
       "2005-07-01",
@@ -21510,18 +21510,26 @@
     [
       "2026-12-01",
       86.83
+    ],
+    [
+      "2026-12-02",
+      87.26
+    ],
+    [
+      "2026-12-03",
+      87.59
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德環球資產配置基金｜A2 EUR｜淨值 86.83｜2026年12月1日",
+    "display": "貝萊德環球資產配置基金｜A2 EUR｜淨值 87.59｜2026年12月3日",
     "hedged": false,
     "id": "228272",
     "inceptionDate": "2002年7月31日",
     "name": "貝萊德環球資產配置基金",
-    "nav": "86.83",
-    "navDate": "2026年12月1日",
+    "nav": "87.59",
+    "navDate": "2026年12月3日",
     "oneYear": "8.85",
     "shareClass": "A2",
     "slug": "blackrock-global-allocation-fund-a2-eur",

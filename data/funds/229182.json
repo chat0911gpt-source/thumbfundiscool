@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-02",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德環球政府債券基金 | A3 避險股份",
-  "pointCount": 4893,
+  "pointCount": 4894,
   "points": [
     [
       "2007-06-11",
@@ -19574,18 +19574,22 @@
     [
       "2026-12-02",
       14.43
+    ],
+    [
+      "2026-12-03",
+      14.44
     ]
   ],
   "product": {
     "classLabel": "A3 EUR 避險",
     "currency": "EUR",
-    "display": "貝萊德環球政府債券基金｜A3 EUR 避險｜淨值 14.46｜2026年12月1日",
+    "display": "貝萊德環球政府債券基金｜A3 EUR 避險｜淨值 14.44｜2026年12月3日",
     "hedged": true,
     "id": "229182",
     "inceptionDate": "2003年6月2日",
     "name": "貝萊德環球政府債券基金",
-    "nav": "14.46",
-    "navDate": "2026年12月1日",
+    "nav": "14.44",
+    "navDate": "2026年12月3日",
     "oneYear": "-2.94",
     "shareClass": "A3",
     "slug": "blackrock-global-government-bond-fund-a3-eur-hedged",

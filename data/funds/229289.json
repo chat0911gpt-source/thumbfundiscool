@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-02",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德拉丁美洲基金 | D2",
-  "pointCount": 5153,
+  "pointCount": 5154,
   "points": [
     [
       "2006-05-19",
@@ -20614,24 +20614,28 @@
     [
       "2026-12-02",
       79.35
+    ],
+    [
+      "2026-12-03",
+      78.99
     ]
   ],
   "product": {
     "classLabel": "C2 EUR",
     "currency": "EUR",
-    "display": "貝萊德拉丁美洲基金｜C2 EUR｜淨值 80.97｜2026年12月1日",
+    "display": "貝萊德拉丁美洲基金｜C2 EUR｜淨值 78.99｜2026年12月3日",
     "hedged": false,
     "id": "229289",
     "inceptionDate": "2007年2月28日",
     "name": "貝萊德拉丁美洲基金",
-    "nav": "80.97",
-    "navDate": "2026年12月1日",
-    "oneYear": "1.98",
+    "nav": "78.99",
+    "navDate": "2026年12月3日",
+    "oneYear": "4.31",
     "shareClass": "C2",
     "slug": "blackrock-latin-american-fund-c2-eur",
-    "threeYear": "12.62",
+    "threeYear": "7.84",
     "url": "https://www.blackrock.com/tw/products/229289/blackrock-latin-american-fund-c2-eur",
-    "ytd": "2.25"
+    "ytd": "8.07"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/229289/blackrock-latin-american-fund-c2-eur"

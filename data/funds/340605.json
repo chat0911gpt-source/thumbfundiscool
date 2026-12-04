@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-01",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德世界健康科學基金 | B10",
-  "pointCount": 488,
+  "pointCount": 490,
   "points": [
     [
       "2024-12-18",
@@ -1954,24 +1954,32 @@
     [
       "2026-12-01",
       10.67
+    ],
+    [
+      "2026-12-02",
+      10.75
+    ],
+    [
+      "2026-12-03",
+      10.69
     ]
   ],
   "product": {
     "classLabel": "ID 340605",
     "currency": "",
-    "display": "貝萊德世界健康科學基金｜ID 340605｜淨值 10.67｜2026年12月1日",
+    "display": "貝萊德世界健康科學基金｜ID 340605｜淨值 10.69｜2026年12月3日",
     "hedged": false,
     "id": "340605",
     "inceptionDate": "2024年12月18日",
     "name": "貝萊德世界健康科學基金",
-    "nav": "10.67",
-    "navDate": "2026年12月1日",
-    "oneYear": "8.25",
+    "nav": "10.69",
+    "navDate": "2026年12月3日",
+    "oneYear": "8.85",
     "shareClass": "",
     "slug": "blackrock-world-healthscience-fund",
     "threeYear": "-",
     "url": "https://www.blackrock.com/tw/products/340605/blackrock-world-healthscience-fund",
-    "ytd": "9.52"
+    "ytd": "10.13"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/340605/blackrock-world-healthscience-fund"

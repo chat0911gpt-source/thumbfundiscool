@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-02",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德全球股票收益基金 | A10",
-  "pointCount": 1028,
+  "pointCount": 1029,
   "points": [
     [
       "2022-10-26",
@@ -4114,24 +4114,28 @@
     [
       "2026-12-02",
       11.45
+    ],
+    [
+      "2026-12-03",
+      11.29
     ]
   ],
   "product": {
     "classLabel": "ID 329973",
     "currency": "",
-    "display": "貝萊德全球股票收益基金｜ID 329973｜淨值 11.44｜2026年12月1日",
+    "display": "貝萊德全球股票收益基金｜ID 329973｜淨值 11.29｜2026年12月3日",
     "hedged": false,
     "id": "329973",
     "inceptionDate": "2022年10月26日",
     "name": "貝萊德全球股票收益基金",
-    "nav": "11.44",
-    "navDate": "2026年12月1日",
-    "oneYear": "10.07",
+    "nav": "11.29",
+    "navDate": "2026年12月3日",
+    "oneYear": "3.86",
     "shareClass": "",
     "slug": "blackrock-global-equity-income-fund",
-    "threeYear": "53.68",
+    "threeYear": "35.89",
     "url": "https://www.blackrock.com/tw/products/329973/blackrock-global-equity-income-fund",
-    "ytd": "7.84"
+    "ytd": "3.02"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/329973/blackrock-global-equity-income-fund"

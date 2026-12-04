@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-02",
+  "latestDate": "2026-12-03",
   "pageName": "貝萊德歐洲基金 | A2 避險股份",
-  "pointCount": 3203,
+  "pointCount": 3204,
   "points": [
     [
       "2014-02-26",
@@ -12814,24 +12814,28 @@
     [
       "2026-12-02",
       24.21
+    ],
+    [
+      "2026-12-03",
+      24.29
     ]
   ],
   "product": {
     "classLabel": "A2 NZD 避險",
     "currency": "NZD",
-    "display": "貝萊德歐洲基金｜A2 NZD 避險｜淨值 23.92｜2026年12月1日",
+    "display": "貝萊德歐洲基金｜A2 NZD 避險｜淨值 24.29｜2026年12月3日",
     "hedged": true,
     "id": "260709",
     "inceptionDate": "2014年2月26日",
     "name": "貝萊德歐洲基金",
-    "nav": "23.92",
-    "navDate": "2026年12月1日",
-    "oneYear": "5.50",
+    "nav": "24.29",
+    "navDate": "2026年12月3日",
+    "oneYear": "6.75",
     "shareClass": "A2",
     "slug": "bgf-european-fund-a2-nzd-hedged",
-    "threeYear": "33.89",
+    "threeYear": "21.89",
     "url": "https://www.blackrock.com/tw/products/260709/bgf-european-fund-a2-nzd-hedged",
-    "ytd": "4.90"
+    "ytd": "3.76"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/260709/bgf-european-fund-a2-nzd-hedged"
