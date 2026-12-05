@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-03",
+  "latestDate": "2026-12-04",
   "pageName": "貝萊德歐洲價值型基金 | A2 避險股份",
-  "pointCount": 3204,
+  "pointCount": 3205,
   "points": [
     [
       "2014-02-26",
@@ -12818,18 +12818,22 @@
     [
       "2026-12-03",
       271.52
+    ],
+    [
+      "2026-12-04",
+      272.68
     ]
   ],
   "product": {
     "classLabel": "A2 HKD 避險",
     "currency": "HKD",
-    "display": "貝萊德歐洲價值型基金｜A2 HKD 避險｜淨值 271.52｜2026年12月3日",
+    "display": "貝萊德歐洲價值型基金｜A2 HKD 避險｜淨值 272.68｜2026年12月4日",
     "hedged": true,
     "id": "260720",
     "inceptionDate": "2014年2月26日",
     "name": "貝萊德歐洲價值型基金",
-    "nav": "271.52",
-    "navDate": "2026年12月3日",
+    "nav": "272.68",
+    "navDate": "2026年12月4日",
     "oneYear": "11.41",
     "shareClass": "A2",
     "slug": "bgf-european-value-fund-a2-hkd-hedged",

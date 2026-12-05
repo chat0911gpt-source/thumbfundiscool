@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-03",
+  "latestDate": "2026-12-04",
   "pageName": "貝萊德新興市場中國除外基金 | A2 避險股份",
-  "pointCount": 644,
+  "pointCount": 645,
   "points": [
     [
       "2024-05-13",
@@ -2578,18 +2578,22 @@
     [
       "2026-12-03",
       100.78
+    ],
+    [
+      "2026-12-04",
+      99.11
     ]
   ],
   "product": {
     "classLabel": "ID 334804",
     "currency": "",
-    "display": "貝萊德新興市場中國除外基金｜ID 334804｜淨值 100.78｜2026年12月3日",
+    "display": "貝萊德新興市場中國除外基金｜ID 334804｜淨值 99.11｜2026年12月4日",
     "hedged": false,
     "id": "334804",
     "inceptionDate": "2024年5月13日",
     "name": "貝萊德新興市場中國除外基金",
-    "nav": "100.78",
-    "navDate": "2026年12月3日",
+    "nav": "99.11",
+    "navDate": "2026年12月4日",
     "oneYear": "20.81",
     "shareClass": "",
     "slug": "emerging-markets-ex-china-fund",

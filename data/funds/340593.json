@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-03",
+  "latestDate": "2026-12-04",
   "pageName": "貝萊德環球企業債券基金 | B6 避險股份",
-  "pointCount": 490,
+  "pointCount": 491,
   "points": [
     [
       "2024-12-18",
@@ -1962,18 +1962,22 @@
     [
       "2026-12-03",
       866.0
+    ],
+    [
+      "2026-12-04",
+      867.0
     ]
   ],
   "product": {
     "classLabel": "ID 340593",
     "currency": "",
-    "display": "貝萊德環球企業債券基金｜ID 340593｜淨值 866.00｜2026年12月3日",
+    "display": "貝萊德環球企業債券基金｜ID 340593｜淨值 867.00｜2026年12月4日",
     "hedged": false,
     "id": "340593",
     "inceptionDate": "2024年12月18日",
     "name": "貝萊德環球企業債券基金",
-    "nav": "866.00",
-    "navDate": "2026年12月3日",
+    "nav": "867.00",
+    "navDate": "2026年12月4日",
     "oneYear": "-6.53",
     "shareClass": "",
     "slug": "blackrock-global-corporate-bond-fund",
