@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-07",
   "pageName": "貝萊德iShares安碩世界黃金ETF | 009834",
-  "pointCount": 11,
+  "pointCount": 12,
   "points": [
     [
       "2026-11-20",
@@ -46,18 +46,22 @@
     [
       "2026-12-04",
       15.88
+    ],
+    [
+      "2026-12-07",
+      15.79
     ]
   ],
   "product": {
     "classLabel": "ID 354408",
     "currency": "",
-    "display": "貝萊德iShares安碩世界黃金ETF｜ID 354408｜淨值 15.88｜2026年12月4日",
+    "display": "貝萊德iShares安碩世界黃金ETF｜ID 354408｜淨值 15.79｜2026年12月7日",
     "hedged": false,
     "id": "354408",
     "inceptionDate": "2026年11月20日",
     "name": "貝萊德iShares安碩世界黃金ETF",
-    "nav": "15.88",
-    "navDate": "2026年12月4日",
+    "nav": "15.79",
+    "navDate": "2026年12月7日",
     "oneYear": "-",
     "shareClass": "",
     "slug": "blackrock-ishares-world-gold-etf",
