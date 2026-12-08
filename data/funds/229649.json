@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-07",
   "pageName": "貝萊德歐洲基金 | A2",
-  "pointCount": 5382,
+  "pointCount": 5383,
   "points": [
     [
       "2005-07-01",
@@ -21530,18 +21530,22 @@
     [
       "2026-12-04",
       227.15
+    ],
+    [
+      "2026-12-07",
+      225.78
     ]
   ],
   "product": {
     "classLabel": "A2 USD",
     "currency": "USD",
-    "display": "貝萊德歐洲基金｜A2 USD｜淨值 227.15｜2026年12月4日",
+    "display": "貝萊德歐洲基金｜A2 USD｜淨值 225.78｜2026年12月7日",
     "hedged": false,
     "id": "229649",
     "inceptionDate": "1993年11月30日",
     "name": "貝萊德歐洲基金",
-    "nav": "227.15",
-    "navDate": "2026年12月4日",
+    "nav": "225.78",
+    "navDate": "2026年12月7日",
     "oneYear": "0.15",
     "shareClass": "A2",
     "slug": "blackrock-european-fund-a2-usd",

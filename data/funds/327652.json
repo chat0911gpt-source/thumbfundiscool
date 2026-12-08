@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-03",
+  "latestDate": "2026-12-04",
   "pageName": "貝萊德環球動態趨勢多元資產組合基金 | A月配類型 前收",
-  "pointCount": 1013,
+  "pointCount": 1014,
   "points": [
     [
       "2022-06-17",
@@ -4054,18 +4054,22 @@
     [
       "2026-12-03",
       11.97
+    ],
+    [
+      "2026-12-04",
+      11.93
     ]
   ],
   "product": {
     "classLabel": "ID 327652",
     "currency": "",
-    "display": "貝萊德環球動態趨勢多元資產組合基金｜ID 327652｜淨值 11.97｜2026年12月3日",
+    "display": "貝萊德環球動態趨勢多元資產組合基金｜ID 327652｜淨值 11.93｜2026年12月4日",
     "hedged": false,
     "id": "327652",
     "inceptionDate": "2022年6月17日",
     "name": "貝萊德環球動態趨勢多元資產組合基金",
-    "nav": "11.97",
-    "navDate": "2026年12月3日",
+    "nav": "11.93",
+    "navDate": "2026年12月4日",
     "oneYear": "3.09",
     "shareClass": "",
     "slug": "blackrock-global-dynamic-trends-multi-asset-fund-of-funds-aggregate",

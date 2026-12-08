@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-07",
   "pageName": "貝萊德世界科技基金 | B10",
-  "pointCount": 491,
+  "pointCount": 492,
   "points": [
     [
       "2024-12-18",
@@ -1966,18 +1966,22 @@
     [
       "2026-12-04",
       10.62
+    ],
+    [
+      "2026-12-07",
+      10.29
     ]
   ],
   "product": {
     "classLabel": "ID 340610",
     "currency": "",
-    "display": "貝萊德世界科技基金｜ID 340610｜淨值 10.62｜2026年12月4日",
+    "display": "貝萊德世界科技基金｜ID 340610｜淨值 10.29｜2026年12月7日",
     "hedged": false,
     "id": "340610",
     "inceptionDate": "2024年12月18日",
     "name": "貝萊德世界科技基金",
-    "nav": "10.62",
-    "navDate": "2026年12月4日",
+    "nav": "10.29",
+    "navDate": "2026年12月7日",
     "oneYear": "6.61",
     "shareClass": "",
     "slug": "blackrock-world-technology-fund",

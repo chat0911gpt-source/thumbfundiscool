@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-07",
   "pageName": "貝萊德環球資產配置基金 | A2 避險股份",
-  "pointCount": 491,
+  "pointCount": 492,
   "points": [
     [
       "2024-12-18",
@@ -1966,18 +1966,22 @@
     [
       "2026-12-04",
       1084.0
+    ],
+    [
+      "2026-12-07",
+      1079.0
     ]
   ],
   "product": {
     "classLabel": "ID 340675",
     "currency": "",
-    "display": "貝萊德環球資產配置基金｜ID 340675｜淨值 1,084.00｜2026年12月4日",
+    "display": "貝萊德環球資產配置基金｜ID 340675｜淨值 1,079.00｜2026年12月7日",
     "hedged": false,
     "id": "340675",
     "inceptionDate": "2024年12月18日",
     "name": "貝萊德環球資產配置基金",
-    "nav": "1,084.00",
-    "navDate": "2026年12月4日",
+    "nav": "1,079.00",
+    "navDate": "2026年12月7日",
     "oneYear": "-1.10",
     "shareClass": "",
     "slug": "blackrock-global-allocation-fund",

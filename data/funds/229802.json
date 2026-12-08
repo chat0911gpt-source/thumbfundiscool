@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-07",
   "pageName": "貝萊德日本特別時機基金 | A2",
-  "pointCount": 5251,
+  "pointCount": 5252,
   "points": [
     [
       "2005-07-01",
@@ -21006,18 +21006,22 @@
     [
       "2026-12-04",
       94.51
+    ],
+    [
+      "2026-12-07",
+      93.57
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德日本特別時機基金｜A2 EUR｜淨值 94.51｜2026年12月4日",
+    "display": "貝萊德日本特別時機基金｜A2 EUR｜淨值 93.57｜2026年12月7日",
     "hedged": false,
     "id": "229802",
     "inceptionDate": "2002年2月18日",
     "name": "貝萊德日本特別時機基金",
-    "nav": "94.51",
-    "navDate": "2026年12月4日",
+    "nav": "93.57",
+    "navDate": "2026年12月7日",
     "oneYear": "12.29",
     "shareClass": "A2",
     "slug": "blackrock-japan-small-and-midcap-opportunities-fund-a2-eur",

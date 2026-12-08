@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-07",
   "pageName": "貝萊德世界礦業基金 | C2",
-  "pointCount": 5382,
+  "pointCount": 5383,
   "points": [
     [
       "2005-07-01",
@@ -21530,18 +21530,22 @@
     [
       "2026-12-04",
       67.73
+    ],
+    [
+      "2026-12-07",
+      68.01
     ]
   ],
   "product": {
     "classLabel": "C2 USD",
     "currency": "USD",
-    "display": "貝萊德世界礦業基金｜C2 USD｜淨值 67.73｜2026年12月4日",
+    "display": "貝萊德世界礦業基金｜C2 USD｜淨值 68.01｜2026年12月7日",
     "hedged": false,
     "id": "229987",
     "inceptionDate": "2003年11月24日",
     "name": "貝萊德世界礦業基金",
-    "nav": "67.73",
-    "navDate": "2026年12月4日",
+    "nav": "68.01",
+    "navDate": "2026年12月7日",
     "oneYear": "2.30",
     "shareClass": "C2",
     "slug": "blackrock-world-mining-fund-c2-usd",

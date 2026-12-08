@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-07",
   "pageName": "貝萊德世界地產證券基金 | A2",
-  "pointCount": 3454,
+  "pointCount": 3455,
   "points": [
     [
       "2013-02-27",
@@ -13818,18 +13818,22 @@
     [
       "2026-12-04",
       17.18
+    ],
+    [
+      "2026-12-07",
+      17.26
     ]
   ],
   "product": {
     "classLabel": "A2 USD",
     "currency": "USD",
-    "display": "貝萊德世界地產證券基金｜A2 USD｜淨值 17.18｜2026年12月4日",
+    "display": "貝萊德世界地產證券基金｜A2 USD｜淨值 17.26｜2026年12月7日",
     "hedged": false,
     "id": "249760",
     "inceptionDate": "2013年2月25日",
     "name": "貝萊德世界地產證券基金",
-    "nav": "17.18",
-    "navDate": "2026年12月4日",
+    "nav": "17.26",
+    "navDate": "2026年12月7日",
     "oneYear": "2.89",
     "shareClass": "A2",
     "slug": "blackrock-world-real-estate-securites-a2-usd-fund",

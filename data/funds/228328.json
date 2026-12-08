@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-07",
   "pageName": "貝萊德環球非投資等級債券基金 | A6",
-  "pointCount": 3679,
+  "pointCount": 3680,
   "points": [
     [
       "2012-04-02",
@@ -14718,18 +14718,22 @@
     [
       "2026-12-04",
       5.59
+    ],
+    [
+      "2026-12-07",
+      5.6
     ]
   ],
   "product": {
     "classLabel": "A6 USD",
     "currency": "USD",
-    "display": "貝萊德環球非投資等級債券基金｜A6 USD｜淨值 5.59｜2026年12月4日",
+    "display": "貝萊德環球非投資等級債券基金｜A6 USD｜淨值 5.60｜2026年12月7日",
     "hedged": false,
     "id": "228328",
     "inceptionDate": "2012年4月2日",
     "name": "貝萊德環球非投資等級債券基金",
-    "nav": "5.59",
-    "navDate": "2026年12月4日",
+    "nav": "5.60",
+    "navDate": "2026年12月7日",
     "oneYear": "0.54",
     "shareClass": "A6",
     "slug": "blackrock-global-high-yield-bond-fund-a6-usd",

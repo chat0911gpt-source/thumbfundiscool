@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-07",
   "pageName": "貝萊德新興市場債券基金 | A8 避險股份",
-  "pointCount": 3057,
+  "pointCount": 3058,
   "points": [
     [
       "2014-09-24",
@@ -12230,18 +12230,22 @@
     [
       "2026-12-04",
       76.64
+    ],
+    [
+      "2026-12-07",
+      76.68
     ]
   ],
   "product": {
     "classLabel": "避險",
     "currency": "",
-    "display": "貝萊德新興市場債券基金｜避險｜淨值 76.64｜2026年12月4日",
+    "display": "貝萊德新興市場債券基金｜避險｜淨值 76.68｜2026年12月7日",
     "hedged": true,
     "id": "270028",
     "inceptionDate": "2014年9月24日",
     "name": "貝萊德新興市場債券基金",
-    "nav": "76.64",
-    "navDate": "2026年12月4日",
+    "nav": "76.68",
+    "navDate": "2026年12月7日",
     "oneYear": "3.22",
     "shareClass": "",
     "slug": "blackRock-emerging-markets-bond-fund-a8-hedged-zar",

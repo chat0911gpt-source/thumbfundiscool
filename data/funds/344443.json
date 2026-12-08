@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-07",
   "pageName": "貝萊德新興市場債券基金 | A10",
-  "pointCount": 344,
+  "pointCount": 345,
   "points": [
     [
       "2025-07-23",
@@ -1378,18 +1378,22 @@
     [
       "2026-12-04",
       9.86
+    ],
+    [
+      "2026-12-07",
+      9.87
     ]
   ],
   "product": {
     "classLabel": "ID 344443",
     "currency": "",
-    "display": "貝萊德新興市場債券基金｜ID 344443｜淨值 9.86｜2026年12月4日",
+    "display": "貝萊德新興市場債券基金｜ID 344443｜淨值 9.87｜2026年12月7日",
     "hedged": false,
     "id": "344443",
     "inceptionDate": "2025年7月23日",
     "name": "貝萊德新興市場債券基金",
-    "nav": "9.86",
-    "navDate": "2026年12月4日",
+    "nav": "9.87",
+    "navDate": "2026年12月7日",
     "oneYear": "1.00",
     "shareClass": "",
     "slug": "blackrock-emerging-markets-bond-fund",

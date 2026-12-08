@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-07",
   "pageName": "貝萊德世界健康科學基金 | A2 避險股份",
-  "pointCount": 3158,
+  "pointCount": 3159,
   "points": [
     [
       "2014-05-07",
@@ -12634,18 +12634,22 @@
     [
       "2026-12-04",
       275.07
+    ],
+    [
+      "2026-12-07",
+      276.14
     ]
   ],
   "product": {
     "classLabel": "A2 HKD 避險",
     "currency": "HKD",
-    "display": "貝萊德世界健康科學基金｜A2 HKD 避險｜淨值 275.07｜2026年12月4日",
+    "display": "貝萊德世界健康科學基金｜A2 HKD 避險｜淨值 276.14｜2026年12月7日",
     "hedged": true,
     "id": "264284",
     "inceptionDate": "2014年5月7日",
     "name": "貝萊德世界健康科學基金",
-    "nav": "275.07",
-    "navDate": "2026年12月4日",
+    "nav": "276.14",
+    "navDate": "2026年12月7日",
     "oneYear": "9.54",
     "shareClass": "A2",
     "slug": "blackrock-world-healthscience-fund-a2-hkd-hedged",

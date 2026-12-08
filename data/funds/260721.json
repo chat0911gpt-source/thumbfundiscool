@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-07",
   "pageName": "貝萊德世界能源基金 | A2 避險股份",
-  "pointCount": 3205,
+  "pointCount": 3206,
   "points": [
     [
       "2014-02-26",
@@ -12822,18 +12822,22 @@
     [
       "2026-12-04",
       13.01
+    ],
+    [
+      "2026-12-07",
+      13.16
     ]
   ],
   "product": {
     "classLabel": "A2 AUD 避險",
     "currency": "AUD",
-    "display": "貝萊德世界能源基金｜A2 AUD 避險｜淨值 13.01｜2026年12月4日",
+    "display": "貝萊德世界能源基金｜A2 AUD 避險｜淨值 13.16｜2026年12月7日",
     "hedged": true,
     "id": "260721",
     "inceptionDate": "2014年2月26日",
     "name": "貝萊德世界能源基金",
-    "nav": "13.01",
-    "navDate": "2026年12月4日",
+    "nav": "13.16",
+    "navDate": "2026年12月7日",
     "oneYear": "36.35",
     "shareClass": "A2",
     "slug": "bgf-world-energy-fund-a2-aud-hedged",

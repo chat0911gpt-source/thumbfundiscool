@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-04",
+  "latestDate": "2026-12-07",
   "pageName": "貝萊德歐洲價值型基金 | A4",
-  "pointCount": 5382,
+  "pointCount": 5383,
   "points": [
     [
       "2005-07-01",
@@ -21530,18 +21530,22 @@
     [
       "2026-12-04",
       96.09
+    ],
+    [
+      "2026-12-07",
+      95.85
     ]
   ],
   "product": {
     "classLabel": "A4 EUR",
     "currency": "EUR",
-    "display": "貝萊德歐洲價值型基金｜A4 EUR｜淨值 96.09｜2026年12月4日",
+    "display": "貝萊德歐洲價值型基金｜A4 EUR｜淨值 95.85｜2026年12月7日",
     "hedged": false,
     "id": "229159",
     "inceptionDate": "2003年4月25日",
     "name": "貝萊德歐洲價值型基金",
-    "nav": "96.09",
-    "navDate": "2026年12月4日",
+    "nav": "95.85",
+    "navDate": "2026年12月7日",
     "oneYear": "10.70",
     "shareClass": "A4",
     "slug": "blackrock-european-value-fund-a4-eur",
