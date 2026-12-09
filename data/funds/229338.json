@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-07",
+  "latestDate": "2026-12-08",
   "pageName": "貝萊德世界健康科學基金 | A2",
-  "pointCount": 5381,
+  "pointCount": 5382,
   "points": [
     [
       "2005-07-01",
@@ -21526,18 +21526,22 @@
     [
       "2026-12-07",
       85.51
+    ],
+    [
+      "2026-12-08",
+      84.78
     ]
   ],
   "product": {
     "classLabel": "A2 USD",
     "currency": "USD",
-    "display": "貝萊德世界健康科學基金｜A2 USD｜淨值 85.51｜2026年12月7日",
+    "display": "貝萊德世界健康科學基金｜A2 USD｜淨值 84.78｜2026年12月8日",
     "hedged": false,
     "id": "229338",
     "inceptionDate": "2001年4月6日",
     "name": "貝萊德世界健康科學基金",
-    "nav": "85.51",
-    "navDate": "2026年12月7日",
+    "nav": "84.78",
+    "navDate": "2026年12月8日",
     "oneYear": "11.17",
     "shareClass": "A2",
     "slug": "blackrock-world-healthscience-fund-a2-usd",

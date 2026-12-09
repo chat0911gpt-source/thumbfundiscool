@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-07",
+  "latestDate": "2026-12-08",
   "pageName": "貝萊德歐元優質債券基金 | A2",
-  "pointCount": 5383,
+  "pointCount": 5384,
   "points": [
     [
       "2005-07-01",
@@ -21534,18 +21534,22 @@
     [
       "2026-12-07",
       27.51
+    ],
+    [
+      "2026-12-08",
+      27.54
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德歐元優質債券基金｜A2 EUR｜淨值 27.51｜2026年12月7日",
+    "display": "貝萊德歐元優質債券基金｜A2 EUR｜淨值 27.54｜2026年12月8日",
     "hedged": false,
     "id": "228379",
     "inceptionDate": "1994年3月31日",
     "name": "貝萊德歐元優質債券基金",
-    "nav": "27.51",
-    "navDate": "2026年12月7日",
+    "nav": "27.54",
+    "navDate": "2026年12月8日",
     "oneYear": "-2.04",
     "shareClass": "A2",
     "slug": "blackrock-euro-bond-fund-a2-eur",

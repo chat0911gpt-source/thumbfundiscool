@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-07",
+  "latestDate": "2026-12-08",
   "pageName": "貝萊德亞洲老虎債券基金 | A8 避險股份",
-  "pointCount": 3211,
+  "pointCount": 3212,
   "points": [
     [
       "2014-02-19",
@@ -12846,18 +12846,22 @@
     [
       "2026-12-07",
       73.66
+    ],
+    [
+      "2026-12-08",
+      73.74
     ]
   ],
   "product": {
     "classLabel": "避險",
     "currency": "",
-    "display": "貝萊德亞洲老虎債券基金｜避險｜淨值 73.66｜2026年12月7日",
+    "display": "貝萊德亞洲老虎債券基金｜避險｜淨值 73.74｜2026年12月8日",
     "hedged": true,
     "id": "260724",
     "inceptionDate": "2014年2月19日",
     "name": "貝萊德亞洲老虎債券基金",
-    "nav": "73.66",
-    "navDate": "2026年12月7日",
+    "nav": "73.74",
+    "navDate": "2026年12月8日",
     "oneYear": "2.05",
     "shareClass": "",
     "slug": "bgf-asian-tiger-bond-fund-a8-zar-hedged",

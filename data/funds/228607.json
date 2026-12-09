@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-07",
+  "latestDate": "2026-12-08",
   "pageName": "貝萊德美國靈活股票基金 | A2",
-  "pointCount": 5380,
+  "pointCount": 5381,
   "points": [
     [
       "2005-07-01",
@@ -21522,18 +21522,22 @@
     [
       "2026-12-07",
       88.29
+    ],
+    [
+      "2026-12-08",
+      88.28
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德美國靈活股票基金｜A2 EUR｜淨值 88.29｜2026年12月7日",
+    "display": "貝萊德美國靈活股票基金｜A2 EUR｜淨值 88.28｜2026年12月8日",
     "hedged": false,
     "id": "228607",
     "inceptionDate": "2002年10月31日",
     "name": "貝萊德美國靈活股票基金",
-    "nav": "88.29",
-    "navDate": "2026年12月7日",
+    "nav": "88.28",
+    "navDate": "2026年12月8日",
     "oneYear": "17.77",
     "shareClass": "A2",
     "slug": "blackrock-us-flexible-equity-fund-a2-eur",

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-07",
+  "latestDate": "2026-12-08",
   "pageName": "貝萊德美元優質債券基金 | B10",
-  "pointCount": 348,
+  "pointCount": 349,
   "points": [
     [
       "2025-07-23",
@@ -1394,18 +1394,22 @@
     [
       "2026-12-07",
       9.32
+    ],
+    [
+      "2026-12-08",
+      9.33
     ]
   ],
   "product": {
     "classLabel": "ID 344464",
     "currency": "",
-    "display": "貝萊德美元優質債券基金｜ID 344464｜淨值 9.32｜2026年12月7日",
+    "display": "貝萊德美元優質債券基金｜ID 344464｜淨值 9.33｜2026年12月8日",
     "hedged": false,
     "id": "344464",
     "inceptionDate": "2025年7月23日",
     "name": "貝萊德美元優質債券基金",
-    "nav": "9.32",
-    "navDate": "2026年12月7日",
+    "nav": "9.33",
+    "navDate": "2026年12月8日",
     "oneYear": "-3.67",
     "shareClass": "",
     "slug": "blackrock-us-dollar-bond-fund",

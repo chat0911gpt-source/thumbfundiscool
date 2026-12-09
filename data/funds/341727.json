@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-07",
+  "latestDate": "2026-12-08",
   "pageName": "貝萊德多元收益成長基金 | A2 避險股份",
-  "pointCount": 446,
+  "pointCount": 447,
   "points": [
     [
       "2025-02-26",
@@ -1786,18 +1786,22 @@
     [
       "2026-12-07",
       1031.0
+    ],
+    [
+      "2026-12-08",
+      1030.0
     ]
   ],
   "product": {
     "classLabel": "ID 341727",
     "currency": "",
-    "display": "貝萊德多元收益成長基金｜ID 341727｜淨值 1,031.00｜2026年12月7日",
+    "display": "貝萊德多元收益成長基金｜ID 341727｜淨值 1,030.00｜2026年12月8日",
     "hedged": false,
     "id": "341727",
     "inceptionDate": "2025年2月26日",
     "name": "貝萊德多元收益成長基金",
-    "nav": "1,031.00",
-    "navDate": "2026年12月7日",
+    "nav": "1,030.00",
+    "navDate": "2026年12月8日",
     "oneYear": "-0.77",
     "shareClass": "",
     "slug": "blackrock-dynamic-high-income-fund",

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-07",
+  "latestDate": "2026-12-08",
   "pageName": "貝萊德歐元優質債券基金 | A2 避險股份",
-  "pointCount": 3479,
+  "pointCount": 3480,
   "points": [
     [
       "2013-01-18",
@@ -13918,18 +13918,22 @@
     [
       "2026-12-07",
       14.11
+    ],
+    [
+      "2026-12-08",
+      14.13
     ]
   ],
   "product": {
     "classLabel": "A2 USD 避險",
     "currency": "USD",
-    "display": "貝萊德歐元優質債券基金｜A2 USD 避險｜淨值 14.11｜2026年12月7日",
+    "display": "貝萊德歐元優質債券基金｜A2 USD 避險｜淨值 14.13｜2026年12月8日",
     "hedged": true,
     "id": "246713",
     "inceptionDate": "2013年1月16日",
     "name": "貝萊德歐元優質債券基金",
-    "nav": "14.11",
-    "navDate": "2026年12月7日",
+    "nav": "14.13",
+    "navDate": "2026年12月8日",
     "oneYear": "-0.43",
     "shareClass": "A2",
     "slug": "blackrock-euro-bond-fund-a2-usd-hedged",

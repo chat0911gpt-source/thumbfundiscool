@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-07",
+  "latestDate": "2026-12-08",
   "pageName": "貝萊德日本靈活股票基金 | A2 避險股份",
-  "pointCount": 3283,
+  "pointCount": 3284,
   "points": [
     [
       "2013-06-19",
@@ -13134,18 +13134,22 @@
     [
       "2026-12-07",
       44.17
+    ],
+    [
+      "2026-12-08",
+      44.22
     ]
   ],
   "product": {
     "classLabel": "A2 USD 避險",
     "currency": "USD",
-    "display": "貝萊德日本靈活股票基金｜A2 USD 避險｜淨值 44.17｜2026年12月7日",
+    "display": "貝萊德日本靈活股票基金｜A2 USD 避險｜淨值 44.22｜2026年12月8日",
     "hedged": true,
     "id": "254578",
     "inceptionDate": "2013年6月19日",
     "name": "貝萊德日本靈活股票基金",
-    "nav": "44.17",
-    "navDate": "2026年12月7日",
+    "nav": "44.22",
+    "navDate": "2026年12月8日",
     "oneYear": "6.40",
     "shareClass": "A2",
     "slug": "blackrock-japan-flexible-equity-fund-a2-usd-hedged",

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-07",
+  "latestDate": "2026-12-08",
   "pageName": "貝萊德iShares安碩世界礦業ETF | 009835",
-  "pointCount": 12,
+  "pointCount": 13,
   "points": [
     [
       "2026-11-20",
@@ -50,18 +50,22 @@
     [
       "2026-12-07",
       15.24
+    ],
+    [
+      "2026-12-08",
+      15.25
     ]
   ],
   "product": {
     "classLabel": "ID 354409",
     "currency": "",
-    "display": "貝萊德iShares安碩世界礦業ETF｜ID 354409｜淨值 15.24｜2026年12月7日",
+    "display": "貝萊德iShares安碩世界礦業ETF｜ID 354409｜淨值 15.25｜2026年12月8日",
     "hedged": false,
     "id": "354409",
     "inceptionDate": "2026年11月20日",
     "name": "貝萊德iShares安碩世界礦業ETF",
-    "nav": "15.24",
-    "navDate": "2026年12月7日",
+    "nav": "15.25",
+    "navDate": "2026年12月8日",
     "oneYear": "-",
     "shareClass": "",
     "slug": "blackrock-ishares-world-mining-etf",
