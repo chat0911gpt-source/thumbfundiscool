@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-08",
+  "latestDate": "2026-12-09",
   "pageName": "貝萊德美元優質債券基金 | A3",
-  "pointCount": 5382,
+  "pointCount": 5383,
   "points": [
     [
       "2005-07-01",
@@ -21530,18 +21530,22 @@
     [
       "2026-12-08",
       14.47
+    ],
+    [
+      "2026-12-09",
+      14.48
     ]
   ],
   "product": {
     "classLabel": "A3 USD",
     "currency": "USD",
-    "display": "貝萊德美元優質債券基金｜A3 USD｜淨值 14.47｜2026年12月8日",
+    "display": "貝萊德美元優質債券基金｜A3 USD｜淨值 14.48｜2026年12月9日",
     "hedged": false,
     "id": "228571",
     "inceptionDate": "2003年9月1日",
     "name": "貝萊德美元優質債券基金",
-    "nav": "14.47",
-    "navDate": "2026年12月8日",
+    "nav": "14.48",
+    "navDate": "2026年12月9日",
     "oneYear": "-1.80",
     "shareClass": "A3",
     "slug": "blackrock-us-dollar-bond-fund-a3-usd",

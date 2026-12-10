@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-08",
+  "latestDate": "2026-12-09",
   "pageName": "貝萊德世界黃金基金 | B10",
-  "pointCount": 493,
+  "pointCount": 494,
   "points": [
     [
       "2024-12-18",
@@ -1974,18 +1974,22 @@
     [
       "2026-12-08",
       20.41
+    ],
+    [
+      "2026-12-09",
+      20.45
     ]
   ],
   "product": {
     "classLabel": "ID 340597",
     "currency": "",
-    "display": "貝萊德世界黃金基金｜ID 340597｜淨值 20.41｜2026年12月8日",
+    "display": "貝萊德世界黃金基金｜ID 340597｜淨值 20.45｜2026年12月9日",
     "hedged": false,
     "id": "340597",
     "inceptionDate": "2024年12月18日",
     "name": "貝萊德世界黃金基金",
-    "nav": "20.41",
-    "navDate": "2026年12月8日",
+    "nav": "20.45",
+    "navDate": "2026年12月9日",
     "oneYear": "-1.91",
     "shareClass": "",
     "slug": "blackrock-world-gold-fund",

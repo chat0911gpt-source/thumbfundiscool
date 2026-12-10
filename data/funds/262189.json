@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-08",
+  "latestDate": "2026-12-09",
   "pageName": "貝萊德環球債券機會基金 | A6",
-  "pointCount": 3181,
+  "pointCount": 3182,
   "points": [
     [
       "2014-04-03",
@@ -12726,18 +12726,22 @@
     [
       "2026-12-08",
       11.04
+    ],
+    [
+      "2026-12-09",
+      11.05
     ]
   ],
   "product": {
     "classLabel": "A6 USD",
     "currency": "USD",
-    "display": "貝萊德環球債券機會基金｜A6 USD｜淨值 11.04｜2026年12月8日",
+    "display": "貝萊德環球債券機會基金｜A6 USD｜淨值 11.05｜2026年12月9日",
     "hedged": false,
     "id": "262189",
     "inceptionDate": "2014年4月2日",
     "name": "貝萊德環球債券機會基金",
-    "nav": "11.04",
-    "navDate": "2026年12月8日",
+    "nav": "11.05",
+    "navDate": "2026年12月9日",
     "oneYear": "-0.17",
     "shareClass": "A6",
     "slug": "blackrock-fixed-income-global-opp-a6-usd-fund",
