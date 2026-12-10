@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-09",
+  "latestDate": "2026-12-10",
   "pageName": "貝萊德世界能源基金 | A2",
-  "pointCount": 5383,
+  "pointCount": 5384,
   "points": [
     [
       "2005-07-01",
@@ -21534,18 +21534,22 @@
     [
       "2026-12-09",
       34.33
+    ],
+    [
+      "2026-12-10",
+      34.14
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德世界能源基金｜A2 EUR｜淨值 34.33｜2026年12月9日",
+    "display": "貝萊德世界能源基金｜A2 EUR｜淨值 34.14｜2026年12月10日",
     "hedged": false,
     "id": "229319",
     "inceptionDate": "2001年4月6日",
     "name": "貝萊德世界能源基金",
-    "nav": "34.33",
-    "navDate": "2026年12月9日",
+    "nav": "34.14",
+    "navDate": "2026年12月10日",
     "oneYear": "45.23",
     "shareClass": "A2",
     "slug": "blackrock-world-energy-fund-a2-eur",

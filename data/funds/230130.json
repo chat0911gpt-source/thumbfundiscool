@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-09",
+  "latestDate": "2026-12-10",
   "pageName": "貝萊德世界黃金基金 | A2 避險股份",
-  "pointCount": 3632,
+  "pointCount": 3633,
   "points": [
     [
       "2012-06-13",
@@ -14530,18 +14530,22 @@
     [
       "2026-12-09",
       17.74
+    ],
+    [
+      "2026-12-10",
+      17.41
     ]
   ],
   "product": {
     "classLabel": "A2 HKD 避險",
     "currency": "HKD",
-    "display": "貝萊德世界黃金基金｜A2 HKD 避險｜淨值 17.74｜2026年12月9日",
+    "display": "貝萊德世界黃金基金｜A2 HKD 避險｜淨值 17.41｜2026年12月10日",
     "hedged": true,
     "id": "230130",
     "inceptionDate": "2012年6月13日",
     "name": "貝萊德世界黃金基金",
-    "nav": "17.74",
-    "navDate": "2026年12月9日",
+    "nav": "17.41",
+    "navDate": "2026年12月10日",
     "oneYear": "-1.75",
     "shareClass": "A2",
     "slug": "blackrock-world-gold-fund-a2-hkd-hedged",

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-09",
+  "latestDate": "2026-12-10",
   "pageName": "貝萊德美元非投資等級債券基金 | A8 避險股份",
-  "pointCount": 3212,
+  "pointCount": 3213,
   "points": [
     [
       "2014-02-19",
@@ -12850,18 +12850,22 @@
     [
       "2026-12-09",
       74.86
+    ],
+    [
+      "2026-12-10",
+      74.84
     ]
   ],
   "product": {
     "classLabel": "USD 避險",
     "currency": "USD",
-    "display": "貝萊德美元非投資等級債券基金｜USD 避險｜淨值 74.86｜2026年12月9日",
+    "display": "貝萊德美元非投資等級債券基金｜USD 避險｜淨值 74.84｜2026年12月10日",
     "hedged": true,
     "id": "260726",
     "inceptionDate": "2014年2月19日",
     "name": "貝萊德美元非投資等級債券基金",
-    "nav": "74.86",
-    "navDate": "2026年12月9日",
+    "nav": "74.84",
+    "navDate": "2026年12月10日",
     "oneYear": "2.88",
     "shareClass": "",
     "slug": "bgf-usd-high-yield-bond-fund-a8-zar-hedged",

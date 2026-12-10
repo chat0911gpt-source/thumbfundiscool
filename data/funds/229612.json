@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-09",
+  "latestDate": "2026-12-10",
   "pageName": "貝萊德歐元市場基金 | A4",
-  "pointCount": 5385,
+  "pointCount": 5386,
   "points": [
     [
       "2005-07-01",
@@ -21542,18 +21542,22 @@
     [
       "2026-12-09",
       45.92
+    ],
+    [
+      "2026-12-10",
+      45.81
     ]
   ],
   "product": {
     "classLabel": "A4 EUR",
     "currency": "EUR",
-    "display": "貝萊德歐元市場基金｜A4 EUR｜淨值 45.92｜2026年12月9日",
+    "display": "貝萊德歐元市場基金｜A4 EUR｜淨值 45.81｜2026年12月10日",
     "hedged": false,
     "id": "229612",
     "inceptionDate": "2003年2月14日",
     "name": "貝萊德歐元市場基金",
-    "nav": "45.92",
-    "navDate": "2026年12月9日",
+    "nav": "45.81",
+    "navDate": "2026年12月10日",
     "oneYear": "3.86",
     "shareClass": "A4",
     "slug": "blackrock-euro-markets-fund-a4-eur",

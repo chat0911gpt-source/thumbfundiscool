@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-09",
+  "latestDate": "2026-12-10",
   "pageName": "貝萊德ESG社會責任多元資產基金 | A2 避險股份",
-  "pointCount": 4179,
+  "pointCount": 4180,
   "points": [
     [
       "2010-04-16",
@@ -16718,18 +16718,22 @@
     [
       "2026-12-09",
       66.22
+    ],
+    [
+      "2026-12-10",
+      66.11
     ]
   ],
   "product": {
     "classLabel": "A2 USD 避險",
     "currency": "USD",
-    "display": "貝萊德ESG社會責任多元資產基金｜A2 USD 避險｜淨值 66.22｜2026年12月9日",
+    "display": "貝萊德ESG社會責任多元資產基金｜A2 USD 避險｜淨值 66.11｜2026年12月10日",
     "hedged": true,
     "id": "229685",
     "inceptionDate": "2010年4月16日",
     "name": "貝萊德ESG社會責任多元資產基金",
-    "nav": "66.22",
-    "navDate": "2026年12月9日",
+    "nav": "66.11",
+    "navDate": "2026年12月10日",
     "oneYear": "8.80",
     "shareClass": "A2",
     "slug": "blackrock-esg-multiasset-fund-a2-usd-hedged",

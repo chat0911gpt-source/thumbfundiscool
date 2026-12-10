@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-09",
+  "latestDate": "2026-12-10",
   "pageName": "貝萊德環球資產配置基金 | C2",
-  "pointCount": 5383,
+  "pointCount": 5384,
   "points": [
     [
       "2005-07-01",
@@ -21534,18 +21534,22 @@
     [
       "2026-12-09",
       66.33
+    ],
+    [
+      "2026-12-10",
+      65.99
     ]
   ],
   "product": {
     "classLabel": "C2 USD",
     "currency": "USD",
-    "display": "貝萊德環球資產配置基金｜C2 USD｜淨值 66.33｜2026年12月9日",
+    "display": "貝萊德環球資產配置基金｜C2 USD｜淨值 65.99｜2026年12月10日",
     "hedged": false,
     "id": "228302",
     "inceptionDate": "2003年11月24日",
     "name": "貝萊德環球資產配置基金",
-    "nav": "66.33",
-    "navDate": "2026年12月9日",
+    "nav": "65.99",
+    "navDate": "2026年12月10日",
     "oneYear": "0.98",
     "shareClass": "C2",
     "slug": "blackrock-global-allocation-fund-c2-usd",

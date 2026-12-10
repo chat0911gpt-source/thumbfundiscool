@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-09",
+  "latestDate": "2026-12-10",
   "pageName": "貝萊德世界科技基金 | B2 避險股份",
-  "pointCount": 355,
+  "pointCount": 356,
   "points": [
     [
       "2025-07-16",
@@ -1422,18 +1422,22 @@
     [
       "2026-12-09",
       1125.0
+    ],
+    [
+      "2026-12-10",
+      1141.0
     ]
   ],
   "product": {
     "classLabel": "ID 344444",
     "currency": "",
-    "display": "貝萊德世界科技基金｜ID 344444｜淨值 1,125.00｜2026年12月9日",
+    "display": "貝萊德世界科技基金｜ID 344444｜淨值 1,141.00｜2026年12月10日",
     "hedged": false,
     "id": "344444",
     "inceptionDate": "2025年7月16日",
     "name": "貝萊德世界科技基金",
-    "nav": "1,125.00",
-    "navDate": "2026年12月9日",
+    "nav": "1,141.00",
+    "navDate": "2026年12月10日",
     "oneYear": "3.71",
     "shareClass": "",
     "slug": "blackrock-world-technology-fund",

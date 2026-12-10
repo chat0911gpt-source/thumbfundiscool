@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-09",
+  "latestDate": "2026-12-10",
   "pageName": "貝萊德中國基金 | A2",
-  "pointCount": 4552,
+  "pointCount": 4553,
   "points": [
     [
       "2008-07-18",
@@ -18210,18 +18210,22 @@
     [
       "2026-12-09",
       17.61
+    ],
+    [
+      "2026-12-10",
+      17.56
     ]
   ],
   "product": {
     "classLabel": "A2 HKD",
     "currency": "HKD",
-    "display": "貝萊德中國基金｜A2 HKD｜淨值 17.61｜2026年12月9日",
+    "display": "貝萊德中國基金｜A2 HKD｜淨值 17.56｜2026年12月10日",
     "hedged": false,
     "id": "229546",
     "inceptionDate": "2008年7月18日",
     "name": "貝萊德中國基金",
-    "nav": "17.61",
-    "navDate": "2026年12月9日",
+    "nav": "17.56",
+    "navDate": "2026年12月10日",
     "oneYear": "-13.20",
     "shareClass": "A2",
     "slug": "blackrock-china-fund-a2-hkd",
