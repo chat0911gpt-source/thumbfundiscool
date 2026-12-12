@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-10",
+  "latestDate": "2026-12-11",
   "pageName": "貝萊德環球政府債券基金 | A3",
-  "pointCount": 5386,
+  "pointCount": 5387,
   "points": [
     [
       "2005-07-01",
@@ -21546,18 +21546,22 @@
     [
       "2026-12-10",
       19.16
+    ],
+    [
+      "2026-12-11",
+      19.22
     ]
   ],
   "product": {
     "classLabel": "A3 USD",
     "currency": "USD",
-    "display": "貝萊德環球政府債券基金｜A3 USD｜淨值 19.16｜2026年12月10日",
+    "display": "貝萊德環球政府債券基金｜A3 USD｜淨值 19.22｜2026年12月11日",
     "hedged": false,
     "id": "229179",
     "inceptionDate": "2003年10月24日",
     "name": "貝萊德環球政府債券基金",
-    "nav": "19.16",
-    "navDate": "2026年12月10日",
+    "nav": "19.22",
+    "navDate": "2026年12月11日",
     "oneYear": "-1.20",
     "shareClass": "A3",
     "slug": "blackrock-global-government-bond-fund-a3-usd",

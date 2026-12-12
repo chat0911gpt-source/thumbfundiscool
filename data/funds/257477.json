@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-10",
+  "latestDate": "2026-12-11",
   "pageName": "貝萊德歐元市場基金 | A2 避險股份",
-  "pointCount": 3314,
+  "pointCount": 3315,
   "points": [
     [
       "2013-09-25",
@@ -13258,18 +13258,22 @@
     [
       "2026-12-10",
       30.89
+    ],
+    [
+      "2026-12-11",
+      30.03
     ]
   ],
   "product": {
     "classLabel": "A2 USD 避險",
     "currency": "USD",
-    "display": "貝萊德歐元市場基金｜A2 USD 避險｜淨值 30.89｜2026年12月10日",
+    "display": "貝萊德歐元市場基金｜A2 USD 避險｜淨值 30.03｜2026年12月11日",
     "hedged": true,
     "id": "257477",
     "inceptionDate": "2013年9月25日",
     "name": "貝萊德歐元市場基金",
-    "nav": "30.89",
-    "navDate": "2026年12月10日",
+    "nav": "30.03",
+    "navDate": "2026年12月11日",
     "oneYear": "6.02",
     "shareClass": "A2",
     "slug": "blackrock-euro-markets-fund-a2-usd-hedged",
