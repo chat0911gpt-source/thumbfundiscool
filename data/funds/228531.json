@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-15",
   "pageName": "貝萊德美國中型企業價值基金 | A2",
-  "pointCount": 5384,
+  "pointCount": 5386,
   "points": [
     [
       "2005-07-01",
@@ -21538,18 +21538,26 @@
     [
       "2026-12-11",
       462.29
+    ],
+    [
+      "2026-12-14",
+      462.24
+    ],
+    [
+      "2026-12-15",
+      455.5
     ]
   ],
   "product": {
     "classLabel": "A2 USD",
     "currency": "USD",
-    "display": "貝萊德美國中型企業價值基金｜A2 USD｜淨值 462.29｜2026年12月11日",
+    "display": "貝萊德美國中型企業價值基金｜A2 USD｜淨值 462.24｜2026年12月14日",
     "hedged": false,
     "id": "228531",
     "inceptionDate": "1987年5月13日",
     "name": "貝萊德美國中型企業價值基金",
-    "nav": "462.29",
-    "navDate": "2026年12月11日",
+    "nav": "462.24",
+    "navDate": "2026年12月14日",
     "oneYear": "17.30",
     "shareClass": "A2",
     "slug": "blackrock-us-small-and-midcap-opportunities-fund-a2-usd",

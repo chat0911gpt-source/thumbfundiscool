@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-15",
   "pageName": "貝萊德環球資產配置基金 | A2 避險股份",
-  "pointCount": 3632,
+  "pointCount": 3634,
   "points": [
     [
       "2012-06-13",
@@ -14530,18 +14530,26 @@
     [
       "2026-12-11",
       20.73
+    ],
+    [
+      "2026-12-14",
+      20.81
+    ],
+    [
+      "2026-12-15",
+      20.65
     ]
   ],
   "product": {
     "classLabel": "A2 HKD 避險",
     "currency": "HKD",
-    "display": "貝萊德環球資產配置基金｜A2 HKD 避險｜淨值 20.73｜2026年12月11日",
+    "display": "貝萊德環球資產配置基金｜A2 HKD 避險｜淨值 20.81｜2026年12月14日",
     "hedged": true,
     "id": "230109",
     "inceptionDate": "2012年6月13日",
     "name": "貝萊德環球資產配置基金",
-    "nav": "20.73",
-    "navDate": "2026年12月11日",
+    "nav": "20.81",
+    "navDate": "2026年12月14日",
     "oneYear": "0.72",
     "shareClass": "A2",
     "slug": "blackrock-global-allocation-fund-a2-hkd-hedged",

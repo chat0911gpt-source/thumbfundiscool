@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-15",
   "pageName": "貝萊德環球債券機會基金 | A2 避險股份",
-  "pointCount": 3245,
+  "pointCount": 3247,
   "points": [
     [
       "2014-01-08",
@@ -12982,18 +12982,26 @@
     [
       "2026-12-11",
       995.0
+    ],
+    [
+      "2026-12-14",
+      996.0
+    ],
+    [
+      "2026-12-15",
+      998.0
     ]
   ],
   "product": {
     "classLabel": "A2 JPY 避險",
     "currency": "JPY",
-    "display": "貝萊德環球債券機會基金｜A2 JPY 避險｜淨值 995.00｜2026年12月11日",
+    "display": "貝萊德環球債券機會基金｜A2 JPY 避險｜淨值 996.00｜2026年12月14日",
     "hedged": true,
     "id": "259488",
     "inceptionDate": "2014年1月8日",
     "name": "貝萊德環球債券機會基金",
-    "nav": "995.00",
-    "navDate": "2026年12月11日",
+    "nav": "996.00",
+    "navDate": "2026年12月14日",
     "oneYear": "-3.41",
     "shareClass": "A2",
     "slug": "blackrock-fixed-income-gbl-opp-hedged-a2-jpy-fund",

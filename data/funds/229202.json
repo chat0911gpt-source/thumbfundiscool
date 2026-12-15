@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-14",
   "pageName": "貝萊德印度基金 | A2",
-  "pointCount": 5091,
+  "pointCount": 5092,
   "points": [
     [
       "2006-04-28",
@@ -20366,18 +20366,22 @@
     [
       "2026-12-11",
       53.32
+    ],
+    [
+      "2026-12-14",
+      53.62
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德印度基金｜A2 EUR｜淨值 53.32｜2026年12月11日",
+    "display": "貝萊德印度基金｜A2 EUR｜淨值 53.62｜2026年12月14日",
     "hedged": false,
     "id": "229202",
     "inceptionDate": "2005年2月2日",
     "name": "貝萊德印度基金",
-    "nav": "53.32",
-    "navDate": "2026年12月11日",
+    "nav": "53.62",
+    "navDate": "2026年12月14日",
     "oneYear": "12.51",
     "shareClass": "A2",
     "slug": "blackrock-india-fund-a2-eur",

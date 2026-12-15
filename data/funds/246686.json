@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-15",
   "pageName": "貝萊德環球企業債券基金 | A8 避險股份",
-  "pointCount": 3462,
+  "pointCount": 3464,
   "points": [
     [
       "2013-02-22",
@@ -13850,18 +13850,26 @@
     [
       "2026-12-11",
       9.31
+    ],
+    [
+      "2026-12-14",
+      9.31
+    ],
+    [
+      "2026-12-15",
+      9.31
     ]
   ],
   "product": {
     "classLabel": "A8 AUD 避險",
     "currency": "AUD",
-    "display": "貝萊德環球企業債券基金｜A8 AUD 避險｜淨值 9.31｜2026年12月11日",
+    "display": "貝萊德環球企業債券基金｜A8 AUD 避險｜淨值 9.31｜2026年12月14日",
     "hedged": true,
     "id": "246686",
     "inceptionDate": "2013年2月20日",
     "name": "貝萊德環球企業債券基金",
     "nav": "9.31",
-    "navDate": "2026年12月11日",
+    "navDate": "2026年12月14日",
     "oneYear": "-1.40",
     "shareClass": "A8",
     "slug": "blackrock-global-corporate-bond-fund-a8-aud-hedged",

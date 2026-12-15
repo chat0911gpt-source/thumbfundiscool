@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-15",
   "pageName": "貝萊德歐洲多元增長股票基金 | A2",
-  "pointCount": 5387,
+  "pointCount": 5389,
   "points": [
     [
       "2005-07-01",
@@ -21550,18 +21550,26 @@
     [
       "2026-12-11",
       62.95
+    ],
+    [
+      "2026-12-14",
+      63.5
+    ],
+    [
+      "2026-12-15",
+      62.61
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德歐洲多元增長股票基金｜A2 EUR｜淨值 62.95｜2026年12月11日",
+    "display": "貝萊德歐洲多元增長股票基金｜A2 EUR｜淨值 63.50｜2026年12月14日",
     "hedged": false,
     "id": "229661",
     "inceptionDate": "2003年3月20日",
     "name": "貝萊德歐洲多元增長股票基金",
-    "nav": "62.95",
-    "navDate": "2026年12月11日",
+    "nav": "63.50",
+    "navDate": "2026年12月14日",
     "oneYear": "7.09",
     "shareClass": "A2",
     "slug": "blackrock-european-special-situations-fund-a2-eur",

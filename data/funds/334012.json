@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-15",
   "pageName": "貝萊德亞洲老虎債券基金 | A10",
-  "pointCount": 771,
+  "pointCount": 773,
   "points": [
     [
       "2023-11-15",
@@ -3086,18 +3086,26 @@
     [
       "2026-12-11",
       9.97
+    ],
+    [
+      "2026-12-14",
+      9.98
+    ],
+    [
+      "2026-12-15",
+      9.99
     ]
   ],
   "product": {
     "classLabel": "ID 334012",
     "currency": "",
-    "display": "貝萊德亞洲老虎債券基金｜ID 334012｜淨值 9.97｜2026年12月11日",
+    "display": "貝萊德亞洲老虎債券基金｜ID 334012｜淨值 9.98｜2026年12月14日",
     "hedged": false,
     "id": "334012",
     "inceptionDate": "2023年11月15日",
     "name": "貝萊德亞洲老虎債券基金",
-    "nav": "9.97",
-    "navDate": "2026年12月11日",
+    "nav": "9.98",
+    "navDate": "2026年12月14日",
     "oneYear": "-0.38",
     "shareClass": "",
     "slug": "blackrock-asian-tiger-bond-fund",

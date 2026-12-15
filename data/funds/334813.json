@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-15",
   "pageName": "貝萊德新興市場中國除外基金 | A2",
-  "pointCount": 650,
+  "pointCount": 652,
   "points": [
     [
       "2024-05-13",
@@ -2602,18 +2602,26 @@
     [
       "2026-12-11",
       106.09
+    ],
+    [
+      "2026-12-14",
+      107.1
+    ],
+    [
+      "2026-12-15",
+      104.15
     ]
   ],
   "product": {
     "classLabel": "ID 334813",
     "currency": "",
-    "display": "貝萊德新興市場中國除外基金｜ID 334813｜淨值 106.09｜2026年12月11日",
+    "display": "貝萊德新興市場中國除外基金｜ID 334813｜淨值 107.10｜2026年12月14日",
     "hedged": false,
     "id": "334813",
     "inceptionDate": "2024年5月13日",
     "name": "貝萊德新興市場中國除外基金",
-    "nav": "106.09",
-    "navDate": "2026年12月11日",
+    "nav": "107.10",
+    "navDate": "2026年12月14日",
     "oneYear": "23.93",
     "shareClass": "",
     "slug": "emerging-markets-ex-china-fund",

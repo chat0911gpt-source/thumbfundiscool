@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-15",
   "pageName": "貝萊德美元儲備基金 | A2",
-  "pointCount": 5382,
+  "pointCount": 5384,
   "points": [
     [
       "2005-07-01",
@@ -21530,18 +21530,26 @@
     [
       "2026-12-11",
       189.12
+    ],
+    [
+      "2026-12-14",
+      189.17
+    ],
+    [
+      "2026-12-15",
+      189.2
     ]
   ],
   "product": {
     "classLabel": "A2 USD",
     "currency": "USD",
-    "display": "貝萊德美元儲備基金｜A2 USD｜淨值 189.12｜2026年12月11日",
+    "display": "貝萊德美元儲備基金｜A2 USD｜淨值 189.17｜2026年12月14日",
     "hedged": false,
     "id": "228335",
     "inceptionDate": "1993年11月30日",
     "name": "貝萊德美元儲備基金",
-    "nav": "189.12",
-    "navDate": "2026年12月11日",
+    "nav": "189.17",
+    "navDate": "2026年12月14日",
     "oneYear": "3.40",
     "shareClass": "A2",
     "slug": "blackrock-us-dollar-reserve-fund-a2-usd",

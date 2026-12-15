@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-15",
   "pageName": "貝萊德新世代運輸基金 | A2 避險股份",
-  "pointCount": 2076,
+  "pointCount": 2078,
   "points": [
     [
       "2018-09-04",
@@ -8306,18 +8306,26 @@
     [
       "2026-12-11",
       10.46
+    ],
+    [
+      "2026-12-14",
+      10.69
+    ],
+    [
+      "2026-12-15",
+      10.52
     ]
   ],
   "product": {
     "classLabel": "ID 299090",
     "currency": "",
-    "display": "貝萊德新世代運輸基金｜ID 299090｜淨值 10.46｜2026年12月11日",
+    "display": "貝萊德新世代運輸基金｜ID 299090｜淨值 10.69｜2026年12月14日",
     "hedged": false,
     "id": "299090",
     "inceptionDate": "2018年9月4日",
     "name": "貝萊德新世代運輸基金",
-    "nav": "10.46",
-    "navDate": "2026年12月11日",
+    "nav": "10.69",
+    "navDate": "2026年12月14日",
     "oneYear": "-12.41",
     "shareClass": "",
     "slug": "blackrock-future-of-transport-fund",

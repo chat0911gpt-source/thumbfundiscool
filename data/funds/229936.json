@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-14",
   "pageName": "貝萊德世界金融基金 | A2",
-  "pointCount": 5385,
+  "pointCount": 5386,
   "points": [
     [
       "2005-07-01",
@@ -21542,18 +21542,22 @@
     [
       "2026-12-11",
       67.4
+    ],
+    [
+      "2026-12-14",
+      67.81
     ]
   ],
   "product": {
     "classLabel": "A2 USD",
     "currency": "USD",
-    "display": "貝萊德世界金融基金｜A2 USD｜淨值 67.40｜2026年12月11日",
+    "display": "貝萊德世界金融基金｜A2 USD｜淨值 67.81｜2026年12月14日",
     "hedged": false,
     "id": "229936",
     "inceptionDate": "2000年3月3日",
     "name": "貝萊德世界金融基金",
-    "nav": "67.40",
-    "navDate": "2026年12月11日",
+    "nav": "67.81",
+    "navDate": "2026年12月14日",
     "oneYear": "-1.94",
     "shareClass": "A2",
     "slug": "blackrock-world-financials-fund-a2-usd",
