@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-15",
+  "latestDate": "2026-12-16",
   "pageName": "貝萊德全球智慧數據股票入息基金 | A2",
-  "pointCount": 5060,
+  "pointCount": 5061,
   "points": [
     [
       "2006-10-13",
@@ -20242,18 +20242,22 @@
     [
       "2026-12-15",
       26.16
+    ],
+    [
+      "2026-12-16",
+      25.84
     ]
   ],
   "product": {
     "classLabel": "A2 USD",
     "currency": "USD",
-    "display": "貝萊德全球智慧數據股票入息基金｜A2 USD｜淨值 26.16｜2026年12月15日",
+    "display": "貝萊德全球智慧數據股票入息基金｜A2 USD｜淨值 25.84｜2026年12月16日",
     "hedged": false,
     "id": "229706",
     "inceptionDate": "2006年10月13日",
     "name": "貝萊德全球智慧數據股票入息基金",
-    "nav": "26.16",
-    "navDate": "2026年12月15日",
+    "nav": "25.84",
+    "navDate": "2026年12月16日",
     "oneYear": "11.81",
     "shareClass": "A2",
     "slug": "blackrock-global-enhanced-equity-yield-fund-a2-usd",

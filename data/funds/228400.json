@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-15",
+  "latestDate": "2026-12-16",
   "pageName": "貝萊德美元非投資等級債券基金 | A2 避險股份",
-  "pointCount": 3958,
+  "pointCount": 3959,
   "points": [
     [
       "2011-03-04",
@@ -15834,18 +15834,22 @@
     [
       "2026-12-15",
       21.0
+    ],
+    [
+      "2026-12-16",
+      20.98
     ]
   ],
   "product": {
     "classLabel": "A2 AUD 避險",
     "currency": "AUD",
-    "display": "貝萊德美元非投資等級債券基金｜A2 AUD 避險｜淨值 21.00｜2026年12月15日",
+    "display": "貝萊德美元非投資等級債券基金｜A2 AUD 避險｜淨值 20.98｜2026年12月16日",
     "hedged": true,
     "id": "228400",
     "inceptionDate": "2011年3月4日",
     "name": "貝萊德美元非投資等級債券基金",
-    "nav": "21.00",
-    "navDate": "2026年12月15日",
+    "nav": "20.98",
+    "navDate": "2026年12月16日",
     "oneYear": "0.67",
     "shareClass": "A2",
     "slug": "blackrock-us-dollar-high-yield-bond-fund-a2-aud-hedged",

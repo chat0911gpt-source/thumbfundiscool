@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-15",
+  "latestDate": "2026-12-16",
   "pageName": "貝萊德新興市場股票收益基金 | A6",
-  "pointCount": 3180,
+  "pointCount": 3181,
   "points": [
     [
       "2014-04-02",
@@ -12722,18 +12722,22 @@
     [
       "2026-12-15",
       15.57
+    ],
+    [
+      "2026-12-16",
+      15.69
     ]
   ],
   "product": {
     "classLabel": "A6 USD",
     "currency": "USD",
-    "display": "貝萊德新興市場股票收益基金｜A6 USD｜淨值 15.57｜2026年12月15日",
+    "display": "貝萊德新興市場股票收益基金｜A6 USD｜淨值 15.69｜2026年12月16日",
     "hedged": false,
     "id": "262190",
     "inceptionDate": "2014年4月2日",
     "name": "貝萊德新興市場股票收益基金",
-    "nav": "15.57",
-    "navDate": "2026年12月15日",
+    "nav": "15.69",
+    "navDate": "2026年12月16日",
     "oneYear": "9.40",
     "shareClass": "A6",
     "slug": "blackrock-emerging-markets-equity-inc-a6-usd-fund",

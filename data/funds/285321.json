@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-15",
+  "latestDate": "2026-12-16",
   "pageName": "貝萊德世界地產證券基金 | A6",
-  "pointCount": 2548,
+  "pointCount": 2549,
   "points": [
     [
       "2016-10-19",
@@ -10194,18 +10194,22 @@
     [
       "2026-12-15",
       9.75
+    ],
+    [
+      "2026-12-16",
+      9.56
     ]
   ],
   "product": {
     "classLabel": "A6 USD",
     "currency": "USD",
-    "display": "貝萊德世界地產證券基金｜A6 USD｜淨值 9.75｜2026年12月15日",
+    "display": "貝萊德世界地產證券基金｜A6 USD｜淨值 9.56｜2026年12月16日",
     "hedged": false,
     "id": "285321",
     "inceptionDate": "2016年10月19日",
     "name": "貝萊德世界地產證券基金",
-    "nav": "9.75",
-    "navDate": "2026年12月15日",
+    "nav": "9.56",
+    "navDate": "2026年12月16日",
     "oneYear": "2.96",
     "shareClass": "A6",
     "slug": "blackrock-world-real-estate-securities-a6-usd",

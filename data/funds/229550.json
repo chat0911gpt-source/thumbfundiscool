@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-15",
+  "latestDate": "2026-12-16",
   "pageName": "貝萊德中國基金 | A2 避險股份",
-  "pointCount": 4574,
+  "pointCount": 4575,
   "points": [
     [
       "2008-06-24",
@@ -18298,18 +18298,22 @@
     [
       "2026-12-15",
       11.9
+    ],
+    [
+      "2026-12-16",
+      11.93
     ]
   ],
   "product": {
     "classLabel": "A2 EUR 避險",
     "currency": "EUR",
-    "display": "貝萊德中國基金｜A2 EUR 避險｜淨值 11.90｜2026年12月15日",
+    "display": "貝萊德中國基金｜A2 EUR 避險｜淨值 11.93｜2026年12月16日",
     "hedged": true,
     "id": "229550",
     "inceptionDate": "2008年6月24日",
     "name": "貝萊德中國基金",
-    "nav": "11.90",
-    "navDate": "2026年12月15日",
+    "nav": "11.93",
+    "navDate": "2026年12月16日",
     "oneYear": "-15.63",
     "shareClass": "A2",
     "slug": "blackrock-china-fund-a2-eur-hedged",

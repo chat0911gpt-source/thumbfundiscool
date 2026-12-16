@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-15",
+  "latestDate": "2026-12-16",
   "pageName": "貝萊德永續能源基金 | A2",
-  "pointCount": 5387,
+  "pointCount": 5388,
   "points": [
     [
       "2005-07-01",
@@ -21550,18 +21550,22 @@
     [
       "2026-12-15",
       18.97
+    ],
+    [
+      "2026-12-16",
+      18.87
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德永續能源基金｜A2 EUR｜淨值 18.97｜2026年12月15日",
+    "display": "貝萊德永續能源基金｜A2 EUR｜淨值 18.87｜2026年12月16日",
     "hedged": false,
     "id": "229298",
     "inceptionDate": "2001年4月6日",
     "name": "貝萊德永續能源基金",
-    "nav": "18.97",
-    "navDate": "2026年12月15日",
+    "nav": "18.87",
+    "navDate": "2026年12月16日",
     "oneYear": "10.42",
     "shareClass": "A2",
     "slug": "blackrock-new-energy-fund-a2-eur",

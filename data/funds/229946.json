@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-15",
+  "latestDate": "2026-12-16",
   "pageName": "貝萊德世界黃金基金 | C2",
-  "pointCount": 5389,
+  "pointCount": 5390,
   "points": [
     [
       "2005-07-01",
@@ -21558,18 +21558,22 @@
     [
       "2026-12-15",
       64.55
+    ],
+    [
+      "2026-12-16",
+      62.71
     ]
   ],
   "product": {
     "classLabel": "C2 USD",
     "currency": "USD",
-    "display": "貝萊德世界黃金基金｜C2 USD｜淨值 64.55｜2026年12月15日",
+    "display": "貝萊德世界黃金基金｜C2 USD｜淨值 62.71｜2026年12月16日",
     "hedged": false,
     "id": "229946",
     "inceptionDate": "2003年11月24日",
     "name": "貝萊德世界黃金基金",
-    "nav": "64.55",
-    "navDate": "2026年12月15日",
+    "nav": "62.71",
+    "navDate": "2026年12月16日",
     "oneYear": "-1.47",
     "shareClass": "C2",
     "slug": "blackrock-world-gold-fund-c2-usd",
