@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-16",
+  "latestDate": "2026-12-17",
   "pageName": "貝萊德環球動力股票基金 | A2",
-  "pointCount": 5219,
+  "pointCount": 5220,
   "points": [
     [
       "2006-02-28",
@@ -20878,18 +20878,22 @@
     [
       "2026-12-16",
       37.95
+    ],
+    [
+      "2026-12-17",
+      38.92
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德環球動力股票基金｜A2 EUR｜淨值 37.95｜2026年12月16日",
+    "display": "貝萊德環球動力股票基金｜A2 EUR｜淨值 38.92｜2026年12月17日",
     "hedged": false,
     "id": "229693",
     "inceptionDate": "2006年7月31日",
     "name": "貝萊德環球動力股票基金",
-    "nav": "37.95",
-    "navDate": "2026年12月16日",
+    "nav": "38.92",
+    "navDate": "2026年12月17日",
     "oneYear": "9.44",
     "shareClass": "A2",
     "slug": "blackrock-global-dynamic-equity-fund-a2-eur",

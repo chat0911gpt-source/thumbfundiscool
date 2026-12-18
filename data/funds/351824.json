@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-16",
+  "latestDate": "2026-12-17",
   "pageName": "貝萊德iShares安碩世界股票ETF | 009826",
-  "pointCount": 99,
+  "pointCount": 100,
   "points": [
     [
       "2026-07-22",
@@ -398,18 +398,22 @@
     [
       "2026-12-16",
       9.39
+    ],
+    [
+      "2026-12-17",
+      9.65
     ]
   ],
   "product": {
     "classLabel": "ID 351824",
     "currency": "",
-    "display": "貝萊德iShares安碩世界股票ETF｜ID 351824｜淨值 9.39｜2026年12月16日",
+    "display": "貝萊德iShares安碩世界股票ETF｜ID 351824｜淨值 9.65｜2026年12月17日",
     "hedged": false,
     "id": "351824",
     "inceptionDate": "2026年7月22日",
     "name": "貝萊德iShares安碩世界股票ETF",
-    "nav": "9.39",
-    "navDate": "2026年12月16日",
+    "nav": "9.65",
+    "navDate": "2026年12月17日",
     "oneYear": "-",
     "shareClass": "",
     "slug": "blackrock-ishares-global-all-cap-etf",

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-16",
+  "latestDate": "2026-12-17",
   "pageName": "貝萊德環球資產配置基金 | A11 避險股份",
-  "pointCount": 296,
+  "pointCount": 297,
   "points": [
     [
       "2025-10-15",
@@ -1186,18 +1186,22 @@
     [
       "2026-12-16",
       91.2
+    ],
+    [
+      "2026-12-17",
+      92.33
     ]
   ],
   "product": {
     "classLabel": "ID 346398",
     "currency": "",
-    "display": "貝萊德環球資產配置基金｜ID 346398｜淨值 91.20｜2026年12月16日",
+    "display": "貝萊德環球資產配置基金｜ID 346398｜淨值 92.33｜2026年12月17日",
     "hedged": false,
     "id": "346398",
     "inceptionDate": "2025年10月15日",
     "name": "貝萊德環球資產配置基金",
-    "nav": "91.20",
-    "navDate": "2026年12月16日",
+    "nav": "92.33",
+    "navDate": "2026年12月17日",
     "oneYear": "4.01",
     "shareClass": "",
     "slug": "blackrock-global-allocation-fund",

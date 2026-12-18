@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-16",
+  "latestDate": "2026-12-17",
   "pageName": "貝萊德世界礦業基金 | A10",
-  "pointCount": 1038,
+  "pointCount": 1039,
   "points": [
     [
       "2022-10-26",
@@ -4154,18 +4154,22 @@
     [
       "2026-12-16",
       11.55
+    ],
+    [
+      "2026-12-17",
+      11.89
     ]
   ],
   "product": {
     "classLabel": "ID 329983",
     "currency": "",
-    "display": "貝萊德世界礦業基金｜ID 329983｜淨值 11.55｜2026年12月16日",
+    "display": "貝萊德世界礦業基金｜ID 329983｜淨值 11.89｜2026年12月17日",
     "hedged": false,
     "id": "329983",
     "inceptionDate": "2022年10月26日",
     "name": "貝萊德世界礦業基金",
-    "nav": "11.55",
-    "navDate": "2026年12月16日",
+    "nav": "11.89",
+    "navDate": "2026年12月17日",
     "oneYear": "3.63",
     "shareClass": "",
     "slug": "blackrock-world-mining-fund",

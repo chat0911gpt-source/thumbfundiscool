@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-16",
+  "latestDate": "2026-12-17",
   "pageName": "貝萊德世界金融基金 | A10",
-  "pointCount": 1043,
+  "pointCount": 1044,
   "points": [
     [
       "2022-10-19",
@@ -4174,18 +4174,22 @@
     [
       "2026-12-16",
       15.27
+    ],
+    [
+      "2026-12-17",
+      15.62
     ]
   ],
   "product": {
     "classLabel": "ID 329914",
     "currency": "",
-    "display": "貝萊德世界金融基金｜ID 329914｜淨值 15.27｜2026年12月16日",
+    "display": "貝萊德世界金融基金｜ID 329914｜淨值 15.62｜2026年12月17日",
     "hedged": false,
     "id": "329914",
     "inceptionDate": "2022年10月19日",
     "name": "貝萊德世界金融基金",
-    "nav": "15.27",
-    "navDate": "2026年12月16日",
+    "nav": "15.62",
+    "navDate": "2026年12月17日",
     "oneYear": "-1.90",
     "shareClass": "",
     "slug": "blackrock-world-financials-fund",

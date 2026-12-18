@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-16",
+  "latestDate": "2026-12-17",
   "pageName": "貝萊德拉丁美洲基金 | C2",
-  "pointCount": 5387,
+  "pointCount": 5388,
   "points": [
     [
       "2005-07-01",
@@ -21550,18 +21550,22 @@
     [
       "2026-12-16",
       46.99
+    ],
+    [
+      "2026-12-17",
+      47.86
     ]
   ],
   "product": {
     "classLabel": "C2 USD",
     "currency": "USD",
-    "display": "貝萊德拉丁美洲基金｜C2 USD｜淨值 46.99｜2026年12月16日",
+    "display": "貝萊德拉丁美洲基金｜C2 USD｜淨值 47.86｜2026年12月17日",
     "hedged": false,
     "id": "229831",
     "inceptionDate": "2002年7月1日",
     "name": "貝萊德拉丁美洲基金",
-    "nav": "46.99",
-    "navDate": "2026年12月16日",
+    "nav": "47.86",
+    "navDate": "2026年12月17日",
     "oneYear": "-3.96",
     "shareClass": "C2",
     "slug": "blackrock-latin-american-fund-c2-usd",

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-16",
+  "latestDate": "2026-12-17",
   "pageName": "貝萊德世界健康科學基金 | A10",
-  "pointCount": 1038,
+  "pointCount": 1039,
   "points": [
     [
       "2022-10-26",
@@ -4154,18 +4154,22 @@
     [
       "2026-12-16",
       10.04
+    ],
+    [
+      "2026-12-17",
+      10.11
     ]
   ],
   "product": {
     "classLabel": "ID 329975",
     "currency": "",
-    "display": "貝萊德世界健康科學基金｜ID 329975｜淨值 10.04｜2026年12月16日",
+    "display": "貝萊德世界健康科學基金｜ID 329975｜淨值 10.11｜2026年12月17日",
     "hedged": false,
     "id": "329975",
     "inceptionDate": "2022年10月26日",
     "name": "貝萊德世界健康科學基金",
-    "nav": "10.04",
-    "navDate": "2026年12月16日",
+    "nav": "10.11",
+    "navDate": "2026年12月17日",
     "oneYear": "11.19",
     "shareClass": "",
     "slug": "blackrock-world-healthscience-fund",

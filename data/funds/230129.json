@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-16",
+  "latestDate": "2026-12-17",
   "pageName": "貝萊德世界能源基金 | A2 避險股份",
-  "pointCount": 3635,
+  "pointCount": 3636,
   "points": [
     [
       "2012-06-13",
@@ -14542,18 +14542,22 @@
     [
       "2026-12-16",
       14.9
+    ],
+    [
+      "2026-12-17",
+      15.23
     ]
   ],
   "product": {
     "classLabel": "A2 HKD 避險",
     "currency": "HKD",
-    "display": "貝萊德世界能源基金｜A2 HKD 避險｜淨值 14.90｜2026年12月16日",
+    "display": "貝萊德世界能源基金｜A2 HKD 避險｜淨值 15.23｜2026年12月17日",
     "hedged": true,
     "id": "230129",
     "inceptionDate": "2012年6月13日",
     "name": "貝萊德世界能源基金",
-    "nav": "14.90",
-    "navDate": "2026年12月16日",
+    "nav": "15.23",
+    "navDate": "2026年12月17日",
     "oneYear": "34.60",
     "shareClass": "A2",
     "slug": "blackrock-world-energy-fund-a2-hkd-hedged",
