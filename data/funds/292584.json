@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-17",
+  "latestDate": "2026-12-18",
   "pageName": "貝萊德多元收益成長基金 | A6",
-  "pointCount": 2224,
+  "pointCount": 2225,
   "points": [
     [
       "2018-02-06",
@@ -8898,18 +8898,22 @@
     [
       "2026-12-17",
       7.64
+    ],
+    [
+      "2026-12-18",
+      7.7
     ]
   ],
   "product": {
     "classLabel": "ID 292584",
     "currency": "",
-    "display": "貝萊德多元收益成長基金｜ID 292584｜淨值 7.64｜2026年12月17日",
+    "display": "貝萊德多元收益成長基金｜ID 292584｜淨值 7.70｜2026年12月18日",
     "hedged": false,
     "id": "292584",
     "inceptionDate": "2018年2月6日",
     "name": "貝萊德多元收益成長基金",
-    "nav": "7.64",
-    "navDate": "2026年12月17日",
+    "nav": "7.70",
+    "navDate": "2026年12月18日",
     "oneYear": "2.51",
     "shareClass": "",
     "slug": "blackrock-dynamic-high-income-fund",

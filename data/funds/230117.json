@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-17",
+  "latestDate": "2026-12-18",
   "pageName": "貝萊德拉丁美洲基金 | A2 避險股份",
-  "pointCount": 3635,
+  "pointCount": 3636,
   "points": [
     [
       "2012-06-13",
@@ -14542,18 +14542,22 @@
     [
       "2026-12-17",
       8.57
+    ],
+    [
+      "2026-12-18",
+      8.6
     ]
   ],
   "product": {
     "classLabel": "A2 HKD 避險",
     "currency": "HKD",
-    "display": "貝萊德拉丁美洲基金｜A2 HKD 避險｜淨值 8.57｜2026年12月17日",
+    "display": "貝萊德拉丁美洲基金｜A2 HKD 避險｜淨值 8.60｜2026年12月18日",
     "hedged": true,
     "id": "230117",
     "inceptionDate": "2012年6月13日",
     "name": "貝萊德拉丁美洲基金",
-    "nav": "8.57",
-    "navDate": "2026年12月17日",
+    "nav": "8.60",
+    "navDate": "2026年12月18日",
     "oneYear": "-4.33",
     "shareClass": "A2",
     "slug": "blackrock-latin-american-fund-a2-hkd-hedged",
