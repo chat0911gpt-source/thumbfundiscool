@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-17",
+  "latestDate": "2026-12-18",
   "pageName": "貝萊德iShares安碩收益優化投資等級債主動式ETF | 00985D",
-  "pointCount": 179,
+  "pointCount": 180,
   "points": [
     [
       "2026-03-20",
@@ -718,18 +718,22 @@
     [
       "2026-12-17",
       9.8992
+    ],
+    [
+      "2026-12-18",
+      9.9261
     ]
   ],
   "product": {
     "classLabel": "ID 349339",
     "currency": "",
-    "display": "貝萊德iShares安碩收益優化投資等級債主動式ETF｜ID 349339｜淨值 9.90｜2026年12月17日",
+    "display": "貝萊德iShares安碩收益優化投資等級債主動式ETF｜ID 349339｜淨值 9.93｜2026年12月18日",
     "hedged": false,
     "id": "349339",
     "inceptionDate": "2026年3月20日",
     "name": "貝萊德iShares安碩收益優化投資等級債主動式ETF",
-    "nav": "9.90",
-    "navDate": "2026年12月17日",
+    "nav": "9.93",
+    "navDate": "2026年12月18日",
     "oneYear": "-",
     "shareClass": "",
     "slug": "blackrock-ishares-income-plus-active-etf",
