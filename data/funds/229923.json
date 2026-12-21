@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-18",
+  "latestDate": "2026-12-21",
   "pageName": "貝萊德世界能源基金 | C2",
-  "pointCount": 5390,
+  "pointCount": 5391,
   "points": [
     [
       "2005-07-01",
@@ -21562,18 +21562,22 @@
     [
       "2026-12-18",
       25.73
+    ],
+    [
+      "2026-12-21",
+      26.15
     ]
   ],
   "product": {
     "classLabel": "C2 USD",
     "currency": "USD",
-    "display": "貝萊德世界能源基金｜C2 USD｜淨值 25.73｜2026年12月18日",
+    "display": "貝萊德世界能源基金｜C2 USD｜淨值 26.15｜2026年12月21日",
     "hedged": false,
     "id": "229923",
     "inceptionDate": "2002年7月1日",
     "name": "貝萊德世界能源基金",
-    "nav": "25.73",
-    "navDate": "2026年12月18日",
+    "nav": "26.15",
+    "navDate": "2026年12月21日",
     "oneYear": "34.67",
     "shareClass": "C2",
     "slug": "blackrock-world-energy-fund-c2-usd",

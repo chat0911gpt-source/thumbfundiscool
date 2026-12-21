@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-18",
+  "latestDate": "2026-12-21",
   "pageName": "貝萊德美元非投資等級債券基金 | A10",
-  "pointCount": 751,
+  "pointCount": 752,
   "points": [
     [
       "2023-12-20",
@@ -3006,18 +3006,22 @@
     [
       "2026-12-18",
       9.44
+    ],
+    [
+      "2026-12-21",
+      9.47
     ]
   ],
   "product": {
     "classLabel": "ID 334775",
     "currency": "",
-    "display": "貝萊德美元非投資等級債券基金｜ID 334775｜淨值 9.44｜2026年12月18日",
+    "display": "貝萊德美元非投資等級債券基金｜ID 334775｜淨值 9.47｜2026年12月21日",
     "hedged": false,
     "id": "334775",
     "inceptionDate": "2023年12月20日",
     "name": "貝萊德美元非投資等級債券基金",
-    "nav": "9.44",
-    "navDate": "2026年12月18日",
+    "nav": "9.47",
+    "navDate": "2026年12月21日",
     "oneYear": "0.43",
     "shareClass": "",
     "slug": "blackrock-us-dollar-high-yield-bond-fund",

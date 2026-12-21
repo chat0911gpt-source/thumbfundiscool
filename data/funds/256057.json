@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-18",
+  "latestDate": "2026-12-21",
   "pageName": "貝萊德全球股票收益基金 | A8 避險股份",
-  "pointCount": 3369,
+  "pointCount": 3370,
   "points": [
     [
       "2013-07-17",
@@ -13478,18 +13478,22 @@
     [
       "2026-12-18",
       13.76
+    ],
+    [
+      "2026-12-21",
+      13.94
     ]
   ],
   "product": {
     "classLabel": "A8 AUD 避險",
     "currency": "AUD",
-    "display": "貝萊德全球股票收益基金｜A8 AUD 避險｜淨值 13.76｜2026年12月18日",
+    "display": "貝萊德全球股票收益基金｜A8 AUD 避險｜淨值 13.94｜2026年12月21日",
     "hedged": true,
     "id": "256057",
     "inceptionDate": "2013年7月17日",
     "name": "貝萊德全球股票收益基金",
-    "nav": "13.76",
-    "navDate": "2026年12月18日",
+    "nav": "13.94",
+    "navDate": "2026年12月21日",
     "oneYear": "3.57",
     "shareClass": "A8",
     "slug": "blackrock-global-equity-income-fund-a8-aud-hedged",

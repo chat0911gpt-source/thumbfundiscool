@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-18",
+  "latestDate": "2026-12-21",
   "pageName": "貝萊德環球債券機會基金 | A11",
-  "pointCount": 237,
+  "pointCount": 238,
   "points": [
     [
       "2026-01-14",
@@ -950,18 +950,22 @@
     [
       "2026-12-18",
       9.31
+    ],
+    [
+      "2026-12-21",
+      9.32
     ]
   ],
   "product": {
     "classLabel": "ID 347735",
     "currency": "",
-    "display": "貝萊德環球債券機會基金｜ID 347735｜淨值 9.31｜2026年12月18日",
+    "display": "貝萊德環球債券機會基金｜ID 347735｜淨值 9.32｜2026年12月21日",
     "hedged": false,
     "id": "347735",
     "inceptionDate": "2026年1月14日",
     "name": "貝萊德環球債券機會基金",
-    "nav": "9.31",
-    "navDate": "2026年12月18日",
+    "nav": "9.32",
+    "navDate": "2026年12月21日",
     "oneYear": "-",
     "shareClass": "",
     "slug": "blackrock-fixed-income-global-opportunities-fund",

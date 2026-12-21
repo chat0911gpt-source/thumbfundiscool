@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-18",
+  "latestDate": "2026-12-21",
   "pageName": "貝萊德歐洲靈活股票基金 | A2",
-  "pointCount": 5376,
+  "pointCount": 5377,
   "points": [
     [
       "2005-07-25",
@@ -21506,18 +21506,22 @@
     [
       "2026-12-18",
       50.14
+    ],
+    [
+      "2026-12-21",
+      50.66
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德歐洲靈活股票基金｜A2 EUR｜淨值 50.14｜2026年12月18日",
+    "display": "貝萊德歐洲靈活股票基金｜A2 EUR｜淨值 50.66｜2026年12月21日",
     "hedged": false,
     "id": "229558",
     "inceptionDate": "1986年11月24日",
     "name": "貝萊德歐洲靈活股票基金",
-    "nav": "50.14",
-    "navDate": "2026年12月18日",
+    "nav": "50.66",
+    "navDate": "2026年12月21日",
     "oneYear": "5.99",
     "shareClass": "A2",
     "slug": "blackrock-continental-european-flexible-fund-a2-eur",

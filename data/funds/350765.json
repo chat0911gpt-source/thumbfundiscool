@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-18",
+  "latestDate": "2026-12-21",
   "pageName": "貝萊德美國靈活股票基金 | B10",
-  "pointCount": 160,
+  "pointCount": 161,
   "points": [
     [
       "2026-05-06",
@@ -642,18 +642,22 @@
     [
       "2026-12-18",
       9.1
+    ],
+    [
+      "2026-12-21",
+      9.24
     ]
   ],
   "product": {
     "classLabel": "ID 350765",
     "currency": "",
-    "display": "貝萊德美國靈活股票基金｜ID 350765｜淨值 9.10｜2026年12月18日",
+    "display": "貝萊德美國靈活股票基金｜ID 350765｜淨值 9.24｜2026年12月21日",
     "hedged": false,
     "id": "350765",
     "inceptionDate": "2026年5月6日",
     "name": "貝萊德美國靈活股票基金",
-    "nav": "9.10",
-    "navDate": "2026年12月18日",
+    "nav": "9.24",
+    "navDate": "2026年12月21日",
     "oneYear": "-",
     "shareClass": "",
     "slug": "blackrock-us-flexible-equity-fund",

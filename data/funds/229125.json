@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-18",
+  "latestDate": "2026-12-21",
   "pageName": "貝萊德新興市場債券基金 | A3",
-  "pointCount": 5386,
+  "pointCount": 5387,
   "points": [
     [
       "2005-07-01",
@@ -21546,18 +21546,22 @@
     [
       "2026-12-18",
       8.63
+    ],
+    [
+      "2026-12-21",
+      8.62
     ]
   ],
   "product": {
     "classLabel": "A3 EUR",
     "currency": "EUR",
-    "display": "貝萊德新興市場債券基金｜A3 EUR｜淨值 8.63｜2026年12月18日",
+    "display": "貝萊德新興市場債券基金｜A3 EUR｜淨值 8.62｜2026年12月21日",
     "hedged": false,
     "id": "229125",
     "inceptionDate": "2004年10月1日",
     "name": "貝萊德新興市場債券基金",
-    "nav": "8.63",
-    "navDate": "2026年12月18日",
+    "nav": "8.62",
+    "navDate": "2026年12月21日",
     "oneYear": "5.45",
     "shareClass": "A3",
     "slug": "blackrock-emerging-markets-bond-fund-a3-eur",
