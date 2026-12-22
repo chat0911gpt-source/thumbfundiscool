@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-21",
+  "latestDate": "2026-12-22",
   "pageName": "貝萊德環球非投資等級債券基金 | A8 避險股份",
-  "pointCount": 3222,
+  "pointCount": 3223,
   "points": [
     [
       "2014-02-19",
@@ -12890,18 +12890,22 @@
     [
       "2026-12-21",
       74.42
+    ],
+    [
+      "2026-12-22",
+      74.39
     ]
   ],
   "product": {
     "classLabel": "避險",
     "currency": "",
-    "display": "貝萊德環球非投資等級債券基金｜避險｜淨值 74.42｜2026年12月21日",
+    "display": "貝萊德環球非投資等級債券基金｜避險｜淨值 74.39｜2026年12月22日",
     "hedged": true,
     "id": "260725",
     "inceptionDate": "2014年2月19日",
     "name": "貝萊德環球非投資等級債券基金",
-    "nav": "74.42",
-    "navDate": "2026年12月21日",
+    "nav": "74.39",
+    "navDate": "2026年12月22日",
     "oneYear": "2.98",
     "shareClass": "",
     "slug": "bgf-global-high-yield-bond-fund-a8-zar-hedged",

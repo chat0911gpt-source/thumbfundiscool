@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-21",
+  "latestDate": "2026-12-22",
   "pageName": "貝萊德永續能源基金 | A10",
-  "pointCount": 1046,
+  "pointCount": 1047,
   "points": [
     [
       "2022-10-19",
@@ -4186,18 +4186,22 @@
     [
       "2026-12-21",
       11.62
+    ],
+    [
+      "2026-12-22",
+      11.55
     ]
   ],
   "product": {
     "classLabel": "ID 329899",
     "currency": "",
-    "display": "貝萊德永續能源基金｜ID 329899｜淨值 11.62｜2026年12月21日",
+    "display": "貝萊德永續能源基金｜ID 329899｜淨值 11.55｜2026年12月22日",
     "hedged": false,
     "id": "329899",
     "inceptionDate": "2022年10月19日",
     "name": "貝萊德永續能源基金",
-    "nav": "11.62",
-    "navDate": "2026年12月21日",
+    "nav": "11.55",
+    "navDate": "2026年12月22日",
     "oneYear": "3.69",
     "shareClass": "",
     "slug": "blackrock-sustainable-energy-fund",

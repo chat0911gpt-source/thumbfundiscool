@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-21",
+  "latestDate": "2026-12-22",
   "pageName": "貝萊德亞洲老虎債券基金 | A8 避險股份",
-  "pointCount": 3467,
+  "pointCount": 3468,
   "points": [
     [
       "2013-02-22",
@@ -13870,18 +13870,22 @@
     [
       "2026-12-21",
       7.71
+    ],
+    [
+      "2026-12-22",
+      7.71
     ]
   ],
   "product": {
     "classLabel": "A8 AUD 避險",
     "currency": "AUD",
-    "display": "貝萊德亞洲老虎債券基金｜A8 AUD 避險｜淨值 7.71｜2026年12月21日",
+    "display": "貝萊德亞洲老虎債券基金｜A8 AUD 避險｜淨值 7.71｜2026年12月22日",
     "hedged": true,
     "id": "246706",
     "inceptionDate": "2013年2月20日",
     "name": "貝萊德亞洲老虎債券基金",
     "nav": "7.71",
-    "navDate": "2026年12月21日",
+    "navDate": "2026年12月22日",
     "oneYear": "-0.20",
     "shareClass": "A8",
     "slug": "blackrock-asian-tiger-bond-fund-a8-aud-hedged",

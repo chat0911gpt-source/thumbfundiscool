@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-21",
+  "latestDate": "2026-12-22",
   "pageName": "貝萊德智慧數據收益成長基金 | B11",
-  "pointCount": 334,
+  "pointCount": 335,
   "points": [
     [
       "2025-08-27",
@@ -1338,18 +1338,22 @@
     [
       "2026-12-21",
       9.64
+    ],
+    [
+      "2026-12-22",
+      9.66
     ]
   ],
   "product": {
     "classLabel": "ID 345299",
     "currency": "",
-    "display": "貝萊德智慧數據收益成長基金｜ID 345299｜淨值 9.64｜2026年12月21日",
+    "display": "貝萊德智慧數據收益成長基金｜ID 345299｜淨值 9.66｜2026年12月22日",
     "hedged": false,
     "id": "345299",
     "inceptionDate": "2025年8月27日",
     "name": "貝萊德智慧數據收益成長基金",
-    "nav": "9.64",
-    "navDate": "2026年12月21日",
+    "nav": "9.66",
+    "navDate": "2026年12月22日",
     "oneYear": "6.99",
     "shareClass": "",
     "slug": "blackrock-systematic-global-income-growth-fund",
