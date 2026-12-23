@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-22",
+  "latestDate": "2026-12-23",
   "pageName": "貝萊德全球股票收益基金 | A2 避險股份",
-  "pointCount": 3892,
+  "pointCount": 3893,
   "points": [
     [
       "2011-06-17",
@@ -15570,18 +15570,22 @@
     [
       "2026-12-22",
       20.23
+    ],
+    [
+      "2026-12-23",
+      20.36
     ]
   ],
   "product": {
     "classLabel": "A2 EUR 避險",
     "currency": "EUR",
-    "display": "貝萊德全球股票收益基金｜A2 EUR 避險｜淨值 20.23｜2026年12月22日",
+    "display": "貝萊德全球股票收益基金｜A2 EUR 避險｜淨值 20.36｜2026年12月23日",
     "hedged": true,
     "id": "229731",
     "inceptionDate": "2011年6月17日",
     "name": "貝萊德全球股票收益基金",
-    "nav": "20.23",
-    "navDate": "2026年12月22日",
+    "nav": "20.36",
+    "navDate": "2026年12月23日",
     "oneYear": "1.78",
     "shareClass": "A2",
     "slug": "blackrock-global-equity-income-fund-a2-eur-hedged",

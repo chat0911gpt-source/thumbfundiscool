@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-22",
+  "latestDate": "2026-12-23",
   "pageName": "貝萊德美國增長型基金 | A2",
-  "pointCount": 5391,
+  "pointCount": 5392,
   "points": [
     [
       "2005-07-01",
@@ -21566,18 +21566,22 @@
     [
       "2026-12-22",
       51.12
+    ],
+    [
+      "2026-12-23",
+      51.82
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德美國增長型基金｜A2 EUR｜淨值 51.12｜2026年12月22日",
+    "display": "貝萊德美國增長型基金｜A2 EUR｜淨值 51.82｜2026年12月23日",
     "hedged": false,
     "id": "228606",
     "inceptionDate": "2003年5月19日",
     "name": "貝萊德美國增長型基金",
-    "nav": "51.12",
-    "navDate": "2026年12月22日",
+    "nav": "51.82",
+    "navDate": "2026年12月23日",
     "oneYear": "3.77",
     "shareClass": "A2",
     "slug": "blackrock-us-growth-fund-a2-eur",

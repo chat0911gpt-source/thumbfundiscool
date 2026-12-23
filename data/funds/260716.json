@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-22",
+  "latestDate": "2026-12-23",
   "pageName": "貝萊德歐洲多元增長股票基金 | A2 避險股份",
-  "pointCount": 3217,
+  "pointCount": 3218,
   "points": [
     [
       "2014-02-26",
@@ -12870,18 +12870,22 @@
     [
       "2026-12-22",
       24.05
+    ],
+    [
+      "2026-12-23",
+      24.38
     ]
   ],
   "product": {
     "classLabel": "A2 AUD 避險",
     "currency": "AUD",
-    "display": "貝萊德歐洲多元增長股票基金｜A2 AUD 避險｜淨值 24.05｜2026年12月22日",
+    "display": "貝萊德歐洲多元增長股票基金｜A2 AUD 避險｜淨值 24.38｜2026年12月23日",
     "hedged": true,
     "id": "260716",
     "inceptionDate": "2014年2月26日",
     "name": "貝萊德歐洲多元增長股票基金",
-    "nav": "24.05",
-    "navDate": "2026年12月22日",
+    "nav": "24.38",
+    "navDate": "2026年12月23日",
     "oneYear": "9.18",
     "shareClass": "A2",
     "slug": "bgf-european-special-situations-fund-a2-aud-hedged",

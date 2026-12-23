@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-22",
+  "latestDate": "2026-12-23",
   "pageName": "貝萊德日本靈活股票基金 | A10 避險股份",
-  "pointCount": 726,
+  "pointCount": 727,
   "points": [
     [
       "2024-01-10",
@@ -2906,18 +2906,22 @@
     [
       "2026-12-22",
       12.63
+    ],
+    [
+      "2026-12-23",
+      12.68
     ]
   ],
   "product": {
     "classLabel": "ID 334973",
     "currency": "",
-    "display": "貝萊德日本靈活股票基金｜ID 334973｜淨值 12.63｜2026年12月22日",
+    "display": "貝萊德日本靈活股票基金｜ID 334973｜淨值 12.68｜2026年12月23日",
     "hedged": false,
     "id": "334973",
     "inceptionDate": "2024年1月10日",
     "name": "貝萊德日本靈活股票基金",
-    "nav": "12.63",
-    "navDate": "2026年12月22日",
+    "nav": "12.68",
+    "navDate": "2026年12月23日",
     "oneYear": "6.38",
     "shareClass": "",
     "slug": "blackrock-japan-flexible-equity-fund",

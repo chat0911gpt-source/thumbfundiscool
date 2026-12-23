@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-22",
+  "latestDate": "2026-12-23",
   "pageName": "貝萊德美國價值型基金 | C2",
-  "pointCount": 5391,
+  "pointCount": 5392,
   "points": [
     [
       "2005-07-01",
@@ -21566,18 +21566,22 @@
     [
       "2026-12-22",
       117.58
+    ],
+    [
+      "2026-12-23",
+      118.25
     ]
   ],
   "product": {
     "classLabel": "C2 USD",
     "currency": "USD",
-    "display": "貝萊德美國價值型基金｜C2 USD｜淨值 117.58｜2026年12月22日",
+    "display": "貝萊德美國價值型基金｜C2 USD｜淨值 118.25｜2026年12月23日",
     "hedged": false,
     "id": "229311",
     "inceptionDate": "2002年7月1日",
     "name": "貝萊德美國價值型基金",
-    "nav": "117.58",
-    "navDate": "2026年12月22日",
+    "nav": "118.25",
+    "navDate": "2026年12月23日",
     "oneYear": "16.72",
     "shareClass": "C2",
     "slug": "blackrock-us-basic-value-fund-c2-usd",
