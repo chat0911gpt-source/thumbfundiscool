@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-23",
+  "latestDate": "2026-12-28",
   "pageName": "貝萊德環球企業債券基金 | A10 避險股份",
-  "pointCount": 754,
+  "pointCount": 755,
   "points": [
     [
       "2023-12-20",
@@ -3018,18 +3018,22 @@
     [
       "2026-12-23",
       91.97
+    ],
+    [
+      "2026-12-28",
+      92.09
     ]
   ],
   "product": {
     "classLabel": "ID 334755",
     "currency": "",
-    "display": "貝萊德環球企業債券基金｜ID 334755｜淨值 91.97｜2026年12月23日",
+    "display": "貝萊德環球企業債券基金｜ID 334755｜淨值 92.09｜2026年12月28日",
     "hedged": false,
     "id": "334755",
     "inceptionDate": "2023年12月20日",
     "name": "貝萊德環球企業債券基金",
-    "nav": "91.97",
-    "navDate": "2026年12月23日",
+    "nav": "92.09",
+    "navDate": "2026年12月28日",
     "oneYear": "0.83",
     "shareClass": "",
     "slug": "blackrock-global-corporate-bond-fund",

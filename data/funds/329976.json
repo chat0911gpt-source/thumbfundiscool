@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-23",
+  "latestDate": "2026-12-28",
   "pageName": "貝萊德中國基金 | A10",
-  "pointCount": 1028,
+  "pointCount": 1029,
   "points": [
     [
       "2022-10-26",
@@ -4114,18 +4114,22 @@
     [
       "2026-12-23",
       9.2
+    ],
+    [
+      "2026-12-28",
+      9.12
     ]
   ],
   "product": {
     "classLabel": "ID 329976",
     "currency": "",
-    "display": "貝萊德中國基金｜ID 329976｜淨值 9.20｜2026年12月23日",
+    "display": "貝萊德中國基金｜ID 329976｜淨值 9.12｜2026年12月28日",
     "hedged": false,
     "id": "329976",
     "inceptionDate": "2022年10月26日",
     "name": "貝萊德中國基金",
-    "nav": "9.20",
-    "navDate": "2026年12月23日",
+    "nav": "9.12",
+    "navDate": "2026年12月28日",
     "oneYear": "-13.68",
     "shareClass": "",
     "slug": "blackrock-china-fund",

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-23",
+  "latestDate": "2026-12-28",
   "pageName": "貝萊德日本靈活股票基金 | B2",
-  "pointCount": 357,
+  "pointCount": 358,
   "points": [
     [
       "2025-07-16",
@@ -1430,18 +1430,22 @@
     [
       "2026-12-23",
       1234.0
+    ],
+    [
+      "2026-12-28",
+      1231.0
     ]
   ],
   "product": {
     "classLabel": "ID 344437",
     "currency": "",
-    "display": "貝萊德日本靈活股票基金｜ID 344437｜淨值 1,234.00｜2026年12月23日",
+    "display": "貝萊德日本靈活股票基金｜ID 344437｜淨值 1,231.00｜2026年12月28日",
     "hedged": false,
     "id": "344437",
     "inceptionDate": "2025年7月16日",
     "name": "貝萊德日本靈活股票基金",
-    "nav": "1,234.00",
-    "navDate": "2026年12月23日",
+    "nav": "1,231.00",
+    "navDate": "2026年12月28日",
     "oneYear": "2.16",
     "shareClass": "",
     "slug": "blackrock-japan-flexible-equity-fund",

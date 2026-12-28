@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-23",
+  "latestDate": "2026-12-28",
   "pageName": "貝萊德英國基金 | A2",
-  "pointCount": 5382,
+  "pointCount": 5383,
   "points": [
     [
       "2005-07-01",
@@ -21530,18 +21530,22 @@
     [
       "2026-12-23",
       164.73
+    ],
+    [
+      "2026-12-28",
+      164.58
     ]
   ],
   "product": {
     "classLabel": "A2 GBP",
     "currency": "GBP",
-    "display": "貝萊德英國基金｜A2 GBP｜淨值 164.73｜2026年12月23日",
+    "display": "貝萊德英國基金｜A2 GBP｜淨值 164.58｜2026年12月28日",
     "hedged": false,
     "id": "228539",
     "inceptionDate": "1985年12月31日",
     "name": "貝萊德英國基金",
-    "nav": "164.73",
-    "navDate": "2026年12月23日",
+    "nav": "164.58",
+    "navDate": "2026年12月28日",
     "oneYear": "7.58",
     "shareClass": "A2",
     "slug": "blackrock-united-kingdom-fund-a2-gbp",
