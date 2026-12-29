@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-28",
+  "latestDate": "2026-12-29",
   "pageName": "貝萊德全球智慧數據股票入息基金 | A8 避險股份",
-  "pointCount": 3066,
+  "pointCount": 3067,
   "points": [
     [
       "2014-10-08",
@@ -12266,18 +12266,22 @@
     [
       "2026-12-28",
       8.98
+    ],
+    [
+      "2026-12-29",
+      9.0
     ]
   ],
   "product": {
     "classLabel": "NZD 避險",
     "currency": "NZD",
-    "display": "貝萊德全球智慧數據股票入息基金｜NZD 避險｜淨值 8.98｜2026年12月28日",
+    "display": "貝萊德全球智慧數據股票入息基金｜NZD 避險｜淨值 9.00｜2026年12月29日",
     "hedged": true,
     "id": "270407",
     "inceptionDate": "2014年10月8日",
     "name": "貝萊德全球智慧數據股票入息基金",
-    "nav": "8.98",
-    "navDate": "2026年12月28日",
+    "nav": "9.00",
+    "navDate": "2026年12月29日",
     "oneYear": "9.97",
     "shareClass": "",
     "slug": "blackrock-global-enhanced-equity-yield-fund-a8-hedged-nzd",

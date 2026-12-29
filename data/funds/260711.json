@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-28",
+  "latestDate": "2026-12-29",
   "pageName": "貝萊德全球股票收益基金 | A8 避險股份",
-  "pointCount": 3224,
+  "pointCount": 3225,
   "points": [
     [
       "2014-02-19",
@@ -12898,18 +12898,22 @@
     [
       "2026-12-28",
       151.74
+    ],
+    [
+      "2026-12-29",
+      152.35
     ]
   ],
   "product": {
     "classLabel": "避險",
     "currency": "",
-    "display": "貝萊德全球股票收益基金｜避險｜淨值 151.74｜2026年12月28日",
+    "display": "貝萊德全球股票收益基金｜避險｜淨值 152.35｜2026年12月29日",
     "hedged": true,
     "id": "260711",
     "inceptionDate": "2014年2月19日",
     "name": "貝萊德全球股票收益基金",
-    "nav": "151.74",
-    "navDate": "2026年12月28日",
+    "nav": "152.35",
+    "navDate": "2026年12月29日",
     "oneYear": "5.64",
     "shareClass": "",
     "slug": "bgf-global-equity-income-fund-a8-zar-hedged",

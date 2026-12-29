@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-28",
+  "latestDate": "2026-12-29",
   "pageName": "貝萊德世界黃金基金 | A2",
-  "pointCount": 5396,
+  "pointCount": 5397,
   "points": [
     [
       "2005-07-01",
@@ -21586,18 +21586,22 @@
     [
       "2026-12-28",
       86.24
+    ],
+    [
+      "2026-12-29",
+      85.43
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德世界黃金基金｜A2 EUR｜淨值 86.24｜2026年12月28日",
+    "display": "貝萊德世界黃金基金｜A2 EUR｜淨值 85.43｜2026年12月29日",
     "hedged": false,
     "id": "229332",
     "inceptionDate": "2001年4月5日",
     "name": "貝萊德世界黃金基金",
-    "nav": "86.24",
-    "navDate": "2026年12月28日",
+    "nav": "85.43",
+    "navDate": "2026年12月29日",
     "oneYear": "6.22",
     "shareClass": "A2",
     "slug": "blackrock-world-gold-fund-a2-eur",

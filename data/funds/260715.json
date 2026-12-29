@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-28",
+  "latestDate": "2026-12-29",
   "pageName": "貝萊德世界礦業基金 | A2 避險股份",
-  "pointCount": 3219,
+  "pointCount": 3220,
   "points": [
     [
       "2014-02-26",
@@ -12878,18 +12878,22 @@
     [
       "2026-12-28",
       15.6
+    ],
+    [
+      "2026-12-29",
+      15.6
     ]
   ],
   "product": {
     "classLabel": "A2 AUD 避險",
     "currency": "AUD",
-    "display": "貝萊德世界礦業基金｜A2 AUD 避險｜淨值 15.60｜2026年12月28日",
+    "display": "貝萊德世界礦業基金｜A2 AUD 避險｜淨值 15.60｜2026年12月29日",
     "hedged": true,
     "id": "260715",
     "inceptionDate": "2014年2月26日",
     "name": "貝萊德世界礦業基金",
     "nav": "15.60",
-    "navDate": "2026年12月28日",
+    "navDate": "2026年12月29日",
     "oneYear": "1.63",
     "shareClass": "A2",
     "slug": "bgf-world-mining-fund-a2-aud-hedged",
