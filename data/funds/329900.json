@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-29",
+  "latestDate": "2026-12-30",
   "pageName": "貝萊德世界能源基金 | A10",
-  "pointCount": 1050,
+  "pointCount": 1051,
   "points": [
     [
       "2022-10-19",
@@ -4202,18 +4202,22 @@
     [
       "2026-12-29",
       12.62
+    ],
+    [
+      "2026-12-30",
+      12.61
     ]
   ],
   "product": {
     "classLabel": "ID 329900",
     "currency": "",
-    "display": "貝萊德世界能源基金｜ID 329900｜淨值 12.62｜2026年12月29日",
+    "display": "貝萊德世界能源基金｜ID 329900｜淨值 12.61｜2026年12月30日",
     "hedged": false,
     "id": "329900",
     "inceptionDate": "2022年10月19日",
     "name": "貝萊德世界能源基金",
-    "nav": "12.62",
-    "navDate": "2026年12月29日",
+    "nav": "12.61",
+    "navDate": "2026年12月30日",
     "oneYear": "36.53",
     "shareClass": "",
     "slug": "blackrock-world-energy-fund",

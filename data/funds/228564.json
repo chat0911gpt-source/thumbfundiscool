@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-29",
+  "latestDate": "2026-12-30",
   "pageName": "貝萊德美元非投資等級債券基金 | A2",
-  "pointCount": 5395,
+  "pointCount": 5396,
   "points": [
     [
       "2005-07-01",
@@ -21582,18 +21582,22 @@
     [
       "2026-12-29",
       45.41
+    ],
+    [
+      "2026-12-30",
+      45.41
     ]
   ],
   "product": {
     "classLabel": "A2 USD",
     "currency": "USD",
-    "display": "貝萊德美元非投資等級債券基金｜A2 USD｜淨值 45.41｜2026年12月29日",
+    "display": "貝萊德美元非投資等級債券基金｜A2 USD｜淨值 45.41｜2026年12月30日",
     "hedged": false,
     "id": "228564",
     "inceptionDate": "1993年10月29日",
     "name": "貝萊德美元非投資等級債券基金",
     "nav": "45.41",
-    "navDate": "2026年12月29日",
+    "navDate": "2026年12月30日",
     "oneYear": "0.45",
     "shareClass": "A2",
     "slug": "blackrock-us-dollar-high-yield-bond-fund-a2-usd",

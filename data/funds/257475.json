@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-29",
+  "latestDate": "2026-12-30",
   "pageName": "貝萊德歐洲多元增長股票基金 | A2 避險股份",
-  "pointCount": 3325,
+  "pointCount": 3326,
   "points": [
     [
       "2013-09-25",
@@ -13302,18 +13302,22 @@
     [
       "2026-12-29",
       29.2
+    ],
+    [
+      "2026-12-30",
+      29.26
     ]
   ],
   "product": {
     "classLabel": "A2 USD 避險",
     "currency": "USD",
-    "display": "貝萊德歐洲多元增長股票基金｜A2 USD 避險｜淨值 29.20｜2026年12月29日",
+    "display": "貝萊德歐洲多元增長股票基金｜A2 USD 避險｜淨值 29.26｜2026年12月30日",
     "hedged": true,
     "id": "257475",
     "inceptionDate": "2013年9月25日",
     "name": "貝萊德歐洲多元增長股票基金",
-    "nav": "29.20",
-    "navDate": "2026年12月29日",
+    "nav": "29.26",
+    "navDate": "2026年12月30日",
     "oneYear": "9.28",
     "shareClass": "A2",
     "slug": "blackrock-european-special-situations-fund-a2-usd-hedged",

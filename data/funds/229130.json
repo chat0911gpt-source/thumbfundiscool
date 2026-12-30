@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-29",
+  "latestDate": "2026-12-30",
   "pageName": "貝萊德新興市場基金 | A2",
-  "pointCount": 5389,
+  "pointCount": 5390,
   "points": [
     [
       "2005-07-01",
@@ -21558,18 +21558,22 @@
     [
       "2026-12-29",
       44.59
+    ],
+    [
+      "2026-12-30",
+      44.63
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德新興市場基金｜A2 EUR｜淨值 44.59｜2026年12月29日",
+    "display": "貝萊德新興市場基金｜A2 EUR｜淨值 44.63｜2026年12月30日",
     "hedged": false,
     "id": "229130",
     "inceptionDate": "2002年1月31日",
     "name": "貝萊德新興市場基金",
-    "nav": "44.59",
-    "navDate": "2026年12月29日",
+    "nav": "44.63",
+    "navDate": "2026年12月30日",
     "oneYear": "14.76",
     "shareClass": "A2",
     "slug": "blackrock-emerging-markets-fund-a2-eur",

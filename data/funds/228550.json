@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-29",
+  "latestDate": "2026-12-30",
   "pageName": "貝萊德美國價值型基金 | A2",
-  "pointCount": 5394,
+  "pointCount": 5395,
   "points": [
     [
       "2005-07-01",
@@ -21578,18 +21578,22 @@
     [
       "2026-12-29",
       166.45
+    ],
+    [
+      "2026-12-30",
+      166.92
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德美國價值型基金｜A2 EUR｜淨值 166.45｜2026年12月29日",
+    "display": "貝萊德美國價值型基金｜A2 EUR｜淨值 166.92｜2026年12月30日",
     "hedged": false,
     "id": "228550",
     "inceptionDate": "2002年10月31日",
     "name": "貝萊德美國價值型基金",
-    "nav": "166.45",
-    "navDate": "2026年12月29日",
+    "nav": "166.92",
+    "navDate": "2026年12月30日",
     "oneYear": "25.81",
     "shareClass": "A2",
     "slug": "blackrock-us-basic-value-fund-a2-eur",

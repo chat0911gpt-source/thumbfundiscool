@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-29",
+  "latestDate": "2026-12-30",
   "pageName": "貝萊德全球智慧數據股票入息基金 | A11 避險股份",
-  "pointCount": 308,
+  "pointCount": 309,
   "points": [
     [
       "2025-10-08",
@@ -1234,18 +1234,22 @@
     [
       "2026-12-29",
       102.58
+    ],
+    [
+      "2026-12-30",
+      102.71
     ]
   ],
   "product": {
     "classLabel": "ID 346194",
     "currency": "",
-    "display": "貝萊德全球智慧數據股票入息基金｜ID 346194｜淨值 102.58｜2026年12月29日",
+    "display": "貝萊德全球智慧數據股票入息基金｜ID 346194｜淨值 102.71｜2026年12月30日",
     "hedged": false,
     "id": "346194",
     "inceptionDate": "2025年10月8日",
     "name": "貝萊德全球智慧數據股票入息基金",
-    "nav": "102.58",
-    "navDate": "2026年12月29日",
+    "nav": "102.71",
+    "navDate": "2026年12月30日",
     "oneYear": "14.01",
     "shareClass": "",
     "slug": "blackrock-systematic-global-equity-high-income-fund",
