@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-30",
+  "latestDate": "2026-12-31",
   "pageName": "貝萊德世界債券基金 | A2 避險股份",
-  "pointCount": 4777,
+  "pointCount": 4778,
   "points": [
     [
       "2007-12-14",
@@ -19110,18 +19110,22 @@
     [
       "2026-12-30",
       175.04
+    ],
+    [
+      "2026-12-31",
+      174.52
     ]
   ],
   "product": {
     "classLabel": "A2 EUR 避險",
     "currency": "EUR",
-    "display": "貝萊德世界債券基金｜A2 EUR 避險｜淨值 175.04｜2026年12月30日",
+    "display": "貝萊德世界債券基金｜A2 EUR 避險｜淨值 174.52｜2026年12月31日",
     "hedged": true,
     "id": "228502",
     "inceptionDate": "2007年12月14日",
     "name": "貝萊德世界債券基金",
-    "nav": "175.04",
-    "navDate": "2026年12月30日",
+    "nav": "174.52",
+    "navDate": "2026年12月31日",
     "oneYear": "-2.68",
     "shareClass": "A2",
     "slug": "blackrock-world-bond-fund-a2-eur-hedged",

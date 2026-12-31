@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-30",
+  "latestDate": "2026-12-31",
   "pageName": "貝萊德世界科技基金 | A2",
-  "pointCount": 5392,
+  "pointCount": 5393,
   "points": [
     [
       "2005-07-01",
@@ -21570,18 +21570,22 @@
     [
       "2026-12-30",
       123.81
+    ],
+    [
+      "2026-12-31",
+      122.18
     ]
   ],
   "product": {
     "classLabel": "A2 EUR",
     "currency": "EUR",
-    "display": "貝萊德世界科技基金｜A2 EUR｜淨值 123.81｜2026年12月30日",
+    "display": "貝萊德世界科技基金｜A2 EUR｜淨值 122.18｜2026年12月31日",
     "hedged": false,
     "id": "230009",
     "inceptionDate": "1995年3月3日",
     "name": "貝萊德世界科技基金",
-    "nav": "123.81",
-    "navDate": "2026年12月30日",
+    "nav": "122.18",
+    "navDate": "2026年12月31日",
     "oneYear": "15.42",
     "shareClass": "A2",
     "slug": "blackrock-world-technology-fund-a2-eur",

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-30",
+  "latestDate": "2026-12-31",
   "pageName": "貝萊德世界黃金基金 | A2 避險股份",
-  "pointCount": 3221,
+  "pointCount": 3222,
   "points": [
     [
       "2014-02-26",
@@ -12886,18 +12886,22 @@
     [
       "2026-12-30",
       23.2
+    ],
+    [
+      "2026-12-31",
+      23.18
     ]
   ],
   "product": {
     "classLabel": "A2 AUD 避險",
     "currency": "AUD",
-    "display": "貝萊德世界黃金基金｜A2 AUD 避險｜淨值 23.20｜2026年12月30日",
+    "display": "貝萊德世界黃金基金｜A2 AUD 避險｜淨值 23.18｜2026年12月31日",
     "hedged": true,
     "id": "260722",
     "inceptionDate": "2014年2月26日",
     "name": "貝萊德世界黃金基金",
-    "nav": "23.20",
-    "navDate": "2026年12月30日",
+    "nav": "23.18",
+    "navDate": "2026年12月31日",
     "oneYear": "-2.34",
     "shareClass": "A2",
     "slug": "bgf-world-gold-fund-a2-aud-hedged",

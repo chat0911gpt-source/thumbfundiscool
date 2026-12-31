@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-30",
+  "latestDate": "2026-12-31",
   "pageName": "貝萊德亞洲巨龍基金 | A2",
-  "pointCount": 5349,
+  "pointCount": 5350,
   "points": [
     [
       "2005-07-01",
@@ -21398,18 +21398,22 @@
     [
       "2026-12-30",
       49.52
+    ],
+    [
+      "2026-12-31",
+      49.8
     ]
   ],
   "product": {
     "classLabel": "A2 GBP",
     "currency": "GBP",
-    "display": "貝萊德亞洲巨龍基金｜A2 GBP｜淨值 49.52｜2026年12月30日",
+    "display": "貝萊德亞洲巨龍基金｜A2 GBP｜淨值 49.80｜2026年12月31日",
     "hedged": false,
     "id": "229399",
     "inceptionDate": "2002年7月1日",
     "name": "貝萊德亞洲巨龍基金",
-    "nav": "49.52",
-    "navDate": "2026年12月30日",
+    "nav": "49.80",
+    "navDate": "2026年12月31日",
     "oneYear": "11.79",
     "shareClass": "A2",
     "slug": "blackrock-asian-dragon-fund-a2-gbp",

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-30",
+  "latestDate": "2026-12-31",
   "pageName": "貝萊德永續能源基金 | C2",
-  "pointCount": 5396,
+  "pointCount": 5397,
   "points": [
     [
       "2005-07-01",
@@ -21586,18 +21586,22 @@
     [
       "2026-12-30",
       15.54
+    ],
+    [
+      "2026-12-31",
+      15.35
     ]
   ],
   "product": {
     "classLabel": "C2 USD",
     "currency": "USD",
-    "display": "貝萊德永續能源基金｜C2 USD｜淨值 15.54｜2026年12月30日",
+    "display": "貝萊德永續能源基金｜C2 USD｜淨值 15.35｜2026年12月31日",
     "hedged": false,
     "id": "229876",
     "inceptionDate": "2002年7月1日",
     "name": "貝萊德永續能源基金",
-    "nav": "15.54",
-    "navDate": "2026年12月30日",
+    "nav": "15.35",
+    "navDate": "2026年12月31日",
     "oneYear": "2.40",
     "shareClass": "C2",
     "slug": "blackrock-new-energy-fund-c2-usd",

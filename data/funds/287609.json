@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-29",
+  "latestDate": "2026-12-30",
   "pageName": "貝萊德全方位資產收益組合基金 | 累積類型",
-  "pointCount": 2129,
+  "pointCount": 2130,
   "points": [
     [
       "2017-07-10",
@@ -8518,18 +8518,22 @@
     [
       "2026-12-29",
       16.12
+    ],
+    [
+      "2026-12-30",
+      16.13
     ]
   ],
   "product": {
     "classLabel": "ID 287609",
     "currency": "",
-    "display": "貝萊德全方位資產收益組合基金｜ID 287609｜淨值 16.12｜2026年12月29日",
+    "display": "貝萊德全方位資產收益組合基金｜ID 287609｜淨值 16.13｜2026年12月30日",
     "hedged": false,
     "id": "287609",
     "inceptionDate": "2017年7月10日",
     "name": "貝萊德全方位資產收益組合基金",
-    "nav": "16.12",
-    "navDate": "2026年12月29日",
+    "nav": "16.13",
+    "navDate": "2026年12月30日",
     "oneYear": "10.77",
     "shareClass": "",
     "slug": "blackrock-global-multi-asset-income-fund-of-funds-aggregate-class-acc",

@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-30",
+  "latestDate": "2026-12-31",
   "pageName": "貝萊德新世代運輸基金 | A2",
-  "pointCount": 2087,
+  "pointCount": 2088,
   "points": [
     [
       "2018-09-04",
@@ -8350,18 +8350,22 @@
     [
       "2026-12-30",
       13.7
+    ],
+    [
+      "2026-12-31",
+      13.58
     ]
   ],
   "product": {
     "classLabel": "ID 299086",
     "currency": "",
-    "display": "貝萊德新世代運輸基金｜ID 299086｜淨值 13.70｜2026年12月30日",
+    "display": "貝萊德新世代運輸基金｜ID 299086｜淨值 13.58｜2026年12月31日",
     "hedged": false,
     "id": "299086",
     "inceptionDate": "2018年9月4日",
     "name": "貝萊德新世代運輸基金",
-    "nav": "13.70",
-    "navDate": "2026年12月30日",
+    "nav": "13.58",
+    "navDate": "2026年12月31日",
     "oneYear": "-10.18",
     "shareClass": "",
     "slug": "blackrock-future-of-transport-fund",

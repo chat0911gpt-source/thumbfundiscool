@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-30",
+  "latestDate": "2026-12-31",
   "pageName": "貝萊德新興市場股票收益基金 | A2",
-  "pointCount": 3851,
+  "pointCount": 3852,
   "points": [
     [
       "2011-08-12",
@@ -15406,18 +15406,22 @@
     [
       "2026-12-30",
       24.59
+    ],
+    [
+      "2026-12-31",
+      24.6
     ]
   ],
   "product": {
     "classLabel": "A2 USD",
     "currency": "USD",
-    "display": "貝萊德新興市場股票收益基金｜A2 USD｜淨值 24.59｜2026年12月30日",
+    "display": "貝萊德新興市場股票收益基金｜A2 USD｜淨值 24.60｜2026年12月31日",
     "hedged": false,
     "id": "229589",
     "inceptionDate": "2011年8月12日",
     "name": "貝萊德新興市場股票收益基金",
-    "nav": "24.59",
-    "navDate": "2026年12月30日",
+    "nav": "24.60",
+    "navDate": "2026年12月31日",
     "oneYear": "9.44",
     "shareClass": "A2",
     "slug": "blackrock-emerging-markets-equity-inc-a2-usd-fund",

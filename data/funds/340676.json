@@ -1,7 +1,7 @@
 {
-  "latestDate": "2026-12-30",
+  "latestDate": "2026-12-31",
   "pageName": "貝萊德環球資產配置基金 | B10 避險股份",
-  "pointCount": 507,
+  "pointCount": 508,
   "points": [
     [
       "2024-12-18",
@@ -2030,18 +2030,22 @@
     [
       "2026-12-30",
       981.0
+    ],
+    [
+      "2026-12-31",
+      969.0
     ]
   ],
   "product": {
     "classLabel": "ID 340676",
     "currency": "",
-    "display": "貝萊德環球資產配置基金｜ID 340676｜淨值 981.00｜2026年12月30日",
+    "display": "貝萊德環球資產配置基金｜ID 340676｜淨值 969.00｜2026年12月31日",
     "hedged": false,
     "id": "340676",
     "inceptionDate": "2024年12月18日",
     "name": "貝萊德環球資產配置基金",
-    "nav": "981.00",
-    "navDate": "2026年12月30日",
+    "nav": "969.00",
+    "navDate": "2026年12月31日",
     "oneYear": "-2.93",
     "shareClass": "",
     "slug": "blackrock-global-allocation-fund",
