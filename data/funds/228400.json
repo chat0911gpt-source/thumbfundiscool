@@ -15886,12 +15886,12 @@
     "name": "貝萊德美元非投資等級債券基金",
     "nav": "21.15",
     "navDate": "2026年12月31日",
-    "oneYear": "0.67",
+    "oneYear": "0.33",
     "shareClass": "A2",
     "slug": "blackrock-us-dollar-high-yield-bond-fund-a2-aud-hedged",
-    "threeYear": "18.05",
+    "threeYear": "14.82",
     "url": "https://www.blackrock.com/tw/products/228400/blackrock-us-dollar-high-yield-bond-fund-a2-aud-hedged",
-    "ytd": "-0.09"
+    "ytd": "0.33"
   },
   "seriesKind": "nav",
   "source": "https://www.blackrock.com/tw/products/228400/blackrock-us-dollar-high-yield-bond-fund-a2-aud-hedged"

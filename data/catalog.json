@@ -724,12 +724,12 @@
       "name": "貝萊德世界科技基金",
       "nav": "15.43",
       "navDate": "2026年12月31日",
-      "oneYear": "7.30",
+      "oneYear": "13.96",
       "shareClass": "",
       "slug": "blackrock-world-technology-fund",
       "threeYear": "-",
       "url": "https://www.blackrock.com/tw/products/336569/blackrock-world-technology-fund",
-      "ytd": "7.46"
+      "ytd": "13.96"
     },
     {
       "classLabel": "ID 340610",
@@ -843,12 +843,12 @@
       "name": "貝萊德世界能源基金",
       "nav": "13.55",
       "navDate": "2026年12月31日",
-      "oneYear": "35.08",
+      "oneYear": "39.69",
       "shareClass": "",
       "slug": "blackrock-world-energy-fund",
       "threeYear": "-",
       "url": "https://www.blackrock.com/tw/products/336604/blackrock-world-energy-fund",
-      "ytd": "35.77"
+      "ytd": "39.69"
     },
     {
       "classLabel": "ID 340609",
@@ -928,12 +928,12 @@
       "name": "貝萊德世界能源基金",
       "nav": "37.51",
       "navDate": "2026年12月31日",
-      "oneYear": "36.47",
+      "oneYear": "40.96",
       "shareClass": "A2",
       "slug": "blackrock-world-energy-fund-a2-usd",
-      "threeYear": "49.88",
+      "threeYear": "56.62",
       "url": "https://www.blackrock.com/tw/products/229918/blackrock-world-energy-fund-a2-usd",
-      "ytd": "36.98"
+      "ytd": "40.96"
     },
     {
       "classLabel": "C2 USD",
@@ -979,12 +979,12 @@
       "name": "貝萊德世界金融基金",
       "nav": "10.06",
       "navDate": "2026年12月31日",
-      "oneYear": "-3.07",
+      "oneYear": "-12.67",
       "shareClass": "",
       "slug": "blackrock-world-financials-fund",
       "threeYear": "-",
       "url": "https://www.blackrock.com/tw/products/344455/blackrock-world-financials-fund",
-      "ytd": "-9.46"
+      "ytd": "-12.67"
     },
     {
       "classLabel": "ID 344457",
@@ -1030,12 +1030,12 @@
       "name": "貝萊德世界金融基金",
       "nav": "68.41",
       "navDate": "2026年12月31日",
-      "oneYear": "-1.94",
+      "oneYear": "-11.63",
       "shareClass": "A2",
       "slug": "blackrock-world-financials-fund-a2-usd",
-      "threeYear": "81.71",
+      "threeYear": "66.53",
       "url": "https://www.blackrock.com/tw/products/229936/blackrock-world-financials-fund-a2-usd",
-      "ytd": "-8.47"
+      "ytd": "-11.63"
     },
     {
       "classLabel": "ID 329903",
@@ -1166,12 +1166,12 @@
       "name": "貝萊德世界黃金基金",
       "nav": "63.98",
       "navDate": "2026年12月31日",
-      "oneYear": "-1.47",
+      "oneYear": "-11.09",
       "shareClass": "C2",
       "slug": "blackrock-world-gold-fund-c2-usd",
-      "threeYear": "161.76",
+      "threeYear": "155.51",
       "url": "https://www.blackrock.com/tw/products/229946/blackrock-world-gold-fund-c2-usd",
-      "ytd": "-8.88"
+      "ytd": "-11.09"
     },
     {
       "classLabel": "ID 329976",
@@ -1200,12 +1200,12 @@
       "name": "貝萊德中國基金",
       "nav": "12.47",
       "navDate": "2026年12月31日",
-      "oneYear": "-14.34",
+      "oneYear": "-15.86",
       "shareClass": "A2",
       "slug": "bgf-china-fund-a2-aud-hedged",
-      "threeYear": "15.28",
+      "threeYear": "15.46",
       "url": "https://www.blackrock.com/tw/products/260707/bgf-china-fund-a2-aud-hedged",
-      "ytd": "-14.98"
+      "ytd": "-15.86"
     },
     {
       "classLabel": "A2 EUR 避險",
@@ -1268,12 +1268,12 @@
       "name": "貝萊德亞洲巨龍基金",
       "nav": "18.46",
       "navDate": "2026年12月31日",
-      "oneYear": "8.75",
+      "oneYear": "3.01",
       "shareClass": "A2",
       "slug": "bgf-asian-dragon-fund-a2-aud-hedged",
-      "threeYear": "44.09",
+      "threeYear": "38.28",
       "url": "https://www.blackrock.com/tw/products/260723/bgf-asian-dragon-fund-a2-aud-hedged",
-      "ytd": "4.69"
+      "ytd": "3.01"
     },
     {
       "classLabel": "A2 EUR",
@@ -1319,12 +1319,12 @@
       "name": "貝萊德亞洲巨龍基金",
       "nav": "63.25",
       "navDate": "2026年12月31日",
-      "oneYear": "10.00",
+      "oneYear": "4.08",
       "shareClass": "A2",
       "slug": "blackrock-asian-dragon-fund-a2-usd",
-      "threeYear": "51.22",
+      "threeYear": "44.74",
       "url": "https://www.blackrock.com/tw/products/229029/blackrock-asian-dragon-fund-a2-usd",
-      "ytd": "5.86"
+      "ytd": "4.08"
     },
     {
       "classLabel": "避險",
@@ -1404,12 +1404,12 @@
       "name": "貝萊德亞洲老虎債券基金",
       "nav": "44.20",
       "navDate": "2026年12月31日",
-      "oneYear": "-0.43",
+      "oneYear": "-1.01",
       "shareClass": "A2",
       "slug": "blackrock-asian-tiger-bond-fund-a2-usd",
-      "threeYear": "19.11",
+      "threeYear": "15.16",
       "url": "https://www.blackrock.com/tw/products/229407/blackrock-asian-tiger-bond-fund-a2-usd",
-      "ytd": "-0.60"
+      "ytd": "-1.01"
     },
     {
       "classLabel": "A3 USD",
@@ -1421,12 +1421,12 @@
       "name": "貝萊德亞洲老虎債券基金",
       "nav": "9.81",
       "navDate": "2026年12月31日",
-      "oneYear": "-0.42",
+      "oneYear": "-1.45",
       "shareClass": "A3",
       "slug": "blackrock-asian-tiger-bond-fund-a3-usd",
-      "threeYear": "19.06",
+      "threeYear": "14.69",
       "url": "https://www.blackrock.com/tw/products/228418/blackrock-asian-tiger-bond-fund-a3-usd",
-      "ytd": "-0.64"
+      "ytd": "-1.45"
     },
     {
       "classLabel": "A6 USD",
@@ -1693,12 +1693,12 @@
       "name": "貝萊德全球智慧數據股票入息基金",
       "nav": "1,221.00",
       "navDate": "2026年12月31日",
-      "oneYear": "8.13",
+      "oneYear": "7.01",
       "shareClass": "",
       "slug": "blackrock-systematic-global-equity-high-income-fund",
       "threeYear": "-",
       "url": "https://www.blackrock.com/tw/products/337125/blackrock-systematic-global-equity-high-income-fund",
-      "ytd": "7.19"
+      "ytd": "7.01"
     },
     {
       "classLabel": "ID 340594",
@@ -1931,12 +1931,12 @@
       "name": "貝萊德全球股票收益基金",
       "nav": "20.23",
       "navDate": "2026年12月31日",
-      "oneYear": "1.78",
+      "oneYear": "-0.88",
       "shareClass": "A2",
       "slug": "blackrock-global-equity-income-fund-a2-eur-hedged",
-      "threeYear": "27.64",
+      "threeYear": "19.42",
       "url": "https://www.blackrock.com/tw/products/229731/blackrock-global-equity-income-fund-a2-eur-hedged",
-      "ytd": "1.13"
+      "ytd": "-0.88"
     },
     {
       "classLabel": "A2 USD",
@@ -2407,12 +2407,12 @@
       "name": "貝萊德拉丁美洲基金",
       "nav": "8.80",
       "navDate": "2026年12月31日",
-      "oneYear": "-4.33",
+      "oneYear": "-9.18",
       "shareClass": "A2",
       "slug": "blackrock-latin-american-fund-a2-hkd-hedged",
-      "threeYear": "0.63",
+      "threeYear": "-14.98",
       "url": "https://www.blackrock.com/tw/products/230117/blackrock-latin-american-fund-a2-hkd-hedged",
-      "ytd": "-1.86"
+      "ytd": "-9.18"
     },
     {
       "classLabel": "A2 USD",
@@ -2424,12 +2424,12 @@
       "name": "貝萊德拉丁美洲基金",
       "nav": "70.48",
       "navDate": "2026年12月31日",
-      "oneYear": "-2.73",
+      "oneYear": "-7.80",
       "shareClass": "A2",
       "slug": "blackrock-latin-american-fund-a2-usd",
-      "threeYear": "5.21",
+      "threeYear": "-11.12",
       "url": "https://www.blackrock.com/tw/products/229286/blackrock-latin-american-fund-a2-usd",
-      "ytd": "-0.39"
+      "ytd": "-7.80"
     },
     {
       "classLabel": "C2 EUR",
@@ -2526,12 +2526,12 @@
       "name": "貝萊德新世代運輸基金",
       "nav": "12.85",
       "navDate": "2026年12月31日",
-      "oneYear": "-4.38",
+      "oneYear": "-0.70",
       "shareClass": "",
       "slug": "blackrock-future-of-transport-fund",
-      "threeYear": "-0.89",
+      "threeYear": "-1.38",
       "url": "https://www.blackrock.com/tw/products/321354/blackrock-future-of-transport-fund",
-      "ytd": "-5.41"
+      "ytd": "-0.70"
     },
     {
       "classLabel": "ID 329961",
@@ -3019,12 +3019,12 @@
       "name": "貝萊德日本特別時機基金",
       "nav": "16,890.00",
       "navDate": "2026年12月30日",
-      "oneYear": "7.76",
+      "oneYear": "11.44",
       "shareClass": "A2",
       "slug": "blackrock-japan-small-and-midcap-opportunities-fund-a2-jpy",
-      "threeYear": "68.78",
+      "threeYear": "75.46",
       "url": "https://www.blackrock.com/tw/products/229803/blackrock-japan-small-and-midcap-opportunities-fund-a2-jpy",
-      "ytd": "7.05"
+      "ytd": "11.44"
     },
     {
       "classLabel": "A2 USD",
@@ -3053,12 +3053,12 @@
       "name": "貝萊德日本特別時機基金",
       "nav": "39.47",
       "navDate": "2026年12月30日",
-      "oneYear": "11.26",
+      "oneYear": "14.97",
       "shareClass": "A2",
       "slug": "blackrock-japan-small-and-midcap-opportunities-fund-a2-usd-hedged",
-      "threeYear": "87.46",
+      "threeYear": "94.53",
       "url": "https://www.blackrock.com/tw/products/253389/blackrock-japan-small-and-midcap-opportunities-fund-a2-usd-hedged",
-      "ytd": "10.20"
+      "ytd": "14.97"
     },
     {
       "classLabel": "ID 334973",
@@ -3444,12 +3444,12 @@
       "name": "貝萊德智慧數據環球小型企業基金",
       "nav": "20.58",
       "navDate": "2026年12月31日",
-      "oneYear": "13.24",
+      "oneYear": "10.35",
       "shareClass": "A2",
       "slug": "bgf-global-smallcap-fund-a2-aud-hedged",
-      "threeYear": "54.04",
+      "threeYear": "39.34",
       "url": "https://www.blackrock.com/tw/products/260712/bgf-global-smallcap-fund-a2-aud-hedged",
-      "ytd": "11.42"
+      "ytd": "10.35"
     },
     {
       "classLabel": "A2 EUR",
@@ -3461,12 +3461,12 @@
       "name": "貝萊德智慧數據環球小型企業基金",
       "nav": "199.28",
       "navDate": "2026年12月31日",
-      "oneYear": "20.93",
+      "oneYear": "22.78",
       "shareClass": "A2",
       "slug": "blackrock-global-smallcap-fund-a2-eur",
-      "threeYear": "60.73",
+      "threeYear": "51.39",
       "url": "https://www.blackrock.com/tw/products/229772/blackrock-global-smallcap-fund-a2-eur",
-      "ytd": "20.46"
+      "ytd": "22.78"
     },
     {
       "classLabel": "A2 USD",
@@ -4549,12 +4549,12 @@
       "name": "貝萊德環球動態趨勢多元資產組合基金",
       "nav": "15.43",
       "navDate": "2026年12月30日",
-      "oneYear": "3.11",
+      "oneYear": "2.87",
       "shareClass": "",
       "slug": "blackrock-global-dynamic-trends-multi-asset-fund-of-funds-aggregate",
-      "threeYear": "38.60",
+      "threeYear": "33.94",
       "url": "https://www.blackrock.com/tw/products/327648/blackrock-global-dynamic-trends-multi-asset-fund-of-funds-aggregate",
-      "ytd": "1.73"
+      "ytd": "2.87"
     },
     {
       "classLabel": "ID 327649",
@@ -4566,12 +4566,12 @@
       "name": "貝萊德環球動態趨勢多元資產組合基金",
       "nav": "15.32",
       "navDate": "2026年12月30日",
-      "oneYear": "-3.01",
+      "oneYear": "-1.92",
       "shareClass": "",
       "slug": "blackrock-global-dynamic-trends-multi-asset-fund-of-funds-aggregate",
-      "threeYear": "28.96",
+      "threeYear": "25.27",
       "url": "https://www.blackrock.com/tw/products/327649/blackrock-global-dynamic-trends-multi-asset-fund-of-funds-aggregate",
-      "ytd": "-3.07"
+      "ytd": "-1.92"
     },
     {
       "classLabel": "ID 327650",
@@ -4583,12 +4583,12 @@
       "name": "貝萊德環球動態趨勢多元資產組合基金",
       "nav": "17.16",
       "navDate": "2026年12月30日",
-      "oneYear": "8.12",
+      "oneYear": "8.06",
       "shareClass": "",
       "slug": "blackrock-global-dynamic-trends-multi-asset-fund-of-funds-aggregate",
-      "threeYear": "46.11",
+      "threeYear": "43.96",
       "url": "https://www.blackrock.com/tw/products/327650/blackrock-global-dynamic-trends-multi-asset-fund-of-funds-aggregate",
-      "ytd": "6.55"
+      "ytd": "8.06"
     },
     {
       "classLabel": "ID 327652",
@@ -5552,12 +5552,12 @@
       "name": "貝萊德美元非投資等級債券基金",
       "nav": "21.15",
       "navDate": "2026年12月31日",
-      "oneYear": "0.67",
+      "oneYear": "0.33",
       "shareClass": "A2",
       "slug": "blackrock-us-dollar-high-yield-bond-fund-a2-aud-hedged",
-      "threeYear": "18.05",
+      "threeYear": "14.82",
       "url": "https://www.blackrock.com/tw/products/228400/blackrock-us-dollar-high-yield-bond-fund-a2-aud-hedged",
-      "ytd": "-0.09"
+      "ytd": "0.33"
     },
     {
       "classLabel": "A2 USD",
@@ -5807,12 +5807,12 @@
       "name": "貝萊德美國增長型基金",
       "nav": "51.99",
       "navDate": "2026年12月31日",
-      "oneYear": "3.77",
+      "oneYear": "13.52",
       "shareClass": "A2",
       "slug": "blackrock-us-growth-fund-a2-eur",
-      "threeYear": "46.46",
+      "threeYear": "53.23",
       "url": "https://www.blackrock.com/tw/products/228606/blackrock-us-growth-fund-a2-eur",
-      "ytd": "5.11"
+      "ytd": "13.52"
     },
     {
       "classLabel": "A2 USD",
@@ -5952,5 +5952,5 @@
     }
   ],
   "source": "https://www.blackrock.com/tw/products/products-list",
-  "updatedAt": "2027-01-02T06:50:55+00:00"
+  "updatedAt": "2027-01-02T18:36:56+00:00"
 }
